@@ -5,6 +5,9 @@ __pycache__/
 venv/
 .pytest_cache/
 .ipynb_checkpoints/
+.coverage
+htmlcov/
+*.log
 
 # ---- Database (dev data only; schema lives in code) ----
 *.db
@@ -26,7 +29,7 @@ next-env.d.ts
 npm-debug.log*
 
 # ---- Uploaded or test images never committed by accident ----
-# The student's own photos stay local; only docs/test-images.md (the source list) is committed.
+# My own photos stay local and are never committed.
 uploads/
 backend/data/photos_local/
 
@@ -34,7 +37,7 @@ backend/data/photos_local/
 backend/data/machado2009/raw/
 backend/data/okabe_ito/raw/
 
-# ---- Claude Code personal settings (per machine) ----
+# ---- Local tool settings (per machine) ----
 .claude/settings.local.json
 
 # ---- Editor / OS ----
