@@ -1,0 +1,46 @@
+original_name,hex,category,action,new_name,nearest_kept_name,nearest_kept_dE00,reason
+nasty green,#70b23f,judgemental,drop,,turtle green,2.34,judgemental name; nearest kept colour within 4.36 dE00
+booger,#9bb53c,crude,drop,,avocado,2.05,crude name; nearest kept colour within 4.36 dE00
+bland,#afa88b,judgemental,drop,,stone,0.99,judgemental name; nearest kept colour within 4.36 dE00
+boring green,#63b365,judgemental,drop,,dark pastel green,2.49,judgemental name; nearest kept colour within 4.36 dE00
+baby shit brown,#ad900d,crude,drop,,dark gold,1.91,crude name; nearest kept colour within 4.36 dE00
+ugly brown,#7d7103,judgemental,drop,,brown green,4.0,judgemental name; nearest kept colour within 4.36 dE00
+sickly yellow,#d0e429,judgemental,rename,acid yellow,yellowish green,5.2,judgemental name; nearest kept colour further than 4.36 dE00
+baby puke green,#b6c406,crude,drop,,green/yellow,2.96,crude name; nearest kept colour within 4.36 dE00
+ugly blue,#31668a,judgemental,drop,,peacock blue,3.1,judgemental name; nearest kept colour within 4.36 dE00
+booger green,#96b403,crude,drop,,bright olive,1.95,crude name; nearest kept colour within 4.36 dE00
+icky green,#8fae22,judgemental,drop,,pea green,1.29,judgemental name; nearest kept colour within 4.36 dE00
+gross green,#a0bf16,judgemental,drop,,pea,0.79,judgemental name; nearest kept colour within 4.36 dE00
+shit green,#758000,crude,drop,,swamp green,2.09,crude name; nearest kept colour within 4.36 dE00
+poop green,#6f7c00,crude,drop,,murky green,1.44,crude name; nearest kept colour within 4.36 dE00
+piss yellow,#ddd618,crude,drop,,dirty yellow,4.13,crude name; nearest kept colour within 4.36 dE00
+barf green,#94ac02,crude,drop,,pea green,1.56,crude name; nearest kept colour within 4.36 dE00
+baby shit green,#889717,crude,drop,,pea soup,2.9,crude name; nearest kept colour within 4.36 dE00
+diarrhea,#9f8303,crude,drop,,dark mustard,2.47,crude name; nearest kept colour within 4.36 dE00
+ugly purple,#a442a0,judgemental,drop,,medium purple,1.45,judgemental name; nearest kept colour within 4.36 dE00
+puke brown,#947706,crude,drop,,yellowish brown,1.93,crude name; nearest kept colour within 4.36 dE00
+bile,#b5c306,crude,drop,,green/yellow,3.14,crude name; nearest kept colour within 4.36 dE00
+baby poo,#ab9004,crude,drop,,brown yellow,2.3,crude name; nearest kept colour within 4.36 dE00
+weird green,#3ae57f,judgemental,drop,,tealish green,2.49,judgemental name; nearest kept colour within 4.36 dE00
+vomit yellow,#c7c10c,crude,drop,,dirty yellow,1.26,crude name; nearest kept colour within 4.36 dE00
+baby poop green,#8f9805,crude,drop,,pea soup,0.76,crude name; nearest kept colour within 4.36 dE00
+ugly pink,#cd7584,judgemental,drop,,old pink,1.68,judgemental name; nearest kept colour within 4.36 dE00
+sick green,#9db92c,judgemental,drop,,bright olive,2.09,judgemental name; nearest kept colour within 4.36 dE00
+ugly yellow,#d0c101,judgemental,drop,,mustard yellow,1.73,judgemental name; nearest kept colour within 4.36 dE00
+poo,#8f7303,crude,drop,,hazel,1.9,crude name; nearest kept colour within 4.36 dE00
+snot,#acbb0d,crude,drop,,mustard green,1.61,crude name; nearest kept colour within 4.36 dE00
+baby poop,#937c00,crude,drop,,hazel,3.14,crude name; nearest kept colour within 4.36 dE00
+poo brown,#885f01,crude,drop,,muddy brown,4.25,crude name; nearest kept colour within 4.36 dE00
+poop brown,#7a5901,crude,drop,,mud,3.57,crude name; nearest kept colour within 4.36 dE00
+sickly green,#94b21c,judgemental,drop,,pea green,2.02,judgemental name; nearest kept colour within 4.36 dE00
+shit brown,#7b5804,crude,drop,,mud,4.23,crude name; nearest kept colour within 4.36 dE00
+shit,#7f5f00,crude,drop,,muddy brown,3.39,crude name; nearest kept colour within 4.36 dE00
+snot green,#9dc100,crude,drop,,bright olive,1.64,crude name; nearest kept colour within 4.36 dE00
+puke yellow,#c2be0e,crude,drop,,dirty yellow,2.3,crude name; nearest kept colour within 4.36 dE00
+poop,#7f5e00,crude,drop,,muddy brown,3.74,crude name; nearest kept colour within 4.36 dE00
+vomit green,#89a203,crude,drop,,pea soup green,2.2,crude name; nearest kept colour within 4.36 dE00
+ugly green,#7a9703,judgemental,drop,,dark yellow green,2.84,judgemental name; nearest kept colour within 4.36 dE00
+vomit,#a2a415,crude,drop,,pea soup green,3.93,crude name; nearest kept colour within 4.36 dE00
+puke,#a5a502,crude,rename,dull olive,pea soup,4.67,crude name; nearest kept colour further than 4.36 dE00
+puke green,#9aae07,crude,drop,,pea soup green,2.55,crude name; nearest kept colour within 4.36 dE00
+pale grey,#fdfdfe,near-duplicate,drop,,white,0.66,"0.66 dE00 from white (#ffffff), below a visible difference; as a grey example it made near-white colours grey"

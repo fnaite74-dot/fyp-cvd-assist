@@ -1,0 +1,18 @@
+# Python 3.12 (create the venv with: py -3.12 -m venv .venv)
+# Direct dependencies only, pinned to the versions tested in Phase 0.
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+SQLAlchemy==2.1.9
+# Imported directly by our code (also installed by FastAPI; pinned here to the tested versions).
+pydantic==2.14.4
+starlette==1.10.0
+
+# Image and colour processing (Phase 1)
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+Pillow==13.0.0
+scikit-learn==1.9.1
+
+# Testing
+pytest==9.2.0
+httpx==0.29.0

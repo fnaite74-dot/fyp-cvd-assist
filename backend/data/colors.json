@@ -1,0 +1,15404 @@
+[
+ {
+  "name": "cloudy blue",
+  "hex": "#acc2d9",
+  "rgb": [
+   172,
+   194,
+   217
+  ],
+  "note": "",
+  "lab": [
+   77.498,
+   -2.5602,
+   -13.9762
+  ],
+  "family": "blue",
+  "family_gap": 10.27
+ },
+ {
+  "name": "dark pastel green",
+  "hex": "#56ae57",
+  "rgb": [
+   86,
+   174,
+   87
+  ],
+  "note": "",
+  "lab": [
+   64.1112,
+   -44.5136,
+   36.5049
+  ],
+  "family": "green",
+  "family_gap": 11.44
+ },
+ {
+  "name": "dust",
+  "hex": "#b2996e",
+  "rgb": [
+   178,
+   153,
+   110
+  ],
+  "note": "",
+  "lab": [
+   64.462,
+   3.051,
+   26.0435
+  ],
+  "family": "brown",
+  "family_gap": 8.98
+ },
+ {
+  "name": "electric lime",
+  "hex": "#a8ff04",
+  "rgb": [
+   168,
+   255,
+   4
+  ],
+  "note": "",
+  "lab": [
+   91.6191,
+   -55.1237,
+   87.6034
+  ],
+  "family": "green",
+  "family_gap": 3.16
+ },
+ {
+  "name": "fresh green",
+  "hex": "#69d84f",
+  "rgb": [
+   105,
+   216,
+   79
+  ],
+  "note": "",
+  "lab": [
+   77.6854,
+   -56.7367,
+   56.2353
+  ],
+  "family": "green",
+  "family_gap": 14.62
+ },
+ {
+  "name": "light eggplant",
+  "hex": "#894585",
+  "rgb": [
+   137,
+   69,
+   133
+  ],
+  "note": "",
+  "lab": [
+   40.0283,
+   38.4202,
+   -23.3378
+  ],
+  "family": "purple",
+  "family_gap": 5.36
+ },
+ {
+  "name": "really light blue",
+  "hex": "#d4ffff",
+  "rgb": [
+   212,
+   255,
+   255
+  ],
+  "note": "",
+  "lab": [
+   97.1208,
+   -13.6257,
+   -4.5597
+  ],
+  "family": "blue",
+  "family_gap": 13.61
+ },
+ {
+  "name": "tea",
+  "hex": "#65ab7c",
+  "rgb": [
+   101,
+   171,
+   124
+  ],
+  "note": "",
+  "lab": [
+   64.4415,
+   -32.6129,
+   17.4452
+  ],
+  "family": "green",
+  "family_gap": 2.57
+ },
+ {
+  "name": "warm purple",
+  "hex": "#952e8f",
+  "rgb": [
+   149,
+   46,
+   143
+  ],
+  "note": "",
+  "lab": [
+   38.4225,
+   54.2895,
+   -31.8335
+  ],
+  "family": "purple",
+  "family_gap": 9.12
+ },
+ {
+  "name": "yellowish tan",
+  "hex": "#fcfc81",
+  "rgb": [
+   252,
+   252,
+   129
+  ],
+  "note": "",
+  "lab": [
+   96.7799,
+   -16.1784,
+   58.3072
+  ],
+  "family": "yellow",
+  "family_gap": 10.2
+ },
+ {
+  "name": "cement",
+  "hex": "#a5a391",
+  "rgb": [
+   165,
+   163,
+   145
+  ],
+  "note": "",
+  "lab": [
+   66.7014,
+   -2.4985,
+   9.6164
+  ],
+  "family": "grey",
+  "family_gap": 5.74
+ },
+ {
+  "name": "dark grass green",
+  "hex": "#388004",
+  "rgb": [
+   56,
+   128,
+   4
+  ],
+  "note": "",
+  "lab": [
+   47.3499,
+   -42.0683,
+   50.4424
+  ],
+  "family": "green",
+  "family_gap": 18.59
+ },
+ {
+  "name": "dusty teal",
+  "hex": "#4c9085",
+  "rgb": [
+   76,
+   144,
+   133
+  ],
+  "note": "",
+  "lab": [
+   55.2536,
+   -24.3865,
+   -0.836
+  ],
+  "family": "grey",
+  "family_gap": 1.05
+ },
+ {
+  "name": "grey teal",
+  "hex": "#5e9b8a",
+  "rgb": [
+   94,
+   155,
+   138
+  ],
+  "note": "",
+  "lab": [
+   59.5779,
+   -23.8595,
+   2.7073
+  ],
+  "family": "grey",
+  "family_gap": 7.61
+ },
+ {
+  "name": "macaroni and cheese",
+  "hex": "#efb435",
+  "rgb": [
+   239,
+   180,
+   53
+  ],
+  "note": "",
+  "lab": [
+   76.8304,
+   10.2675,
+   68.3708
+  ],
+  "family": "yellow",
+  "family_gap": 2.57
+ },
+ {
+  "name": "pinkish tan",
+  "hex": "#d99b82",
+  "rgb": [
+   217,
+   155,
+   130
+  ],
+  "note": "",
+  "lab": [
+   69.3312,
+   20.0477,
+   22.3155
+  ],
+  "family": "pink",
+  "family_gap": 2.71
+ },
+ {
+  "name": "spruce",
+  "hex": "#0a5f38",
+  "rgb": [
+   10,
+   95,
+   56
+  ],
+  "note": "",
+  "lab": [
+   35.0721,
+   -33.6564,
+   15.8295
+  ],
+  "family": "green",
+  "family_gap": 13.69
+ },
+ {
+  "name": "strong blue",
+  "hex": "#0c06f7",
+  "rgb": [
+   12,
+   6,
+   247
+  ],
+  "note": "",
+  "lab": [
+   31.6328,
+   76.425,
+   -104.4681
+  ],
+  "family": "blue",
+  "family_gap": 10.12
+ },
+ {
+  "name": "toxic green",
+  "hex": "#61de2a",
+  "rgb": [
+   97,
+   222,
+   42
+  ],
+  "note": "",
+  "lab": [
+   79.0131,
+   -63.6422,
+   70.283
+  ],
+  "family": "green",
+  "family_gap": 13.37
+ },
+ {
+  "name": "windows blue",
+  "hex": "#3778bf",
+  "rgb": [
+   55,
+   120,
+   191
+  ],
+  "note": "",
+  "lab": [
+   49.5043,
+   3.157,
+   -43.2168
+  ],
+  "family": "blue",
+  "family_gap": 15.0
+ },
+ {
+  "name": "blue blue",
+  "hex": "#2242c7",
+  "rgb": [
+   34,
+   66,
+   199
+  ],
+  "note": "",
+  "lab": [
+   34.7217,
+   38.4331,
+   -71.7884
+  ],
+  "family": "blue",
+  "family_gap": 7.7
+ },
+ {
+  "name": "blue with a hint of purple",
+  "hex": "#533cc6",
+  "rgb": [
+   83,
+   60,
+   198
+  ],
+  "note": "",
+  "lab": [
+   36.2676,
+   47.1474,
+   -68.5569
+  ],
+  "family": "purple",
+  "family_gap": 2.09
+ },
+ {
+  "name": "bright sea green",
+  "hex": "#05ffa6",
+  "rgb": [
+   5,
+   255,
+   166
+  ],
+  "note": "",
+  "lab": [
+   89.0666,
+   -69.9188,
+   28.7651
+  ],
+  "family": "green",
+  "family_gap": 4.38
+ },
+ {
+  "name": "dark green blue",
+  "hex": "#1f6357",
+  "rgb": [
+   31,
+   99,
+   87
+  ],
+  "note": "",
+  "lab": [
+   37.668,
+   -24.3002,
+   0.6097
+  ],
+  "family": "green",
+  "family_gap": 0.22
+ },
+ {
+  "name": "deep turquoise",
+  "hex": "#017374",
+  "rgb": [
+   1,
+   115,
+   116
+  ],
+  "note": "",
+  "lab": [
+   43.5496,
+   -26.3163,
+   -8.383
+  ],
+  "family": "blue",
+  "family_gap": 7.67
+ },
+ {
+  "name": "green teal",
+  "hex": "#0cb577",
+  "rgb": [
+   12,
+   181,
+   119
+  ],
+  "note": "",
+  "lab": [
+   65.3243,
+   -53.1179,
+   21.0242
+  ],
+  "family": "green",
+  "family_gap": 8.0
+ },
+ {
+  "name": "strong pink",
+  "hex": "#ff0789",
+  "rgb": [
+   255,
+   7,
+   137
+  ],
+  "note": "",
+  "lab": [
+   55.2963,
+   84.7673,
+   -0.7223
+  ],
+  "family": "pink",
+  "family_gap": 14.94
+ },
+ {
+  "name": "deep aqua",
+  "hex": "#08787f",
+  "rgb": [
+   8,
+   120,
+   127
+  ],
+  "note": "",
+  "lab": [
+   45.6573,
+   -24.7366,
+   -11.7827
+  ],
+  "family": "blue",
+  "family_gap": 7.52
+ },
+ {
+  "name": "lavender pink",
+  "hex": "#dd85d7",
+  "rgb": [
+   221,
+   133,
+   215
+  ],
+  "note": "",
+  "lab": [
+   67.3172,
+   45.7637,
+   -27.9476
+  ],
+  "family": "pink",
+  "family_gap": 8.47
+ },
+ {
+  "name": "light moss green",
+  "hex": "#a6c875",
+  "rgb": [
+   166,
+   200,
+   117
+  ],
+  "note": "",
+  "lab": [
+   76.4969,
+   -25.2842,
+   37.7895
+  ],
+  "family": "green",
+  "family_gap": 12.37
+ },
+ {
+  "name": "light seafoam green",
+  "hex": "#a7ffb5",
+  "rgb": [
+   167,
+   255,
+   181
+  ],
+  "note": "",
+  "lab": [
+   93.0458,
+   -41.0238,
+   27.2205
+  ],
+  "family": "green",
+  "family_gap": 7.05
+ },
+ {
+  "name": "olive yellow",
+  "hex": "#c2b709",
+  "rgb": [
+   194,
+   183,
+   9
+  ],
+  "note": "",
+  "lab": [
+   73.1257,
+   -11.889,
+   73.7579
+  ],
+  "family": "yellow",
+  "family_gap": 6.07
+ },
+ {
+  "name": "pig pink",
+  "hex": "#e78ea5",
+  "rgb": [
+   231,
+   142,
+   165
+  ],
+  "note": "",
+  "lab": [
+   68.7886,
+   36.587,
+   2.3248
+  ],
+  "family": "pink",
+  "family_gap": 15.2
+ },
+ {
+  "name": "deep lilac",
+  "hex": "#966ebd",
+  "rgb": [
+   150,
+   110,
+   189
+  ],
+  "note": "",
+  "lab": [
+   53.2871,
+   31.3986,
+   -35.6669
+  ],
+  "family": "purple",
+  "family_gap": 8.54
+ },
+ {
+  "name": "desert",
+  "hex": "#ccad60",
+  "rgb": [
+   204,
+   173,
+   96
+  ],
+  "note": "",
+  "lab": [
+   71.9395,
+   1.6536,
+   43.3751
+  ],
+  "family": "brown",
+  "family_gap": 5.9
+ },
+ {
+  "name": "dusty lavender",
+  "hex": "#ac86a8",
+  "rgb": [
+   172,
+   134,
+   168
+  ],
+  "note": "",
+  "lab": [
+   60.4697,
+   20.4038,
+   -12.4034
+  ],
+  "family": "grey",
+  "family_gap": 2.22
+ },
+ {
+  "name": "purpley grey",
+  "hex": "#947e94",
+  "rgb": [
+   148,
+   126,
+   148
+  ],
+  "note": "",
+  "lab": [
+   55.4369,
+   12.5189,
+   -8.6896
+  ],
+  "family": "grey",
+  "family_gap": 5.74
+ },
+ {
+  "name": "purply",
+  "hex": "#983fb2",
+  "rgb": [
+   152,
+   63,
+   178
+  ],
+  "note": "",
+  "lab": [
+   43.4259,
+   54.3512,
+   -44.8519
+  ],
+  "family": "purple",
+  "family_gap": 5.61
+ },
+ {
+  "name": "candy pink",
+  "hex": "#ff63e9",
+  "rgb": [
+   255,
+   99,
+   233
+  ],
+  "note": "",
+  "lab": [
+   66.571,
+   73.9784,
+   -38.7482
+  ],
+  "family": "pink",
+  "family_gap": 9.62
+ },
+ {
+  "name": "light pastel green",
+  "hex": "#b2fba5",
+  "rgb": [
+   178,
+   251,
+   165
+  ],
+  "note": "",
+  "lab": [
+   92.2099,
+   -38.3471,
+   34.233
+  ],
+  "family": "green",
+  "family_gap": 9.94
+ },
+ {
+  "name": "kiwi green",
+  "hex": "#8ee53f",
+  "rgb": [
+   142,
+   229,
+   63
+  ],
+  "note": "",
+  "lab": [
+   82.9922,
+   -51.7759,
+   68.346
+  ],
+  "family": "green",
+  "family_gap": 9.53
+ },
+ {
+  "name": "light grey green",
+  "hex": "#b7e1a1",
+  "rgb": [
+   183,
+   225,
+   161
+  ],
+  "note": "",
+  "lab": [
+   85.2462,
+   -25.1603,
+   26.9706
+  ],
+  "family": "green",
+  "family_gap": 7.9
+ },
+ {
+  "name": "orange pink",
+  "hex": "#ff6f52",
+  "rgb": [
+   255,
+   111,
+   82
+  ],
+  "note": "",
+  "lab": [
+   64.3532,
+   53.0513,
+   43.0709
+  ],
+  "family": "orange",
+  "family_gap": 5.67
+ },
+ {
+  "name": "tea green",
+  "hex": "#bdf8a3",
+  "rgb": [
+   189,
+   248,
+   163
+  ],
+  "note": "",
+  "lab": [
+   91.9525,
+   -33.6418,
+   35.0001
+  ],
+  "family": "green",
+  "family_gap": 11.73
+ },
+ {
+  "name": "very light brown",
+  "hex": "#d3b683",
+  "rgb": [
+   211,
+   182,
+   131
+  ],
+  "note": "",
+  "lab": [
+   75.4161,
+   3.2701,
+   29.8254
+  ],
+  "family": "brown",
+  "family_gap": 13.4
+ },
+ {
+  "name": "egg shell",
+  "hex": "#fffcc4",
+  "rgb": [
+   255,
+   252,
+   196
+  ],
+  "note": "",
+  "lab": [
+   97.98,
+   -7.6675,
+   27.2628
+  ],
+  "family": "white",
+  "family_gap": 3.06
+ },
+ {
+  "name": "eggplant purple",
+  "hex": "#430541",
+  "rgb": [
+   67,
+   5,
+   65
+  ],
+  "note": "",
+  "lab": [
+   13.73,
+   35.3478,
+   -21.0705
+  ],
+  "family": "purple",
+  "family_gap": 13.71
+ },
+ {
+  "name": "powder pink",
+  "hex": "#ffb2d0",
+  "rgb": [
+   255,
+   178,
+   208
+  ],
+  "note": "",
+  "lab": [
+   80.5465,
+   32.2307,
+   -3.8045
+  ],
+  "family": "pink",
+  "family_gap": 11.1
+ },
+ {
+  "name": "reddish grey",
+  "hex": "#997570",
+  "rgb": [
+   153,
+   117,
+   112
+  ],
+  "note": "",
+  "lab": [
+   52.5806,
+   13.3399,
+   8.2062
+  ],
+  "family": "grey",
+  "family_gap": 8.0
+ },
+ {
+  "name": "liliac",
+  "hex": "#c48efd",
+  "rgb": [
+   196,
+   142,
+   253
+  ],
+  "note": "",
+  "lab": [
+   68.1484,
+   41.3649,
+   -47.7795
+  ],
+  "family": "purple",
+  "family_gap": 6.16
+ },
+ {
+  "name": "stormy blue",
+  "hex": "#507b9c",
+  "rgb": [
+   80,
+   123,
+   156
+  ],
+  "note": "",
+  "lab": [
+   49.824,
+   -5.4135,
+   -22.3429
+  ],
+  "family": "blue",
+  "family_gap": 9.17
+ },
+ {
+  "name": "custard",
+  "hex": "#fffd78",
+  "rgb": [
+   255,
+   253,
+   120
+  ],
+  "note": "",
+  "lab": [
+   97.1734,
+   -16.2177,
+   62.8707
+  ],
+  "family": "yellow",
+  "family_gap": 10.5
+ },
+ {
+  "name": "darkish pink",
+  "hex": "#da467d",
+  "rgb": [
+   218,
+   70,
+   125
+  ],
+  "note": "",
+  "lab": [
+   52.6929,
+   61.6226,
+   1.8418
+  ],
+  "family": "pink",
+  "family_gap": 13.3
+ },
+ {
+  "name": "deep brown",
+  "hex": "#410200",
+  "rgb": [
+   65,
+   2,
+   0
+  ],
+  "note": "",
+  "lab": [
+   10.3134,
+   29.1094,
+   16.2192
+  ],
+  "family": "brown",
+  "family_gap": 12.15
+ },
+ {
+  "name": "greenish beige",
+  "hex": "#c9d179",
+  "rgb": [
+   201,
+   209,
+   121
+  ],
+  "note": "",
+  "lab": [
+   81.5104,
+   -15.77,
+   42.6308
+  ],
+  "family": "green",
+  "family_gap": 3.76
+ },
+ {
+  "name": "manilla",
+  "hex": "#fffa86",
+  "rgb": [
+   255,
+   250,
+   134
+  ],
+  "note": "",
+  "lab": [
+   96.555,
+   -13.6047,
+   55.7905
+  ],
+  "family": "yellow",
+  "family_gap": 10.41
+ },
+ {
+  "name": "off blue",
+  "hex": "#5684ae",
+  "rgb": [
+   86,
+   132,
+   174
+  ],
+  "note": "",
+  "lab": [
+   53.5322,
+   -3.6652,
+   -27.0275
+  ],
+  "family": "blue",
+  "family_gap": 10.26
+ },
+ {
+  "name": "battleship grey",
+  "hex": "#6b7c85",
+  "rgb": [
+   107,
+   124,
+   133
+  ],
+  "note": "",
+  "lab": [
+   50.9605,
+   -4.1522,
+   -6.9806
+  ],
+  "family": "grey",
+  "family_gap": 36.17
+ },
+ {
+  "name": "browny green",
+  "hex": "#6f6c0a",
+  "rgb": [
+   111,
+   108,
+   10
+  ],
+  "note": "",
+  "lab": [
+   44.4139,
+   -9.7635,
+   48.2225
+  ],
+  "family": "green",
+  "family_gap": 4.41
+ },
+ {
+  "name": "bruise",
+  "hex": "#7e4071",
+  "rgb": [
+   126,
+   64,
+   113
+  ],
+  "note": "",
+  "lab": [
+   36.5455,
+   33.8566,
+   -16.4763
+  ],
+  "family": "purple",
+  "family_gap": 3.51
+ },
+ {
+  "name": "kelley green",
+  "hex": "#009337",
+  "rgb": [
+   0,
+   147,
+   55
+  ],
+  "note": "",
+  "lab": [
+   53.1059,
+   -53.3038,
+   38.6175
+  ],
+  "family": "green",
+  "family_gap": 15.92
+ },
+ {
+  "name": "acid yellow",
+  "hex": "#d0e429",
+  "rgb": [
+   208,
+   228,
+   41
+  ],
+  "note": "renamed from 'sickly yellow' (judgemental name)",
+  "lab": [
+   86.5322,
+   -27.439,
+   79.3933
+  ],
+  "family": "yellow",
+  "family_gap": 5.2
+ },
+ {
+  "name": "sunny yellow",
+  "hex": "#fff917",
+  "rgb": [
+   255,
+   249,
+   23
+  ],
+  "note": "",
+  "lab": [
+   95.611,
+   -18.4944,
+   91.4056
+  ],
+  "family": "yellow",
+  "family_gap": 11.58
+ },
+ {
+  "name": "azul",
+  "hex": "#1d5dec",
+  "rgb": [
+   29,
+   93,
+   236
+  ],
+  "note": "",
+  "lab": [
+   44.4416,
+   34.6775,
+   -77.0424
+  ],
+  "family": "blue",
+  "family_gap": 8.93
+ },
+ {
+  "name": "darkgreen",
+  "hex": "#054907",
+  "rgb": [
+   5,
+   73,
+   7
+  ],
+  "note": "",
+  "lab": [
+   26.1943,
+   -33.5043,
+   30.8806
+  ],
+  "family": "green",
+  "family_gap": 20.51
+ },
+ {
+  "name": "green/yellow",
+  "hex": "#b5ce08",
+  "rgb": [
+   181,
+   206,
+   8
+  ],
+  "note": "",
+  "lab": [
+   78.4523,
+   -28.8099,
+   77.4443
+  ],
+  "family": "green",
+  "family_gap": 1.07
+ },
+ {
+  "name": "lichen",
+  "hex": "#8fb67b",
+  "rgb": [
+   143,
+   182,
+   123
+  ],
+  "note": "",
+  "lab": [
+   69.9832,
+   -24.1285,
+   25.8953
+  ],
+  "family": "green",
+  "family_gap": 5.55
+ },
+ {
+  "name": "light light green",
+  "hex": "#c8ffb0",
+  "rgb": [
+   200,
+   255,
+   176
+  ],
+  "note": "",
+  "lab": [
+   94.7102,
+   -31.2967,
+   32.2845
+  ],
+  "family": "green",
+  "family_gap": 12.22
+ },
+ {
+  "name": "pale gold",
+  "hex": "#fdde6c",
+  "rgb": [
+   253,
+   222,
+   108
+  ],
+  "note": "",
+  "lab": [
+   89.0207,
+   -2.5787,
+   58.843
+  ],
+  "family": "yellow",
+  "family_gap": 12.74
+ },
+ {
+  "name": "sun yellow",
+  "hex": "#ffdf22",
+  "rgb": [
+   255,
+   223,
+   34
+  ],
+  "note": "",
+  "lab": [
+   88.9937,
+   -5.5557,
+   84.4876
+  ],
+  "family": "yellow",
+  "family_gap": 16.48
+ },
+ {
+  "name": "tan green",
+  "hex": "#a9be70",
+  "rgb": [
+   169,
+   190,
+   112
+  ],
+  "note": "",
+  "lab": [
+   73.8248,
+   -19.8085,
+   36.9784
+  ],
+  "family": "green",
+  "family_gap": 11.34
+ },
+ {
+  "name": "burple",
+  "hex": "#6832e3",
+  "rgb": [
+   104,
+   50,
+   227
+  ],
+  "note": "",
+  "lab": [
+   39.1909,
+   63.001,
+   -80.4057
+  ],
+  "family": "blue",
+  "family_gap": 1.07
+ },
+ {
+  "name": "butterscotch",
+  "hex": "#fdb147",
+  "rgb": [
+   253,
+   177,
+   71
+  ],
+  "note": "",
+  "lab": [
+   77.746,
+   18.4688,
+   62.838
+  ],
+  "family": "orange",
+  "family_gap": 3.77
+ },
+ {
+  "name": "toupe",
+  "hex": "#c7ac7d",
+  "rgb": [
+   199,
+   172,
+   125
+  ],
+  "note": "",
+  "lab": [
+   71.6416,
+   3.0906,
+   27.8133
+  ],
+  "family": "brown",
+  "family_gap": 10.74
+ },
+ {
+  "name": "dark cream",
+  "hex": "#fff39a",
+  "rgb": [
+   255,
+   243,
+   154
+  ],
+  "note": "",
+  "lab": [
+   95.0321,
+   -8.2368,
+   44.3351
+  ],
+  "family": "yellow",
+  "family_gap": 9.11
+ },
+ {
+  "name": "indian red",
+  "hex": "#850e04",
+  "rgb": [
+   133,
+   14,
+   4
+  ],
+  "note": "",
+  "lab": [
+   27.5986,
+   46.9434,
+   38.7109
+  ],
+  "family": "red",
+  "family_gap": 4.67
+ },
+ {
+  "name": "light lavendar",
+  "hex": "#efc0fe",
+  "rgb": [
+   239,
+   192,
+   254
+  ],
+  "note": "",
+  "lab": [
+   83.5505,
+   27.3987,
+   -24.1426
+  ],
+  "family": "purple",
+  "family_gap": 7.65
+ },
+ {
+  "name": "poison green",
+  "hex": "#40fd14",
+  "rgb": [
+   64,
+   253,
+   20
+  ],
+  "note": "",
+  "lab": [
+   87.6747,
+   -80.5953,
+   81.6233
+  ],
+  "family": "green",
+  "family_gap": 13.0
+ },
+ {
+  "name": "bright yellow green",
+  "hex": "#9dff00",
+  "rgb": [
+   157,
+   255,
+   0
+  ],
+  "note": "",
+  "lab": [
+   91.093,
+   -58.8891,
+   87.2621
+  ],
+  "family": "green",
+  "family_gap": 4.57
+ },
+ {
+  "name": "charcoal grey",
+  "hex": "#3c4142",
+  "rgb": [
+   60,
+   65,
+   66
+  ],
+  "note": "",
+  "lab": [
+   27.1148,
+   -1.8369,
+   -1.3238
+  ],
+  "family": "grey",
+  "family_gap": 15.73
+ },
+ {
+  "name": "squash",
+  "hex": "#f2ab15",
+  "rgb": [
+   242,
+   171,
+   21
+  ],
+  "note": "",
+  "lab": [
+   74.861,
+   15.4919,
+   75.4836
+  ],
+  "family": "orange",
+  "family_gap": 0.78
+ },
+ {
+  "name": "cinnamon",
+  "hex": "#ac4f06",
+  "rgb": [
+   172,
+   79,
+   6
+  ],
+  "note": "",
+  "lab": [
+   44.7671,
+   34.6803,
+   52.8863
+  ],
+  "family": "orange",
+  "family_gap": 1.11
+ },
+ {
+  "name": "light pea green",
+  "hex": "#c4fe82",
+  "rgb": [
+   196,
+   254,
+   130
+  ],
+  "note": "",
+  "lab": [
+   93.5508,
+   -38.0249,
+   53.0722
+  ],
+  "family": "green",
+  "family_gap": 9.34
+ },
+ {
+  "name": "radioactive green",
+  "hex": "#2cfa1f",
+  "rgb": [
+   44,
+   250,
+   31
+  ],
+  "note": "",
+  "lab": [
+   86.5068,
+   -81.8587,
+   78.9039
+  ],
+  "family": "green",
+  "family_gap": 13.86
+ },
+ {
+  "name": "raw sienna",
+  "hex": "#9a6200",
+  "rgb": [
+   154,
+   98,
+   0
+  ],
+  "note": "",
+  "lab": [
+   46.4525,
+   16.3014,
+   54.2188
+  ],
+  "family": "brown",
+  "family_gap": 4.75
+ },
+ {
+  "name": "baby purple",
+  "hex": "#ca9bf7",
+  "rgb": [
+   202,
+   155,
+   247
+  ],
+  "note": "",
+  "lab": [
+   71.3609,
+   34.6392,
+   -39.4361
+  ],
+  "family": "purple",
+  "family_gap": 9.42
+ },
+ {
+  "name": "cocoa",
+  "hex": "#875f42",
+  "rgb": [
+   135,
+   95,
+   66
+  ],
+  "note": "",
+  "lab": [
+   43.8413,
+   12.6653,
+   23.0202
+  ],
+  "family": "brown",
+  "family_gap": 5.15
+ },
+ {
+  "name": "light royal blue",
+  "hex": "#3a2efe",
+  "rgb": [
+   58,
+   46,
+   254
+  ],
+  "note": "",
+  "lab": [
+   37.8591,
+   68.2404,
+   -97.9792
+  ],
+  "family": "blue",
+  "family_gap": 6.01
+ },
+ {
+  "name": "orangeish",
+  "hex": "#fd8d49",
+  "rgb": [
+   253,
+   141,
+   73
+  ],
+  "note": "",
+  "lab": [
+   69.763,
+   37.2524,
+   53.5987
+  ],
+  "family": "orange",
+  "family_gap": 11.78
+ },
+ {
+  "name": "rust brown",
+  "hex": "#8b3103",
+  "rgb": [
+   139,
+   49,
+   3
+  ],
+  "note": "",
+  "lab": [
+   33.3334,
+   36.5184,
+   43.8716
+  ],
+  "family": "brown",
+  "family_gap": 5.64
+ },
+ {
+  "name": "sand brown",
+  "hex": "#cba560",
+  "rgb": [
+   203,
+   165,
+   96
+  ],
+  "note": "",
+  "lab": [
+   69.7898,
+   5.515,
+   40.743
+  ],
+  "family": "brown",
+  "family_gap": 8.8
+ },
+ {
+  "name": "swamp",
+  "hex": "#698339",
+  "rgb": [
+   105,
+   131,
+   57
+  ],
+  "note": "",
+  "lab": [
+   51.3031,
+   -21.8329,
+   36.434
+  ],
+  "family": "green",
+  "family_gap": 11.71
+ },
+ {
+  "name": "tealish green",
+  "hex": "#0cdc73",
+  "rgb": [
+   12,
+   220,
+   115
+  ],
+  "note": "",
+  "lab": [
+   77.5803,
+   -67.3825,
+   39.1557
+  ],
+  "family": "green",
+  "family_gap": 9.8
+ },
+ {
+  "name": "burnt siena",
+  "hex": "#b75203",
+  "rgb": [
+   183,
+   82,
+   3
+  ],
+  "note": "",
+  "lab": [
+   47.1164,
+   37.5311,
+   55.9995
+  ],
+  "family": "orange",
+  "family_gap": 3.03
+ },
+ {
+  "name": "camo",
+  "hex": "#7f8f4e",
+  "rgb": [
+   127,
+   143,
+   78
+  ],
+  "note": "",
+  "lab": [
+   56.7888,
+   -16.6009,
+   32.5663
+  ],
+  "family": "green",
+  "family_gap": 6.24
+ },
+ {
+  "name": "dusk blue",
+  "hex": "#26538d",
+  "rgb": [
+   38,
+   83,
+   141
+  ],
+  "note": "",
+  "lab": [
+   35.0465,
+   5.308,
+   -36.6724
+  ],
+  "family": "blue",
+  "family_gap": 15.54
+ },
+ {
+  "name": "fern",
+  "hex": "#63a950",
+  "rgb": [
+   99,
+   169,
+   80
+  ],
+  "note": "",
+  "lab": [
+   63.0174,
+   -39.3759,
+   38.7932
+  ],
+  "family": "green",
+  "family_gap": 8.49
+ },
+ {
+  "name": "old rose",
+  "hex": "#c87f89",
+  "rgb": [
+   200,
+   127,
+   137
+  ],
+  "note": "",
+  "lab": [
+   61.0141,
+   29.5479,
+   6.4876
+  ],
+  "family": "pink",
+  "family_gap": 10.46
+ },
+ {
+  "name": "pale light green",
+  "hex": "#b1fc99",
+  "rgb": [
+   177,
+   252,
+   153
+  ],
+  "note": "",
+  "lab": [
+   92.2507,
+   -40.8251,
+   40.22
+  ],
+  "family": "green",
+  "family_gap": 11.18
+ },
+ {
+  "name": "peachy pink",
+  "hex": "#ff9a8a",
+  "rgb": [
+   255,
+   154,
+   138
+  ],
+  "note": "",
+  "lab": [
+   73.6791,
+   36.0368,
+   24.5723
+  ],
+  "family": "pink",
+  "family_gap": 11.12
+ },
+ {
+  "name": "rosy pink",
+  "hex": "#f6688e",
+  "rgb": [
+   246,
+   104,
+   142
+  ],
+  "note": "",
+  "lab": [
+   62.8827,
+   57.7102,
+   7.1258
+  ],
+  "family": "pink",
+  "family_gap": 13.69
+ },
+ {
+  "name": "light bluish green",
+  "hex": "#76fda8",
+  "rgb": [
+   118,
+   253,
+   168
+  ],
+  "note": "",
+  "lab": [
+   90.289,
+   -55.4245,
+   29.712
+  ],
+  "family": "green",
+  "family_gap": 4.02
+ },
+ {
+  "name": "light bright green",
+  "hex": "#53fe5c",
+  "rgb": [
+   83,
+   254,
+   92
+  ],
+  "note": "",
+  "lab": [
+   88.6834,
+   -73.6162,
+   62.8633
+  ],
+  "family": "green",
+  "family_gap": 13.11
+ },
+ {
+  "name": "light neon green",
+  "hex": "#4efd54",
+  "rgb": [
+   78,
+   253,
+   84
+  ],
+  "note": "",
+  "lab": [
+   88.2137,
+   -74.9209,
+   65.4631
+  ],
+  "family": "green",
+  "family_gap": 13.68
+ },
+ {
+  "name": "light seafoam",
+  "hex": "#a0febf",
+  "rgb": [
+   160,
+   254,
+   191
+  ],
+  "note": "",
+  "lab": [
+   92.6273,
+   -40.8788,
+   21.5149
+  ],
+  "family": "green",
+  "family_gap": 3.19
+ },
+ {
+  "name": "tiffany blue",
+  "hex": "#7bf2da",
+  "rgb": [
+   123,
+   242,
+   218
+  ],
+  "note": "",
+  "lab": [
+   88.3413,
+   -39.3098,
+   1.2559
+  ],
+  "family": "blue",
+  "family_gap": 12.21
+ },
+ {
+  "name": "washed out green",
+  "hex": "#bcf5a6",
+  "rgb": [
+   188,
+   245,
+   166
+  ],
+  "note": "",
+  "lab": [
+   91.1208,
+   -32.1611,
+   32.3787
+  ],
+  "family": "green",
+  "family_gap": 11.37
+ },
+ {
+  "name": "browny orange",
+  "hex": "#ca6b02",
+  "rgb": [
+   202,
+   107,
+   2
+  ],
+  "note": "",
+  "lab": [
+   55.1509,
+   32.3226,
+   62.6069
+  ],
+  "family": "orange",
+  "family_gap": 6.24
+ },
+ {
+  "name": "nice blue",
+  "hex": "#107ab0",
+  "rgb": [
+   16,
+   122,
+   176
+  ],
+  "note": "",
+  "lab": [
+   48.4658,
+   -7.613,
+   -36.2541
+  ],
+  "family": "blue",
+  "family_gap": 14.41
+ },
+ {
+  "name": "sapphire",
+  "hex": "#2138ab",
+  "rgb": [
+   33,
+   56,
+   171
+  ],
+  "note": "",
+  "lab": [
+   29.6433,
+   34.4183,
+   -63.5864
+  ],
+  "family": "blue",
+  "family_gap": 4.97
+ },
+ {
+  "name": "greyish teal",
+  "hex": "#719f91",
+  "rgb": [
+   113,
+   159,
+   145
+  ],
+  "note": "",
+  "lab": [
+   61.9562,
+   -18.5977,
+   2.328
+  ],
+  "family": "grey",
+  "family_gap": 5.57
+ },
+ {
+  "name": "orangey yellow",
+  "hex": "#fdb915",
+  "rgb": [
+   253,
+   185,
+   21
+  ],
+  "note": "",
+  "lab": [
+   79.4055,
+   12.8447,
+   79.3848
+  ],
+  "family": "yellow",
+  "family_gap": 5.27
+ },
+ {
+  "name": "parchment",
+  "hex": "#fefcaf",
+  "rgb": [
+   254,
+   252,
+   175
+  ],
+  "note": "",
+  "lab": [
+   97.546,
+   -10.706,
+   37.2105
+  ],
+  "family": "yellow",
+  "family_gap": 4.88
+ },
+ {
+  "name": "straw",
+  "hex": "#fcf679",
+  "rgb": [
+   252,
+   246,
+   121
+  ],
+  "note": "",
+  "lab": [
+   95.1557,
+   -13.9212,
+   60.0291
+  ],
+  "family": "yellow",
+  "family_gap": 9.53
+ },
+ {
+  "name": "very dark brown",
+  "hex": "#1d0200",
+  "rgb": [
+   29,
+   2,
+   0
+  ],
+  "note": "",
+  "lab": [
+   2.7517,
+   9.7842,
+   4.3017
+  ],
+  "family": "brown",
+  "family_gap": 11.48
+ },
+ {
+  "name": "terracota",
+  "hex": "#cb6843",
+  "rgb": [
+   203,
+   104,
+   67
+  ],
+  "note": "",
+  "lab": [
+   55.0748,
+   36.2968,
+   38.3021
+  ],
+  "family": "orange",
+  "family_gap": 0.37
+ },
+ {
+  "name": "clear blue",
+  "hex": "#247afd",
+  "rgb": [
+   36,
+   122,
+   253
+  ],
+  "note": "",
+  "lab": [
+   53.3694,
+   23.1201,
+   -71.9776
+  ],
+  "family": "blue",
+  "family_gap": 15.23
+ },
+ {
+  "name": "creme",
+  "hex": "#ffffb6",
+  "rgb": [
+   255,
+   255,
+   182
+  ],
+  "note": "",
+  "lab": [
+   98.4947,
+   -10.9582,
+   34.9962
+  ],
+  "family": "yellow",
+  "family_gap": 3.33
+ },
+ {
+  "name": "foam green",
+  "hex": "#90fda9",
+  "rgb": [
+   144,
+   253,
+   169
+  ],
+  "note": "",
+  "lab": [
+   91.2544,
+   -48.7338,
+   30.6721
+  ],
+  "family": "green",
+  "family_gap": 5.7
+ },
+ {
+  "name": "grey/green",
+  "hex": "#86a17d",
+  "rgb": [
+   134,
+   161,
+   125
+  ],
+  "note": "",
+  "lab": [
+   63.3749,
+   -16.4087,
+   15.71
+  ],
+  "family": "grey",
+  "family_gap": 0.62
+ },
+ {
+  "name": "light gold",
+  "hex": "#fddc5c",
+  "rgb": [
+   253,
+   220,
+   92
+  ],
+  "note": "",
+  "lab": [
+   88.3722,
+   -2.6211,
+   65.1441
+  ],
+  "family": "yellow",
+  "family_gap": 13.1
+ },
+ {
+  "name": "seafoam blue",
+  "hex": "#78d1b6",
+  "rgb": [
+   120,
+   209,
+   182
+  ],
+  "note": "",
+  "lab": [
+   77.8581,
+   -33.0519,
+   5.0765
+  ],
+  "family": "blue",
+  "family_gap": 10.32
+ },
+ {
+  "name": "topaz",
+  "hex": "#13bbaf",
+  "rgb": [
+   19,
+   187,
+   175
+  ],
+  "note": "",
+  "lab": [
+   68.5874,
+   -40.9611,
+   -4.9616
+  ],
+  "family": "blue",
+  "family_gap": 4.3
+ },
+ {
+  "name": "violet pink",
+  "hex": "#fb5ffc",
+  "rgb": [
+   251,
+   95,
+   252
+  ],
+  "note": "",
+  "lab": [
+   66.3069,
+   77.562,
+   -49.6949
+  ],
+  "family": "pink",
+  "family_gap": 9.1
+ },
+ {
+  "name": "wintergreen",
+  "hex": "#20f986",
+  "rgb": [
+   32,
+   249,
+   134
+  ],
+  "note": "",
+  "lab": [
+   86.8887,
+   -72.6618,
+   41.7423
+  ],
+  "family": "green",
+  "family_gap": 6.56
+ },
+ {
+  "name": "yellow tan",
+  "hex": "#ffe36e",
+  "rgb": [
+   255,
+   227,
+   110
+  ],
+  "note": "",
+  "lab": [
+   90.4705,
+   -4.1436,
+   59.6443
+  ],
+  "family": "yellow",
+  "family_gap": 15.11
+ },
+ {
+  "name": "dark fuchsia",
+  "hex": "#9d0759",
+  "rgb": [
+   157,
+   7,
+   89
+  ],
+  "note": "",
+  "lab": [
+   34.0688,
+   59.0112,
+   -4.4178
+  ],
+  "family": "red",
+  "family_gap": 0.02
+ },
+ {
+  "name": "indigo blue",
+  "hex": "#3a18b1",
+  "rgb": [
+   58,
+   24,
+   177
+  ],
+  "note": "",
+  "lab": [
+   25.9428,
+   55.3103,
+   -73.2424
+  ],
+  "family": "blue",
+  "family_gap": 10.44
+ },
+ {
+  "name": "light yellowish green",
+  "hex": "#c2ff89",
+  "rgb": [
+   194,
+   255,
+   137
+  ],
+  "note": "",
+  "lab": [
+   93.7949,
+   -38.4097,
+   50.0729
+  ],
+  "family": "green",
+  "family_gap": 10.41
+ },
+ {
+  "name": "pale magenta",
+  "hex": "#d767ad",
+  "rgb": [
+   215,
+   103,
+   173
+  ],
+  "note": "",
+  "lab": [
+   59.1265,
+   52.1683,
+   -16.7975
+  ],
+  "family": "pink",
+  "family_gap": 5.49
+ },
+ {
+  "name": "rich purple",
+  "hex": "#720058",
+  "rgb": [
+   114,
+   0,
+   88
+  ],
+  "note": "",
+  "lab": [
+   24.5826,
+   50.4161,
+   -19.0425
+  ],
+  "family": "purple",
+  "family_gap": 8.94
+ },
+ {
+  "name": "sunflower yellow",
+  "hex": "#ffda03",
+  "rgb": [
+   255,
+   218,
+   3
+  ],
+  "note": "",
+  "lab": [
+   87.6835,
+   -3.421,
+   87.4238
+  ],
+  "family": "yellow",
+  "family_gap": 16.45
+ },
+ {
+  "name": "green/blue",
+  "hex": "#01c08d",
+  "rgb": [
+   1,
+   192,
+   141
+  ],
+  "note": "",
+  "lab": [
+   69.2043,
+   -52.6896,
+   14.4941
+  ],
+  "family": "green",
+  "family_gap": 1.82
+ },
+ {
+  "name": "leather",
+  "hex": "#ac7434",
+  "rgb": [
+   172,
+   116,
+   52
+  ],
+  "note": "",
+  "lab": [
+   53.5025,
+   15.9121,
+   43.1328
+  ],
+  "family": "brown",
+  "family_gap": 2.79
+ },
+ {
+  "name": "racing green",
+  "hex": "#014600",
+  "rgb": [
+   1,
+   70,
+   0
+  ],
+  "note": "",
+  "lab": [
+   24.911,
+   -33.7896,
+   32.5009
+  ],
+  "family": "green",
+  "family_gap": 21.33
+ },
+ {
+  "name": "vivid purple",
+  "hex": "#9900fa",
+  "rgb": [
+   153,
+   0,
+   250
+  ],
+  "note": "",
+  "lab": [
+   43.7624,
+   84.3095,
+   -85.672
+  ],
+  "family": "purple",
+  "family_gap": 7.26
+ },
+ {
+  "name": "dark royal blue",
+  "hex": "#02066f",
+  "rgb": [
+   2,
+   6,
+   111
+  ],
+  "note": "",
+  "lab": [
+   11.2114,
+   40.0067,
+   -56.6745
+  ],
+  "family": "blue",
+  "family_gap": 9.59
+ },
+ {
+  "name": "hazel",
+  "hex": "#8e7618",
+  "rgb": [
+   142,
+   118,
+   24
+  ],
+  "note": "",
+  "lab": [
+   50.4213,
+   -0.2445,
+   50.6314
+  ],
+  "family": "brown",
+  "family_gap": 4.87
+ },
+ {
+  "name": "muted pink",
+  "hex": "#d1768f",
+  "rgb": [
+   209,
+   118,
+   143
+  ],
+  "note": "",
+  "lab": [
+   60.3336,
+   38.4425,
+   2.2044
+  ],
+  "family": "pink",
+  "family_gap": 14.3
+ },
+ {
+  "name": "canary",
+  "hex": "#fdff63",
+  "rgb": [
+   253,
+   255,
+   99
+  ],
+  "note": "",
+  "lab": [
+   97.3506,
+   -19.429,
+   71.8774
+  ],
+  "family": "yellow",
+  "family_gap": 8.24
+ },
+ {
+  "name": "cool grey",
+  "hex": "#95a3a6",
+  "rgb": [
+   149,
+   163,
+   166
+  ],
+  "note": "",
+  "lab": [
+   66.0103,
+   -4.309,
+   -3.2426
+  ],
+  "family": "grey",
+  "family_gap": 23.64
+ },
+ {
+  "name": "dark taupe",
+  "hex": "#7f684e",
+  "rgb": [
+   127,
+   104,
+   78
+  ],
+  "note": "",
+  "lab": [
+   45.5831,
+   5.2209,
+   18.1
+  ],
+  "family": "brown",
+  "family_gap": 2.87
+ },
+ {
+  "name": "darkish purple",
+  "hex": "#751973",
+  "rgb": [
+   117,
+   25,
+   115
+  ],
+  "note": "",
+  "lab": [
+   28.6817,
+   49.4178,
+   -30.1309
+  ],
+  "family": "purple",
+  "family_gap": 10.08
+ },
+ {
+  "name": "true green",
+  "hex": "#089404",
+  "rgb": [
+   8,
+   148,
+   4
+  ],
+  "note": "",
+  "lab": [
+   53.2114,
+   -56.8109,
+   54.8457
+  ],
+  "family": "green",
+  "family_gap": 18.25
+ },
+ {
+  "name": "coral pink",
+  "hex": "#ff6163",
+  "rgb": [
+   255,
+   97,
+   99
+  ],
+  "note": "",
+  "lab": [
+   62.2623,
+   60.1849,
+   31.1567
+  ],
+  "family": "pink",
+  "family_gap": 4.64
+ },
+ {
+  "name": "dark sage",
+  "hex": "#598556",
+  "rgb": [
+   89,
+   133,
+   86
+  ],
+  "note": "",
+  "lab": [
+   51.3484,
+   -25.0685,
+   20.6781
+  ],
+  "family": "green",
+  "family_gap": 5.52
+ },
+ {
+  "name": "dark slate blue",
+  "hex": "#214761",
+  "rgb": [
+   33,
+   71,
+   97
+  ],
+  "note": "",
+  "lab": [
+   28.624,
+   -4.5249,
+   -19.3246
+  ],
+  "family": "blue",
+  "family_gap": 12.39
+ },
+ {
+  "name": "flat blue",
+  "hex": "#3c73a8",
+  "rgb": [
+   60,
+   115,
+   168
+  ],
+  "note": "",
+  "lab": [
+   47.0391,
+   -1.1492,
+   -33.7638
+  ],
+  "family": "blue",
+  "family_gap": 13.97
+ },
+ {
+  "name": "mushroom",
+  "hex": "#ba9e88",
+  "rgb": [
+   186,
+   158,
+   136
+  ],
+  "note": "",
+  "lab": [
+   67.029,
+   6.9334,
+   15.3372
+  ],
+  "family": "brown",
+  "family_gap": 3.92
+ },
+ {
+  "name": "rich blue",
+  "hex": "#021bf9",
+  "rgb": [
+   2,
+   27,
+   249
+  ],
+  "note": "",
+  "lab": [
+   33.2137,
+   72.403,
+   -102.9565
+  ],
+  "family": "blue",
+  "family_gap": 9.17
+ },
+ {
+  "name": "dirty purple",
+  "hex": "#734a65",
+  "rgb": [
+   115,
+   74,
+   101
+  ],
+  "note": "",
+  "lab": [
+   36.8962,
+   21.906,
+   -8.5643
+  ],
+  "family": "purple",
+  "family_gap": 9.2
+ },
+ {
+  "name": "greenblue",
+  "hex": "#23c48b",
+  "rgb": [
+   35,
+   196,
+   139
+  ],
+  "note": "",
+  "lab": [
+   70.6645,
+   -52.8,
+   17.6406
+  ],
+  "family": "green",
+  "family_gap": 3.11
+ },
+ {
+  "name": "light khaki",
+  "hex": "#e6f2a2",
+  "rgb": [
+   230,
+   242,
+   162
+  ],
+  "note": "",
+  "lab": [
+   92.9864,
+   -16.2987,
+   37.3531
+  ],
+  "family": "yellow",
+  "family_gap": 0.78
+ },
+ {
+  "name": "warm blue",
+  "hex": "#4b57db",
+  "rgb": [
+   75,
+   87,
+   219
+  ],
+  "note": "",
+  "lab": [
+   43.3993,
+   36.8107,
+   -69.0365
+  ],
+  "family": "blue",
+  "family_gap": 7.91
+ },
+ {
+  "name": "dark hot pink",
+  "hex": "#d90166",
+  "rgb": [
+   217,
+   1,
+   102
+  ],
+  "note": "",
+  "lab": [
+   46.6219,
+   74.3386,
+   7.0962
+  ],
+  "family": "pink",
+  "family_gap": 8.89
+ },
+ {
+  "name": "deep sea blue",
+  "hex": "#015482",
+  "rgb": [
+   1,
+   84,
+   130
+  ],
+  "note": "",
+  "lab": [
+   33.8969,
+   -3.3962,
+   -31.8112
+  ],
+  "family": "blue",
+  "family_gap": 15.07
+ },
+ {
+  "name": "carmine",
+  "hex": "#9d0216",
+  "rgb": [
+   157,
+   2,
+   22
+  ],
+  "note": "",
+  "lab": [
+   32.4126,
+   55.8272,
+   36.3895
+  ],
+  "family": "red",
+  "family_gap": 5.07
+ },
+ {
+  "name": "dark yellow green",
+  "hex": "#728f02",
+  "rgb": [
+   114,
+   143,
+   2
+  ],
+  "note": "",
+  "lab": [
+   55.3051,
+   -26.8999,
+   58.4169
+  ],
+  "family": "green",
+  "family_gap": 13.55
+ },
+ {
+  "name": "pale peach",
+  "hex": "#ffe5ad",
+  "rgb": [
+   255,
+   229,
+   173
+  ],
+  "note": "",
+  "lab": [
+   91.8263,
+   0.9357,
+   30.6039
+  ],
+  "family": "yellow",
+  "family_gap": 1.01
+ },
+ {
+  "name": "plum purple",
+  "hex": "#4e0550",
+  "rgb": [
+   78,
+   5,
+   80
+  ],
+  "note": "",
+  "lab": [
+   17.0243,
+   40.4443,
+   -26.0848
+  ],
+  "family": "purple",
+  "family_gap": 14.11
+ },
+ {
+  "name": "golden rod",
+  "hex": "#f9bc08",
+  "rgb": [
+   249,
+   188,
+   8
+  ],
+  "note": "",
+  "lab": [
+   79.6842,
+   9.4422,
+   81.0237
+  ],
+  "family": "yellow",
+  "family_gap": 5.2
+ },
+ {
+  "name": "neon red",
+  "hex": "#ff073a",
+  "rgb": [
+   255,
+   7,
+   58
+  ],
+  "note": "",
+  "lab": [
+   53.7259,
+   80.532,
+   44.2109
+  ],
+  "family": "red",
+  "family_gap": 5.28
+ },
+ {
+  "name": "old pink",
+  "hex": "#c77986",
+  "rgb": [
+   199,
+   121,
+   134
+  ],
+  "note": "",
+  "lab": [
+   59.4691,
+   32.0319,
+   5.9805
+  ],
+  "family": "pink",
+  "family_gap": 12.53
+ },
+ {
+  "name": "very pale blue",
+  "hex": "#d6fffe",
+  "rgb": [
+   214,
+   255,
+   254
+  ],
+  "note": "",
+  "lab": [
+   97.2162,
+   -13.2196,
+   -3.8908
+  ],
+  "family": "blue",
+  "family_gap": 13.24
+ },
+ {
+  "name": "blood orange",
+  "hex": "#fe4b03",
+  "rgb": [
+   254,
+   75,
+   3
+  ],
+  "note": "",
+  "lab": [
+   58.1409,
+   65.463,
+   68.5327
+  ],
+  "family": "orange",
+  "family_gap": 4.73
+ },
+ {
+  "name": "grapefruit",
+  "hex": "#fd5956",
+  "rgb": [
+   253,
+   89,
+   86
+  ],
+  "note": "",
+  "lab": [
+   60.5153,
+   62.0683,
+   36.2206
+  ],
+  "family": "red",
+  "family_gap": 0.01
+ },
+ {
+  "name": "sand yellow",
+  "hex": "#fce166",
+  "rgb": [
+   252,
+   225,
+   102
+  ],
+  "note": "",
+  "lab": [
+   89.6291,
+   -4.9152,
+   62.1863
+  ],
+  "family": "yellow",
+  "family_gap": 15.34
+ },
+ {
+  "name": "clay brown",
+  "hex": "#b2713d",
+  "rgb": [
+   178,
+   113,
+   61
+  ],
+  "note": "",
+  "lab": [
+   53.6131,
+   20.7582,
+   38.9148
+  ],
+  "family": "brown",
+  "family_gap": 6.97
+ },
+ {
+  "name": "dark blue grey",
+  "hex": "#1f3b4d",
+  "rgb": [
+   31,
+   59,
+   77
+  ],
+  "note": "",
+  "lab": [
+   23.5223,
+   -4.5092,
+   -14.2072
+  ],
+  "family": "blue",
+  "family_gap": 5.32
+ },
+ {
+  "name": "flat green",
+  "hex": "#699d4c",
+  "rgb": [
+   105,
+   157,
+   76
+  ],
+  "note": "",
+  "lab": [
+   59.5612,
+   -32.3874,
+   36.6822
+  ],
+  "family": "green",
+  "family_gap": 9.78
+ },
+ {
+  "name": "light green blue",
+  "hex": "#56fca2",
+  "rgb": [
+   86,
+   252,
+   162
+  ],
+  "note": "",
+  "lab": [
+   89.0206,
+   -62.492,
+   30.8711
+  ],
+  "family": "green",
+  "family_gap": 3.84
+ },
+ {
+  "name": "warm pink",
+  "hex": "#fb5581",
+  "rgb": [
+   251,
+   85,
+   129
+  ],
+  "note": "",
+  "lab": [
+   60.4191,
+   65.9756,
+   11.269
+  ],
+  "family": "pink",
+  "family_gap": 11.75
+ },
+ {
+  "name": "dodger blue",
+  "hex": "#3e82fc",
+  "rgb": [
+   62,
+   130,
+   252
+  ],
+  "note": "",
+  "lab": [
+   56.1055,
+   20.0574,
+   -66.9682
+  ],
+  "family": "blue",
+  "family_gap": 14.59
+ },
+ {
+  "name": "ice",
+  "hex": "#d6fffa",
+  "rgb": [
+   214,
+   255,
+   250
+  ],
+  "note": "",
+  "lab": [
+   97.1131,
+   -14.0117,
+   -1.9839
+  ],
+  "family": "blue",
+  "family_gap": 11.59
+ },
+ {
+  "name": "metallic blue",
+  "hex": "#4f738e",
+  "rgb": [
+   79,
+   115,
+   142
+  ],
+  "note": "",
+  "lab": [
+   46.8123,
+   -5.2014,
+   -18.7358
+  ],
+  "family": "blue",
+  "family_gap": 8.42
+ },
+ {
+  "name": "pale salmon",
+  "hex": "#ffb19a",
+  "rgb": [
+   255,
+   177,
+   154
+  ],
+  "note": "",
+  "lab": [
+   79.0628,
+   25.7191,
+   23.2389
+  ],
+  "family": "pink",
+  "family_gap": 7.06
+ },
+ {
+  "name": "sap green",
+  "hex": "#5c8b15",
+  "rgb": [
+   92,
+   139,
+   21
+  ],
+  "note": "",
+  "lab": [
+   52.7241,
+   -33.5491,
+   52.0246
+  ],
+  "family": "green",
+  "family_gap": 16.6
+ },
+ {
+  "name": "algae",
+  "hex": "#54ac68",
+  "rgb": [
+   84,
+   172,
+   104
+  ],
+  "note": "",
+  "lab": [
+   63.6634,
+   -41.5535,
+   27.0916
+  ],
+  "family": "green",
+  "family_gap": 6.48
+ },
+ {
+  "name": "bluey grey",
+  "hex": "#89a0b0",
+  "rgb": [
+   137,
+   160,
+   176
+  ],
+  "note": "",
+  "lab": [
+   64.6395,
+   -4.439,
+   -10.9634
+  ],
+  "family": "grey",
+  "family_gap": 10.27
+ },
+ {
+  "name": "greeny grey",
+  "hex": "#7ea07a",
+  "rgb": [
+   126,
+   160,
+   122
+  ],
+  "note": "",
+  "lab": [
+   62.4927,
+   -19.3139,
+   16.0698
+  ],
+  "family": "grey",
+  "family_gap": 1.91
+ },
+ {
+  "name": "highlighter green",
+  "hex": "#1bfc06",
+  "rgb": [
+   27,
+   252,
+   6
+  ],
+  "note": "",
+  "lab": [
+   86.9316,
+   -84.2871,
+   82.1257
+  ],
+  "family": "green",
+  "family_gap": 13.85
+ },
+ {
+  "name": "light light blue",
+  "hex": "#cafffb",
+  "rgb": [
+   202,
+   255,
+   251
+  ],
+  "note": "",
+  "lab": [
+   96.4272,
+   -17.4294,
+   -3.5886
+  ],
+  "family": "blue",
+  "family_gap": 15.28
+ },
+ {
+  "name": "light mint",
+  "hex": "#b6ffbb",
+  "rgb": [
+   182,
+   255,
+   187
+  ],
+  "note": "",
+  "lab": [
+   93.9059,
+   -35.4438,
+   25.4817
+  ],
+  "family": "green",
+  "family_gap": 6.57
+ },
+ {
+  "name": "raw umber",
+  "hex": "#a75e09",
+  "rgb": [
+   167,
+   94,
+   9
+  ],
+  "note": "",
+  "lab": [
+   47.2886,
+   24.5386,
+   53.5184
+  ],
+  "family": "brown",
+  "family_gap": 6.21
+ },
+ {
+  "name": "vivid blue",
+  "hex": "#152eff",
+  "rgb": [
+   21,
+   46,
+   255
+  ],
+  "note": "",
+  "lab": [
+   36.6185,
+   67.2613,
+   -100.6403
+  ],
+  "family": "blue",
+  "family_gap": 7.51
+ },
+ {
+  "name": "deep lavender",
+  "hex": "#8d5eb7",
+  "rgb": [
+   141,
+   94,
+   183
+  ],
+  "note": "",
+  "lab": [
+   48.3695,
+   36.5147,
+   -40.0077
+  ],
+  "family": "purple",
+  "family_gap": 3.9
+ },
+ {
+  "name": "dull teal",
+  "hex": "#5f9e8f",
+  "rgb": [
+   95,
+   158,
+   143
+  ],
+  "note": "",
+  "lab": [
+   60.6665,
+   -23.9141,
+   1.4662
+  ],
+  "family": "grey",
+  "family_gap": 6.93
+ },
+ {
+  "name": "light greenish blue",
+  "hex": "#63f7b4",
+  "rgb": [
+   99,
+   247,
+   180
+  ],
+  "note": "",
+  "lab": [
+   88.1941,
+   -54.728,
+   20.653
+  ],
+  "family": "blue",
+  "family_gap": 3.18
+ },
+ {
+  "name": "mud green",
+  "hex": "#606602",
+  "rgb": [
+   96,
+   102,
+   2
+  ],
+  "note": "",
+  "lab": [
+   41.2065,
+   -13.8411,
+   47.059
+  ],
+  "family": "green",
+  "family_gap": 4.78
+ },
+ {
+  "name": "pinky",
+  "hex": "#fc86aa",
+  "rgb": [
+   252,
+   134,
+   170
+  ],
+  "note": "",
+  "lab": [
+   69.9285,
+   48.5949,
+   1.507
+  ],
+  "family": "pink",
+  "family_gap": 16.71
+ },
+ {
+  "name": "red wine",
+  "hex": "#8c0034",
+  "rgb": [
+   140,
+   0,
+   52
+  ],
+  "note": "",
+  "lab": [
+   28.9624,
+   53.0268,
+   12.3376
+  ],
+  "family": "red",
+  "family_gap": 8.1
+ },
+ {
+  "name": "tan brown",
+  "hex": "#ab7e4c",
+  "rgb": [
+   171,
+   126,
+   76
+  ],
+  "note": "",
+  "lab": [
+   56.1892,
+   11.5696,
+   33.8073
+  ],
+  "family": "brown",
+  "family_gap": 9.32
+ },
+ {
+  "name": "darkblue",
+  "hex": "#030764",
+  "rgb": [
+   3,
+   7,
+   100
+  ],
+  "note": "",
+  "lab": [
+   9.7309,
+   36.0576,
+   -51.8923
+  ],
+  "family": "blue",
+  "family_gap": 8.3
+ },
+ {
+  "name": "rosa",
+  "hex": "#fe86a4",
+  "rgb": [
+   254,
+   134,
+   164
+  ],
+  "note": "",
+  "lab": [
+   70.0365,
+   48.5618,
+   5.0581
+  ],
+  "family": "pink",
+  "family_gap": 15.27
+ },
+ {
+  "name": "lipstick",
+  "hex": "#d5174e",
+  "rgb": [
+   213,
+   23,
+   78
+  ],
+  "note": "",
+  "lab": [
+   46.0545,
+   69.5989,
+   21.0919
+  ],
+  "family": "red",
+  "family_gap": 0.75
+ },
+ {
+  "name": "pale mauve",
+  "hex": "#fed0fc",
+  "rgb": [
+   254,
+   208,
+   252
+  ],
+  "note": "",
+  "lab": [
+   88.5482,
+   23.3998,
+   -15.4007
+  ],
+  "family": "purple",
+  "family_gap": 7.17
+ },
+ {
+  "name": "claret",
+  "hex": "#680018",
+  "rgb": [
+   104,
+   0,
+   24
+  ],
+  "note": "",
+  "lab": [
+   20.0799,
+   42.1613,
+   18.515
+  ],
+  "family": "red",
+  "family_gap": 4.27
+ },
+ {
+  "name": "dandelion",
+  "hex": "#fedf08",
+  "rgb": [
+   254,
+   223,
+   8
+  ],
+  "note": "",
+  "lab": [
+   88.858,
+   -6.3172,
+   87.8174
+  ],
+  "family": "yellow",
+  "family_gap": 15.65
+ },
+ {
+  "name": "orangered",
+  "hex": "#fe420f",
+  "rgb": [
+   254,
+   66,
+   15
+  ],
+  "note": "",
+  "lab": [
+   57.0771,
+   68.5698,
+   65.4826
+  ],
+  "family": "orange",
+  "family_gap": 1.73
+ },
+ {
+  "name": "ruby",
+  "hex": "#ca0147",
+  "rgb": [
+   202,
+   1,
+   71
+  ],
+  "note": "",
+  "lab": [
+   42.8132,
+   68.9945,
+   20.7832
+  ],
+  "family": "red",
+  "family_gap": 4.08
+ },
+ {
+  "name": "dark",
+  "hex": "#1b2431",
+  "rgb": [
+   27,
+   36,
+   49
+  ],
+  "note": "",
+  "lab": [
+   13.9231,
+   0.15,
+   -9.8071
+  ],
+  "family": "grey",
+  "family_gap": 0.24
+ },
+ {
+  "name": "greenish turquoise",
+  "hex": "#00fbb0",
+  "rgb": [
+   0,
+   251,
+   176
+  ],
+  "note": "",
+  "lab": [
+   88.0306,
+   -66.568,
+   22.2773
+  ],
+  "family": "green",
+  "family_gap": 0.7
+ },
+ {
+  "name": "pastel red",
+  "hex": "#db5856",
+  "rgb": [
+   219,
+   88,
+   86
+  ],
+  "note": "",
+  "lab": [
+   54.7738,
+   51.2001,
+   27.8321
+  ],
+  "family": "red",
+  "family_gap": 7.06
+ },
+ {
+  "name": "bright cyan",
+  "hex": "#41fdfe",
+  "rgb": [
+   65,
+   253,
+   254
+  ],
+  "note": "",
+  "lab": [
+   91.0213,
+   -44.1556,
+   -13.6984
+  ],
+  "family": "blue",
+  "family_gap": 19.7
+ },
+ {
+  "name": "dark coral",
+  "hex": "#cf524e",
+  "rgb": [
+   207,
+   82,
+   78
+  ],
+  "note": "",
+  "lab": [
+   51.6672,
+   49.2302,
+   28.1181
+  ],
+  "family": "red",
+  "family_gap": 6.34
+ },
+ {
+  "name": "algae green",
+  "hex": "#21c36f",
+  "rgb": [
+   33,
+   195,
+   111
+  ],
+  "note": "",
+  "lab": [
+   69.8251,
+   -58.309,
+   31.2582
+  ],
+  "family": "green",
+  "family_gap": 12.1
+ },
+ {
+  "name": "darkish red",
+  "hex": "#a90308",
+  "rgb": [
+   169,
+   3,
+   8
+  ],
+  "note": "",
+  "lab": [
+   35.0385,
+   58.5803,
+   46.0132
+  ],
+  "family": "red",
+  "family_gap": 9.35
+ },
+ {
+  "name": "reddy brown",
+  "hex": "#6e1005",
+  "rgb": [
+   110,
+   16,
+   5
+  ],
+  "note": "",
+  "lab": [
+   22.6417,
+   39.3977,
+   31.7874
+  ],
+  "family": "brown",
+  "family_gap": 4.43
+ },
+ {
+  "name": "blush pink",
+  "hex": "#fe828c",
+  "rgb": [
+   254,
+   130,
+   140
+  ],
+  "note": "",
+  "lab": [
+   68.7002,
+   47.9719,
+   16.6258
+  ],
+  "family": "pink",
+  "family_gap": 12.96
+ },
+ {
+  "name": "camouflage green",
+  "hex": "#4b6113",
+  "rgb": [
+   75,
+   97,
+   19
+  ],
+  "note": "",
+  "lab": [
+   38.0075,
+   -20.3171,
+   38.8142
+  ],
+  "family": "green",
+  "family_gap": 9.71
+ },
+ {
+  "name": "lawn green",
+  "hex": "#4da409",
+  "rgb": [
+   77,
+   164,
+   9
+  ],
+  "note": "",
+  "lab": [
+   60.0226,
+   -49.4106,
+   60.2879
+  ],
+  "family": "green",
+  "family_gap": 16.58
+ },
+ {
+  "name": "putty",
+  "hex": "#beae8a",
+  "rgb": [
+   190,
+   174,
+   138
+  ],
+  "note": "",
+  "lab": [
+   71.5918,
+   0.1096,
+   20.602
+  ],
+  "family": "brown",
+  "family_gap": 8.53
+ },
+ {
+  "name": "vibrant blue",
+  "hex": "#0339f8",
+  "rgb": [
+   3,
+   57,
+   248
+  ],
+  "note": "",
+  "lab": [
+   37.3405,
+   59.5544,
+   -95.5202
+  ],
+  "family": "blue",
+  "family_gap": 7.81
+ },
+ {
+  "name": "dark sand",
+  "hex": "#a88f59",
+  "rgb": [
+   168,
+   143,
+   89
+  ],
+  "note": "",
+  "lab": [
+   60.508,
+   2.0163,
+   32.1244
+  ],
+  "family": "brown",
+  "family_gap": 5.45
+ },
+ {
+  "name": "purple/blue",
+  "hex": "#5d21d0",
+  "rgb": [
+   93,
+   33,
+   208
+  ],
+  "note": "",
+  "lab": [
+   33.9181,
+   63.4361,
+   -78.2088
+  ],
+  "family": "blue",
+  "family_gap": 2.93
+ },
+ {
+  "name": "saffron",
+  "hex": "#feb209",
+  "rgb": [
+   254,
+   178,
+   9
+  ],
+  "note": "",
+  "lab": [
+   77.8344,
+   16.7955,
+   79.8791
+  ],
+  "family": "yellow",
+  "family_gap": 0.31
+ },
+ {
+  "name": "twilight",
+  "hex": "#4e518b",
+  "rgb": [
+   78,
+   81,
+   139
+  ],
+  "note": "",
+  "lab": [
+   36.6846,
+   14.6697,
+   -32.7077
+  ],
+  "family": "blue",
+  "family_gap": 5.58
+ },
+ {
+  "name": "warm brown",
+  "hex": "#964e02",
+  "rgb": [
+   150,
+   78,
+   2
+  ],
+  "note": "",
+  "lab": [
+   41.1161,
+   25.875,
+   49.9606
+  ],
+  "family": "brown",
+  "family_gap": 9.88
+ },
+ {
+  "name": "bluegrey",
+  "hex": "#85a3b2",
+  "rgb": [
+   133,
+   163,
+   178
+  ],
+  "note": "",
+  "lab": [
+   65.2751,
+   -6.8733,
+   -11.1573
+  ],
+  "family": "grey",
+  "family_gap": 8.06
+ },
+ {
+  "name": "bubble gum pink",
+  "hex": "#ff69af",
+  "rgb": [
+   255,
+   105,
+   175
+  ],
+  "note": "",
+  "lab": [
+   65.3247,
+   63.6491,
+   -8.0439
+  ],
+  "family": "pink",
+  "family_gap": 15.29
+ },
+ {
+  "name": "duck egg blue",
+  "hex": "#c3fbf4",
+  "rgb": [
+   195,
+   251,
+   244
+  ],
+  "note": "",
+  "lab": [
+   94.7926,
+   -18.9722,
+   -2.4238
+  ],
+  "family": "blue",
+  "family_gap": 15.57
+ },
+ {
+  "name": "greenish cyan",
+  "hex": "#2afeb7",
+  "rgb": [
+   42,
+   254,
+   183
+  ],
+  "note": "",
+  "lab": [
+   89.2968,
+   -64.3336,
+   20.4904
+  ],
+  "family": "blue",
+  "family_gap": 0.26
+ },
+ {
+  "name": "petrol",
+  "hex": "#005f6a",
+  "rgb": [
+   0,
+   95,
+   106
+  ],
+  "note": "",
+  "lab": [
+   36.414,
+   -19.4436,
+   -13.0649
+  ],
+  "family": "blue",
+  "family_gap": 3.62
+ },
+ {
+  "name": "royal",
+  "hex": "#0c1793",
+  "rgb": [
+   12,
+   23,
+   147
+  ],
+  "note": "",
+  "lab": [
+   19.2141,
+   44.2038,
+   -66.2229
+  ],
+  "family": "blue",
+  "family_gap": 7.55
+ },
+ {
+  "name": "butter",
+  "hex": "#ffff81",
+  "rgb": [
+   255,
+   255,
+   129
+  ],
+  "note": "",
+  "lab": [
+   97.7789,
+   -16.4602,
+   59.5454
+  ],
+  "family": "yellow",
+  "family_gap": 10.62
+ },
+ {
+  "name": "dusty orange",
+  "hex": "#f0833a",
+  "rgb": [
+   240,
+   131,
+   58
+  ],
+  "note": "",
+  "lab": [
+   65.798,
+   36.5822,
+   55.8649
+  ],
+  "family": "orange",
+  "family_gap": 12.97
+ },
+ {
+  "name": "off yellow",
+  "hex": "#f1f33f",
+  "rgb": [
+   241,
+   243,
+   63
+  ],
+  "note": "",
+  "lab": [
+   93.0848,
+   -20.3405,
+   80.1655
+  ],
+  "family": "yellow",
+  "family_gap": 8.94
+ },
+ {
+  "name": "pale olive green",
+  "hex": "#b1d27b",
+  "rgb": [
+   177,
+   210,
+   123
+  ],
+  "note": "",
+  "lab": [
+   80.1066,
+   -25.2726,
+   39.5053
+  ],
+  "family": "green",
+  "family_gap": 12.75
+ },
+ {
+  "name": "orangish",
+  "hex": "#fc824a",
+  "rgb": [
+   252,
+   130,
+   74
+  ],
+  "note": "",
+  "lab": [
+   67.3932,
+   42.4495,
+   50.5015
+  ],
+  "family": "orange",
+  "family_gap": 7.3
+ },
+ {
+  "name": "leaf",
+  "hex": "#71aa34",
+  "rgb": [
+   113,
+   170,
+   52
+  ],
+  "note": "",
+  "lab": [
+   63.7606,
+   -37.7154,
+   52.4692
+  ],
+  "family": "green",
+  "family_gap": 10.63
+ },
+ {
+  "name": "light blue grey",
+  "hex": "#b7c9e2",
+  "rgb": [
+   183,
+   201,
+   226
+  ],
+  "note": "",
+  "lab": [
+   80.3657,
+   -0.894,
+   -14.4367
+  ],
+  "family": "blue",
+  "family_gap": 9.92
+ },
+ {
+  "name": "dried blood",
+  "hex": "#4b0101",
+  "rgb": [
+   75,
+   1,
+   1
+  ],
+  "note": "",
+  "lab": [
+   12.7331,
+   32.7102,
+   19.5473
+  ],
+  "family": "brown",
+  "family_gap": 8.01
+ },
+ {
+  "name": "lightish purple",
+  "hex": "#a552e6",
+  "rgb": [
+   165,
+   82,
+   230
+  ],
+  "note": "",
+  "lab": [
+   51.5501,
+   59.6041,
+   -61.6685
+  ],
+  "family": "purple",
+  "family_gap": 10.89
+ },
+ {
+  "name": "rusty red",
+  "hex": "#af2f0d",
+  "rgb": [
+   175,
+   47,
+   13
+  ],
+  "note": "",
+  "lab": [
+   39.8754,
+   50.3152,
+   47.8808
+  ],
+  "family": "red",
+  "family_gap": 7.78
+ },
+ {
+  "name": "lavender blue",
+  "hex": "#8b88f8",
+  "rgb": [
+   139,
+   136,
+   248
+  ],
+  "note": "",
+  "lab": [
+   61.5459,
+   28.8282,
+   -55.8153
+  ],
+  "family": "blue",
+  "family_gap": 10.8
+ },
+ {
+  "name": "light grass green",
+  "hex": "#9af764",
+  "rgb": [
+   154,
+   247,
+   100
+  ],
+  "note": "",
+  "lab": [
+   89.0696,
+   -52.2792,
+   60.6445
+  ],
+  "family": "green",
+  "family_gap": 10.19
+ },
+ {
+  "name": "light mint green",
+  "hex": "#a6fbb2",
+  "rgb": [
+   166,
+   251,
+   178
+  ],
+  "note": "",
+  "lab": [
+   91.8263,
+   -40.0446,
+   27.0689
+  ],
+  "family": "green",
+  "family_gap": 7.03
+ },
+ {
+  "name": "sunflower",
+  "hex": "#ffc512",
+  "rgb": [
+   255,
+   197,
+   18
+  ],
+  "note": "",
+  "lab": [
+   82.5055,
+   7.4325,
+   82.2061
+  ],
+  "family": "yellow",
+  "family_gap": 8.73
+ },
+ {
+  "name": "velvet",
+  "hex": "#750851",
+  "rgb": [
+   117,
+   8,
+   81
+  ],
+  "note": "",
+  "lab": [
+   25.4112,
+   48.62,
+   -13.0332
+  ],
+  "family": "purple",
+  "family_gap": 5.31
+ },
+ {
+  "name": "brick orange",
+  "hex": "#c14a09",
+  "rgb": [
+   193,
+   74,
+   9
+  ],
+  "note": "",
+  "lab": [
+   47.3069,
+   45.2894,
+   55.4738
+  ],
+  "family": "orange",
+  "family_gap": 8.64
+ },
+ {
+  "name": "lightish red",
+  "hex": "#fe2f4a",
+  "rgb": [
+   254,
+   47,
+   74
+  ],
+  "note": "",
+  "lab": [
+   55.6833,
+   75.2264,
+   37.2549
+  ],
+  "family": "red",
+  "family_gap": 2.8
+ },
+ {
+  "name": "pure blue",
+  "hex": "#0203e2",
+  "rgb": [
+   2,
+   3,
+   226
+  ],
+  "note": "",
+  "lab": [
+   28.298,
+   71.7576,
+   -98.0991
+  ],
+  "family": "blue",
+  "family_gap": 11.2
+ },
+ {
+  "name": "twilight blue",
+  "hex": "#0a437a",
+  "rgb": [
+   10,
+   67,
+   122
+  ],
+  "note": "",
+  "lab": [
+   28.0714,
+   5.1168,
+   -36.11
+  ],
+  "family": "blue",
+  "family_gap": 17.82
+ },
+ {
+  "name": "violet red",
+  "hex": "#a50055",
+  "rgb": [
+   165,
+   0,
+   85
+  ],
+  "note": "",
+  "lab": [
+   35.3118,
+   61.4016,
+   0.2033
+  ],
+  "family": "red",
+  "family_gap": 4.01
+ },
+ {
+  "name": "yellowy brown",
+  "hex": "#ae8b0c",
+  "rgb": [
+   174,
+   139,
+   12
+  ],
+  "note": "",
+  "lab": [
+   59.4256,
+   2.5712,
+   62.2369
+  ],
+  "family": "brown",
+  "family_gap": 7.01
+ },
+ {
+  "name": "carnation",
+  "hex": "#fd798f",
+  "rgb": [
+   253,
+   121,
+   143
+  ],
+  "note": "",
+  "lab": [
+   66.9309,
+   52.2673,
+   12.4414
+  ],
+  "family": "pink",
+  "family_gap": 10.27
+ },
+ {
+  "name": "muddy yellow",
+  "hex": "#bfac05",
+  "rgb": [
+   191,
+   172,
+   5
+  ],
+  "note": "",
+  "lab": [
+   69.8894,
+   -7.5651,
+   71.6983
+  ],
+  "family": "yellow",
+  "family_gap": 7.98
+ },
+ {
+  "name": "dark seafoam green",
+  "hex": "#3eaf76",
+  "rgb": [
+   62,
+   175,
+   118
+  ],
+  "note": "",
+  "lab": [
+   64.1545,
+   -45.222,
+   20.0975
+  ],
+  "family": "green",
+  "family_gap": 7.48
+ },
+ {
+  "name": "deep rose",
+  "hex": "#c74767",
+  "rgb": [
+   199,
+   71,
+   103
+  ],
+  "note": "",
+  "lab": [
+   49.0416,
+   53.3428,
+   9.4403
+  ],
+  "family": "pink",
+  "family_gap": 5.78
+ },
+ {
+  "name": "dusty red",
+  "hex": "#b9484e",
+  "rgb": [
+   185,
+   72,
+   78
+  ],
+  "note": "",
+  "lab": [
+   46.3103,
+   46.1254,
+   20.4758
+  ],
+  "family": "red",
+  "family_gap": 9.3
+ },
+ {
+  "name": "grey/blue",
+  "hex": "#647d8e",
+  "rgb": [
+   100,
+   125,
+   142
+  ],
+  "note": "",
+  "lab": [
+   51.0706,
+   -4.8058,
+   -12.1423
+  ],
+  "family": "grey",
+  "family_gap": 0.56
+ },
+ {
+  "name": "lemon lime",
+  "hex": "#bffe28",
+  "rgb": [
+   191,
+   254,
+   40
+  ],
+  "note": "",
+  "lab": [
+   92.6248,
+   -45.8033,
+   84.3729
+  ],
+  "family": "green",
+  "family_gap": 0.23
+ },
+ {
+  "name": "purple/pink",
+  "hex": "#d725de",
+  "rgb": [
+   215,
+   37,
+   222
+  ],
+  "note": "",
+  "lab": [
+   52.9978,
+   83.0387,
+   -54.4307
+  ],
+  "family": "purple",
+  "family_gap": 1.72
+ },
+ {
+  "name": "brown yellow",
+  "hex": "#b29705",
+  "rgb": [
+   178,
+   151,
+   5
+  ],
+  "note": "",
+  "lab": [
+   63.0185,
+   -2.2458,
+   66.1227
+  ],
+  "family": "brown",
+  "family_gap": 1.57
+ },
+ {
+  "name": "purple brown",
+  "hex": "#673a3f",
+  "rgb": [
+   103,
+   58,
+   63
+  ],
+  "note": "",
+  "lab": [
+   30.0801,
+   20.5335,
+   5.5622
+  ],
+  "family": "brown",
+  "family_gap": 2.05
+ },
+ {
+  "name": "wisteria",
+  "hex": "#a87dc2",
+  "rgb": [
+   168,
+   125,
+   194
+  ],
+  "note": "",
+  "lab": [
+   58.8697,
+   29.4818,
+   -29.6815
+  ],
+  "family": "purple",
+  "family_gap": 5.78
+ },
+ {
+  "name": "banana yellow",
+  "hex": "#fafe4b",
+  "rgb": [
+   250,
+   254,
+   75
+  ],
+  "note": "",
+  "lab": [
+   96.7039,
+   -21.4384,
+   79.9805
+  ],
+  "family": "yellow",
+  "family_gap": 9.29
+ },
+ {
+  "name": "lipstick red",
+  "hex": "#c0022f",
+  "rgb": [
+   192,
+   2,
+   47
+  ],
+  "note": "",
+  "lab": [
+   40.3367,
+   65.4261,
+   32.2011
+  ],
+  "family": "red",
+  "family_gap": 13.38
+ },
+ {
+  "name": "water blue",
+  "hex": "#0e87cc",
+  "rgb": [
+   14,
+   135,
+   204
+  ],
+  "note": "",
+  "lab": [
+   53.7938,
+   -4.7169,
+   -43.8898
+  ],
+  "family": "blue",
+  "family_gap": 14.5
+ },
+ {
+  "name": "brown grey",
+  "hex": "#8d8468",
+  "rgb": [
+   141,
+   132,
+   104
+  ],
+  "note": "",
+  "lab": [
+   55.2416,
+   -1.3242,
+   16.3753
+  ],
+  "family": "grey",
+  "family_gap": 4.39
+ },
+ {
+  "name": "vibrant purple",
+  "hex": "#ad03de",
+  "rgb": [
+   173,
+   3,
+   222
+  ],
+  "note": "",
+  "lab": [
+   44.5515,
+   81.1285,
+   -68.4093
+  ],
+  "family": "purple",
+  "family_gap": 10.88
+ },
+ {
+  "name": "baby green",
+  "hex": "#8cff9e",
+  "rgb": [
+   140,
+   255,
+   158
+  ],
+  "note": "",
+  "lab": [
+   91.4889,
+   -52.4315,
+   36.4409
+  ],
+  "family": "green",
+  "family_gap": 7.15
+ },
+ {
+  "name": "eggshell blue",
+  "hex": "#c4fff7",
+  "rgb": [
+   196,
+   255,
+   247
+  ],
+  "note": "",
+  "lab": [
+   95.9848,
+   -20.0173,
+   -2.2169
+  ],
+  "family": "blue",
+  "family_gap": 16.29
+ },
+ {
+  "name": "sandy yellow",
+  "hex": "#fdee73",
+  "rgb": [
+   253,
+   238,
+   115
+  ],
+  "note": "",
+  "lab": [
+   93.1323,
+   -10.0609,
+   60.4059
+  ],
+  "family": "yellow",
+  "family_gap": 13.2
+ },
+ {
+  "name": "cool green",
+  "hex": "#33b864",
+  "rgb": [
+   51,
+   184,
+   100
+  ],
+  "note": "",
+  "lab": [
+   66.4472,
+   -54.0414,
+   32.6135
+  ],
+  "family": "green",
+  "family_gap": 12.15
+ },
+ {
+  "name": "pale",
+  "hex": "#fff9d0",
+  "rgb": [
+   255,
+   249,
+   208
+  ],
+  "note": "",
+  "lab": [
+   97.4566,
+   -4.5011,
+   20.4384
+  ],
+  "family": "white",
+  "family_gap": 8.78
+ },
+ {
+  "name": "blue/grey",
+  "hex": "#758da3",
+  "rgb": [
+   117,
+   141,
+   163
+  ],
+  "note": "",
+  "lab": [
+   57.5363,
+   -3.276,
+   -14.4245
+  ],
+  "family": "grey",
+  "family_gap": 1.09
+ },
+ {
+  "name": "hot magenta",
+  "hex": "#f504c9",
+  "rgb": [
+   245,
+   4,
+   201
+  ],
+  "note": "",
+  "lab": [
+   55.8027,
+   89.3423,
+   -37.6588
+  ],
+  "family": "pink",
+  "family_gap": 1.27
+ },
+ {
+  "name": "greyblue",
+  "hex": "#77a1b5",
+  "rgb": [
+   119,
+   161,
+   181
+  ],
+  "note": "",
+  "lab": [
+   63.9562,
+   -9.227,
+   -14.904
+  ],
+  "family": "grey",
+  "family_gap": 6.31
+ },
+ {
+  "name": "purpley",
+  "hex": "#8756e4",
+  "rgb": [
+   135,
+   86,
+   228
+  ],
+  "note": "",
+  "lab": [
+   48.7699,
+   50.8053,
+   -65.1981
+  ],
+  "family": "purple",
+  "family_gap": 2.6
+ },
+ {
+  "name": "brownish pink",
+  "hex": "#c27e79",
+  "rgb": [
+   194,
+   126,
+   121
+  ],
+  "note": "",
+  "lab": [
+   59.6818,
+   25.7712,
+   13.6651
+  ],
+  "family": "pink",
+  "family_gap": 7.02
+ },
+ {
+  "name": "dark aquamarine",
+  "hex": "#017371",
+  "rgb": [
+   1,
+   115,
+   113
+  ],
+  "note": "",
+  "lab": [
+   43.4486,
+   -27.3087,
+   -6.7315
+  ],
+  "family": "blue",
+  "family_gap": 6.57
+ },
+ {
+  "name": "light mustard",
+  "hex": "#f7d560",
+  "rgb": [
+   247,
+   213,
+   96
+  ],
+  "note": "",
+  "lab": [
+   86.1099,
+   -1.2882,
+   60.7899
+  ],
+  "family": "yellow",
+  "family_gap": 9.92
+ },
+ {
+  "name": "pale sky blue",
+  "hex": "#bdf6fe",
+  "rgb": [
+   189,
+   246,
+   254
+  ],
+  "note": "",
+  "lab": [
+   93.401,
+   -16.1235,
+   -9.6932
+  ],
+  "family": "blue",
+  "family_gap": 15.55
+ },
+ {
+  "name": "turtle green",
+  "hex": "#75b84f",
+  "rgb": [
+   117,
+   184,
+   79
+  ],
+  "note": "",
+  "lab": [
+   68.4805,
+   -40.0357,
+   45.9605
+  ],
+  "family": "green",
+  "family_gap": 13.57
+ },
+ {
+  "name": "bright olive",
+  "hex": "#9cbb04",
+  "rgb": [
+   156,
+   187,
+   4
+  ],
+  "note": "",
+  "lab": [
+   71.2945,
+   -30.2493,
+   71.6296
+  ],
+  "family": "green",
+  "family_gap": 5.78
+ },
+ {
+  "name": "dark grey blue",
+  "hex": "#29465b",
+  "rgb": [
+   41,
+   70,
+   91
+  ],
+  "note": "",
+  "lab": [
+   28.3987,
+   -4.1166,
+   -15.7871
+  ],
+  "family": "blue",
+  "family_gap": 8.61
+ },
+ {
+  "name": "greeny brown",
+  "hex": "#696006",
+  "rgb": [
+   105,
+   96,
+   6
+  ],
+  "note": "",
+  "lab": [
+   40.2168,
+   -5.948,
+   45.6044
+  ],
+  "family": "brown",
+  "family_gap": 4.53
+ },
+ {
+  "name": "lemon green",
+  "hex": "#adf802",
+  "rgb": [
+   173,
+   248,
+   2
+  ],
+  "note": "",
+  "lab": [
+   89.8702,
+   -50.541,
+   86.5086
+  ],
+  "family": "green",
+  "family_gap": 3.67
+ },
+ {
+  "name": "light periwinkle",
+  "hex": "#c1c6fc",
+  "rgb": [
+   193,
+   198,
+   252
+  ],
+  "note": "",
+  "lab": [
+   81.1561,
+   9.5575,
+   -27.071
+  ],
+  "family": "blue",
+  "family_gap": 4.65
+ },
+ {
+  "name": "seaweed green",
+  "hex": "#35ad6b",
+  "rgb": [
+   53,
+   173,
+   107
+  ],
+  "note": "",
+  "lab": [
+   63.0988,
+   -48.2564,
+   24.5723
+  ],
+  "family": "green",
+  "family_gap": 9.52
+ },
+ {
+  "name": "sunshine yellow",
+  "hex": "#fffd37",
+  "rgb": [
+   255,
+   253,
+   55
+  ],
+  "note": "",
+  "lab": [
+   96.7329,
+   -19.703,
+   86.1117
+  ],
+  "family": "yellow",
+  "family_gap": 10.69
+ },
+ {
+  "name": "medium pink",
+  "hex": "#f36196",
+  "rgb": [
+   243,
+   97,
+   150
+  ],
+  "note": "",
+  "lab": [
+   61.4865,
+   60.6646,
+   0.4337
+  ],
+  "family": "pink",
+  "family_gap": 16.08
+ },
+ {
+  "name": "very light pink",
+  "hex": "#fff4f2",
+  "rgb": [
+   255,
+   244,
+   242
+  ],
+  "note": "",
+  "lab": [
+   96.9722,
+   3.3379,
+   2.2743
+  ],
+  "family": "pink",
+  "family_gap": 4.98
+ },
+ {
+  "name": "viridian",
+  "hex": "#1e9167",
+  "rgb": [
+   30,
+   145,
+   103
+  ],
+  "note": "",
+  "lab": [
+   53.499,
+   -41.234,
+   13.653
+  ],
+  "family": "green",
+  "family_gap": 6.76
+ },
+ {
+  "name": "faded yellow",
+  "hex": "#feff7f",
+  "rgb": [
+   254,
+   255,
+   127
+  ],
+  "note": "",
+  "lab": [
+   97.6816,
+   -17.0159,
+   60.3163
+  ],
+  "family": "yellow",
+  "family_gap": 10.65
+ },
+ {
+  "name": "very pale green",
+  "hex": "#cffdbc",
+  "rgb": [
+   207,
+   253,
+   188
+  ],
+  "note": "",
+  "lab": [
+   94.8005,
+   -26.2007,
+   26.4294
+  ],
+  "family": "green",
+  "family_gap": 12.71
+ },
+ {
+  "name": "vibrant green",
+  "hex": "#0add08",
+  "rgb": [
+   10,
+   221,
+   8
+  ],
+  "note": "",
+  "lab": [
+   77.1581,
+   -76.866,
+   73.9695
+  ],
+  "family": "green",
+  "family_gap": 16.2
+ },
+ {
+  "name": "bright lime",
+  "hex": "#87fd05",
+  "rgb": [
+   135,
+   253,
+   5
+  ],
+  "note": "",
+  "lab": [
+   89.5858,
+   -65.0013,
+   85.3146
+  ],
+  "family": "green",
+  "family_gap": 8.02
+ },
+ {
+  "name": "spearmint",
+  "hex": "#1ef876",
+  "rgb": [
+   30,
+   248,
+   118
+  ],
+  "note": "",
+  "lab": [
+   86.3646,
+   -74.9259,
+   48.6608
+  ],
+  "family": "green",
+  "family_gap": 8.39
+ },
+ {
+  "name": "light aquamarine",
+  "hex": "#7bfdc7",
+  "rgb": [
+   123,
+   253,
+   199
+  ],
+  "note": "",
+  "lab": [
+   91.0462,
+   -48.3133,
+   14.9889
+  ],
+  "family": "blue",
+  "family_gap": 1.96
+ },
+ {
+  "name": "light sage",
+  "hex": "#bcecac",
+  "rgb": [
+   188,
+   236,
+   172
+  ],
+  "note": "",
+  "lab": [
+   88.7619,
+   -27.0258,
+   26.1456
+  ],
+  "family": "green",
+  "family_gap": 8.4
+ },
+ {
+  "name": "yellowgreen",
+  "hex": "#bbf90f",
+  "rgb": [
+   187,
+   249,
+   15
+  ],
+  "note": "",
+  "lab": [
+   90.9397,
+   -45.6745,
+   86.6522
+  ],
+  "family": "green",
+  "family_gap": 0.02
+ },
+ {
+  "name": "dark seafoam",
+  "hex": "#1fb57a",
+  "rgb": [
+   31,
+   181,
+   122
+  ],
+  "note": "",
+  "lab": [
+   65.549,
+   -51.159,
+   19.74
+  ],
+  "family": "green",
+  "family_gap": 6.64
+ },
+ {
+  "name": "deep teal",
+  "hex": "#00555a",
+  "rgb": [
+   0,
+   85,
+   90
+  ],
+  "note": "",
+  "lab": [
+   32.3364,
+   -19.8351,
+   -9.2393
+  ],
+  "family": "blue",
+  "family_gap": 1.94
+ },
+ {
+  "name": "heather",
+  "hex": "#a484ac",
+  "rgb": [
+   164,
+   132,
+   172
+  ],
+  "note": "",
+  "lab": [
+   59.3186,
+   19.549,
+   -16.5016
+  ],
+  "family": "grey",
+  "family_gap": 0.92
+ },
+ {
+  "name": "rust orange",
+  "hex": "#c45508",
+  "rgb": [
+   196,
+   85,
+   8
+  ],
+  "note": "",
+  "lab": [
+   49.7983,
+   41.1964,
+   57.5357
+  ],
+  "family": "orange",
+  "family_gap": 6.66
+ },
+ {
+  "name": "dirty blue",
+  "hex": "#3f829d",
+  "rgb": [
+   63,
+   130,
+   157
+  ],
+  "note": "",
+  "lab": [
+   51.2169,
+   -12.9748,
+   -20.8496
+  ],
+  "family": "blue",
+  "family_gap": 9.76
+ },
+ {
+  "name": "fern green",
+  "hex": "#548d44",
+  "rgb": [
+   84,
+   141,
+   68
+  ],
+  "note": "",
+  "lab": [
+   53.3325,
+   -33.3881,
+   32.9399
+  ],
+  "family": "green",
+  "family_gap": 11.87
+ },
+ {
+  "name": "bright lilac",
+  "hex": "#c95efb",
+  "rgb": [
+   201,
+   94,
+   251
+  ],
+  "note": "",
+  "lab": [
+   59.3317,
+   66.4338,
+   -60.6499
+  ],
+  "family": "purple",
+  "family_gap": 4.75
+ },
+ {
+  "name": "peacock blue",
+  "hex": "#016795",
+  "rgb": [
+   1,
+   103,
+   149
+  ],
+  "note": "",
+  "lab": [
+   41.0198,
+   -7.4933,
+   -32.0907
+  ],
+  "family": "blue",
+  "family_gap": 13.83
+ },
+ {
+  "name": "avocado green",
+  "hex": "#87a922",
+  "rgb": [
+   135,
+   169,
+   34
+  ],
+  "note": "",
+  "lab": [
+   64.6777,
+   -29.6798,
+   60.0764
+  ],
+  "family": "green",
+  "family_gap": 13.06
+ },
+ {
+  "name": "faded orange",
+  "hex": "#f0944d",
+  "rgb": [
+   240,
+   148,
+   77
+  ],
+  "note": "",
+  "lab": [
+   69.6408,
+   28.6522,
+   51.0696
+  ],
+  "family": "orange",
+  "family_gap": 13.9
+ },
+ {
+  "name": "grape purple",
+  "hex": "#5d1451",
+  "rgb": [
+   93,
+   20,
+   81
+  ],
+  "note": "",
+  "lab": [
+   21.6587,
+   39.4847,
+   -19.2355
+  ],
+  "family": "purple",
+  "family_gap": 12.7
+ },
+ {
+  "name": "hot green",
+  "hex": "#25ff29",
+  "rgb": [
+   37,
+   255,
+   41
+  ],
+  "note": "",
+  "lab": [
+   88.0039,
+   -83.4668,
+   78.2251
+  ],
+  "family": "green",
+  "family_gap": 14.15
+ },
+ {
+  "name": "lime yellow",
+  "hex": "#d0fe1d",
+  "rgb": [
+   208,
+   254,
+   29
+  ],
+  "note": "",
+  "lab": [
+   93.6163,
+   -39.6133,
+   87.5772
+  ],
+  "family": "yellow",
+  "family_gap": 3.33
+ },
+ {
+  "name": "mango",
+  "hex": "#ffa62b",
+  "rgb": [
+   255,
+   166,
+   43
+  ],
+  "note": "",
+  "lab": [
+   75.2686,
+   24.04,
+   70.9862
+  ],
+  "family": "orange",
+  "family_gap": 5.58
+ },
+ {
+  "name": "shamrock",
+  "hex": "#01b44c",
+  "rgb": [
+   1,
+   180,
+   76
+  ],
+  "note": "",
+  "lab": [
+   64.2989,
+   -60.9237,
+   41.7423
+  ],
+  "family": "green",
+  "family_gap": 12.32
+ },
+ {
+  "name": "bubblegum",
+  "hex": "#ff6cb5",
+  "rgb": [
+   255,
+   108,
+   181
+  ],
+  "note": "",
+  "lab": [
+   65.9981,
+   63.0682,
+   -10.4473
+  ],
+  "family": "pink",
+  "family_gap": 13.82
+ },
+ {
+  "name": "purplish brown",
+  "hex": "#6b4247",
+  "rgb": [
+   107,
+   66,
+   71
+  ],
+  "note": "",
+  "lab": [
+   32.8694,
+   18.5007,
+   4.4391
+  ],
+  "family": "brown",
+  "family_gap": 3.78
+ },
+ {
+  "name": "pale cyan",
+  "hex": "#b7fffa",
+  "rgb": [
+   183,
+   255,
+   250
+  ],
+  "note": "",
+  "lab": [
+   95.3666,
+   -23.0955,
+   -4.7526
+  ],
+  "family": "blue",
+  "family_gap": 15.32
+ },
+ {
+  "name": "key lime",
+  "hex": "#aeff6e",
+  "rgb": [
+   174,
+   255,
+   110
+  ],
+  "note": "",
+  "lab": [
+   92.4177,
+   -48.0807,
+   60.4238
+  ],
+  "family": "green",
+  "family_gap": 7.89
+ },
+ {
+  "name": "tomato red",
+  "hex": "#ec2d01",
+  "rgb": [
+   236,
+   45,
+   1
+  ],
+  "note": "",
+  "lab": [
+   51.5098,
+   69.2079,
+   63.9785
+  ],
+  "family": "red",
+  "family_gap": 5.15
+ },
+ {
+  "name": "lightgreen",
+  "hex": "#76ff7b",
+  "rgb": [
+   118,
+   255,
+   123
+  ],
+  "note": "",
+  "lab": [
+   90.2302,
+   -63.0491,
+   51.4544
+  ],
+  "family": "green",
+  "family_gap": 8.78
+ },
+ {
+  "name": "merlot",
+  "hex": "#730039",
+  "rgb": [
+   115,
+   0,
+   57
+  ],
+  "note": "",
+  "lab": [
+   23.4729,
+   47.2183,
+   0.3778
+  ],
+  "family": "purple",
+  "family_gap": 0.78
+ },
+ {
+  "name": "night blue",
+  "hex": "#040348",
+  "rgb": [
+   4,
+   3,
+   72
+  ],
+  "note": "",
+  "lab": [
+   5.0478,
+   27.3703,
+   -40.5377
+  ],
+  "family": "blue",
+  "family_gap": 8.84
+ },
+ {
+  "name": "purpleish pink",
+  "hex": "#df4ec8",
+  "rgb": [
+   223,
+   78,
+   200
+  ],
+  "note": "",
+  "lab": [
+   57.3732,
+   69.2904,
+   -34.8926
+  ],
+  "family": "pink",
+  "family_gap": 3.86
+ },
+ {
+  "name": "apple",
+  "hex": "#6ecb3c",
+  "rgb": [
+   110,
+   203,
+   60
+  ],
+  "note": "",
+  "lab": [
+   73.7741,
+   -51.9009,
+   59.665
+  ],
+  "family": "green",
+  "family_gap": 13.13
+ },
+ {
+  "name": "green apple",
+  "hex": "#5edc1f",
+  "rgb": [
+   94,
+   220,
+   31
+  ],
+  "note": "",
+  "lab": [
+   78.266,
+   -64.1716,
+   72.1484
+  ],
+  "family": "green",
+  "family_gap": 13.49
+ },
+ {
+  "name": "heliotrope",
+  "hex": "#d94ff5",
+  "rgb": [
+   217,
+   79,
+   245
+  ],
+  "note": "",
+  "lab": [
+   58.9153,
+   74.9604,
+   -57.8681
+  ],
+  "family": "purple",
+  "family_gap": 2.43
+ },
+ {
+  "name": "yellow/green",
+  "hex": "#c8fd3d",
+  "rgb": [
+   200,
+   253,
+   61
+  ],
+  "note": "",
+  "lab": [
+   92.9561,
+   -41.233,
+   79.6232
+  ],
+  "family": "yellow",
+  "family_gap": 0.26
+ },
+ {
+  "name": "almost black",
+  "hex": "#070d0d",
+  "rgb": [
+   7,
+   13,
+   13
+  ],
+  "note": "",
+  "lab": [
+   3.2706,
+   -1.637,
+   -0.5767
+  ],
+  "family": "black",
+  "family_gap": 12.84
+ },
+ {
+  "name": "cool blue",
+  "hex": "#4984b8",
+  "rgb": [
+   73,
+   132,
+   184
+  ],
+  "note": "",
+  "lab": [
+   53.3626,
+   -3.3263,
+   -33.0783
+  ],
+  "family": "blue",
+  "family_gap": 12.13
+ },
+ {
+  "name": "leafy green",
+  "hex": "#51b73b",
+  "rgb": [
+   81,
+   183,
+   59
+  ],
+  "note": "",
+  "lab": [
+   66.468,
+   -52.6406,
+   52.0751
+  ],
+  "family": "green",
+  "family_gap": 15.61
+ },
+ {
+  "name": "mustard brown",
+  "hex": "#ac7e04",
+  "rgb": [
+   172,
+   126,
+   4
+  ],
+  "note": "",
+  "lab": [
+   55.7873,
+   8.7605,
+   60.8034
+  ],
+  "family": "brown",
+  "family_gap": 10.27
+ },
+ {
+  "name": "dusk",
+  "hex": "#4e5481",
+  "rgb": [
+   78,
+   84,
+   129
+  ],
+  "note": "",
+  "lab": [
+   37.0137,
+   9.6743,
+   -26.0742
+  ],
+  "family": "blue",
+  "family_gap": 7.63
+ },
+ {
+  "name": "dull brown",
+  "hex": "#876e4b",
+  "rgb": [
+   135,
+   110,
+   75
+  ],
+  "note": "",
+  "lab": [
+   48.0207,
+   4.8588,
+   23.2187
+  ],
+  "family": "brown",
+  "family_gap": 5.6
+ },
+ {
+  "name": "frog green",
+  "hex": "#58bc08",
+  "rgb": [
+   88,
+   188,
+   8
+  ],
+  "note": "",
+  "lab": [
+   68.0638,
+   -55.1127,
+   67.1244
+  ],
+  "family": "green",
+  "family_gap": 18.28
+ },
+ {
+  "name": "vivid green",
+  "hex": "#2fef10",
+  "rgb": [
+   47,
+   239,
+   16
+  ],
+  "note": "",
+  "lab": [
+   83.1123,
+   -78.8977,
+   78.2046
+  ],
+  "family": "green",
+  "family_gap": 13.98
+ },
+ {
+  "name": "bright light green",
+  "hex": "#2dfe54",
+  "rgb": [
+   45,
+   254,
+   84
+  ],
+  "note": "",
+  "lab": [
+   88.0079,
+   -79.5702,
+   65.0911
+  ],
+  "family": "green",
+  "family_gap": 13.44
+ },
+ {
+  "name": "fluro green",
+  "hex": "#0aff02",
+  "rgb": [
+   10,
+   255,
+   2
+  ],
+  "note": "",
+  "lab": [
+   87.7703,
+   -85.8746,
+   83.0738
+  ],
+  "family": "green",
+  "family_gap": 13.96
+ },
+ {
+  "name": "kiwi",
+  "hex": "#9cef43",
+  "rgb": [
+   156,
+   239,
+   67
+  ],
+  "note": "",
+  "lab": [
+   86.606,
+   -50.8781,
+   70.7921
+  ],
+  "family": "green",
+  "family_gap": 5.07
+ },
+ {
+  "name": "seaweed",
+  "hex": "#18d17b",
+  "rgb": [
+   24,
+   209,
+   123
+  ],
+  "note": "",
+  "lab": [
+   74.3336,
+   -61.6966,
+   30.9715
+  ],
+  "family": "green",
+  "family_gap": 6.72
+ },
+ {
+  "name": "navy green",
+  "hex": "#35530a",
+  "rgb": [
+   53,
+   83,
+   10
+  ],
+  "note": "",
+  "lab": [
+   31.7278,
+   -23.2993,
+   35.568
+  ],
+  "family": "green",
+  "family_gap": 13.89
+ },
+ {
+  "name": "ultramarine blue",
+  "hex": "#1805db",
+  "rgb": [
+   24,
+   5,
+   219
+  ],
+  "note": "",
+  "lab": [
+   27.8918,
+   69.8503,
+   -94.7376
+  ],
+  "family": "blue",
+  "family_gap": 11.04
+ },
+ {
+  "name": "iris",
+  "hex": "#6258c4",
+  "rgb": [
+   98,
+   88,
+   196
+  ],
+  "note": "",
+  "lab": [
+   43.5976,
+   32.8276,
+   -55.4177
+  ],
+  "family": "blue",
+  "family_gap": 1.87
+ },
+ {
+  "name": "pastel orange",
+  "hex": "#ff964f",
+  "rgb": [
+   255,
+   150,
+   79
+  ],
+  "note": "",
+  "lab": [
+   71.9853,
+   33.7304,
+   53.2289
+  ],
+  "family": "orange",
+  "family_gap": 14.99
+ },
+ {
+  "name": "yellowish orange",
+  "hex": "#ffab0f",
+  "rgb": [
+   255,
+   171,
+   15
+  ],
+  "note": "",
+  "lab": [
+   76.3265,
+   20.9261,
+   78.1683
+  ],
+  "family": "orange",
+  "family_gap": 5.27
+ },
+ {
+  "name": "perrywinkle",
+  "hex": "#8f8ce7",
+  "rgb": [
+   143,
+   140,
+   231
+  ],
+  "note": "",
+  "lab": [
+   61.9682,
+   22.7506,
+   -45.7403
+  ],
+  "family": "blue",
+  "family_gap": 7.71
+ },
+ {
+  "name": "tealish",
+  "hex": "#24bca8",
+  "rgb": [
+   36,
+   188,
+   168
+  ],
+  "note": "",
+  "lab": [
+   68.8733,
+   -42.1852,
+   -0.6747
+  ],
+  "family": "blue",
+  "family_gap": 6.24
+ },
+ {
+  "name": "dark plum",
+  "hex": "#3f012c",
+  "rgb": [
+   63,
+   1,
+   44
+  ],
+  "note": "",
+  "lab": [
+   10.9951,
+   32.6421,
+   -10.2496
+  ],
+  "family": "purple",
+  "family_gap": 10.56
+ },
+ {
+  "name": "pear",
+  "hex": "#cbf85f",
+  "rgb": [
+   203,
+   248,
+   95
+  ],
+  "note": "",
+  "lab": [
+   91.9791,
+   -35.8912,
+   66.6893
+  ],
+  "family": "green",
+  "family_gap": 0.95
+ },
+ {
+  "name": "pinkish orange",
+  "hex": "#ff724c",
+  "rgb": [
+   255,
+   114,
+   76
+  ],
+  "note": "",
+  "lab": [
+   64.8166,
+   51.3681,
+   46.7487
+  ],
+  "family": "orange",
+  "family_gap": 8.58
+ },
+ {
+  "name": "midnight purple",
+  "hex": "#280137",
+  "rgb": [
+   40,
+   1,
+   55
+  ],
+  "note": "",
+  "lab": [
+   6.7626,
+   29.3706,
+   -25.3902
+  ],
+  "family": "purple",
+  "family_gap": 8.84
+ },
+ {
+  "name": "light urple",
+  "hex": "#b36ff6",
+  "rgb": [
+   179,
+   111,
+   246
+  ],
+  "note": "",
+  "lab": [
+   59.5315,
+   51.942,
+   -57.7114
+  ],
+  "family": "purple",
+  "family_gap": 8.68
+ },
+ {
+  "name": "dark mint",
+  "hex": "#48c072",
+  "rgb": [
+   72,
+   192,
+   114
+  ],
+  "note": "",
+  "lab": [
+   69.6769,
+   -50.8345,
+   29.6547
+  ],
+  "family": "green",
+  "family_gap": 9.3
+ },
+ {
+  "name": "greenish tan",
+  "hex": "#bccb7a",
+  "rgb": [
+   188,
+   203,
+   122
+  ],
+  "note": "",
+  "lab": [
+   78.9308,
+   -17.7438,
+   38.6726
+  ],
+  "family": "green",
+  "family_gap": 8.33
+ },
+ {
+  "name": "light burgundy",
+  "hex": "#a8415b",
+  "rgb": [
+   168,
+   65,
+   91
+  ],
+  "note": "",
+  "lab": [
+   42.5527,
+   44.6478,
+   6.8884
+  ],
+  "family": "red",
+  "family_gap": 0.36
+ },
+ {
+  "name": "turquoise blue",
+  "hex": "#06b1c4",
+  "rgb": [
+   6,
+   177,
+   196
+  ],
+  "note": "",
+  "lab": [
+   66.1118,
+   -30.3561,
+   -20.2775
+  ],
+  "family": "blue",
+  "family_gap": 15.7
+ },
+ {
+  "name": "sandy",
+  "hex": "#f1da7a",
+  "rgb": [
+   241,
+   218,
+   122
+  ],
+  "note": "",
+  "lab": [
+   87.1187,
+   -4.2826,
+   49.7823
+  ],
+  "family": "yellow",
+  "family_gap": 8.48
+ },
+ {
+  "name": "electric pink",
+  "hex": "#ff0490",
+  "rgb": [
+   255,
+   4,
+   144
+  ],
+  "note": "",
+  "lab": [
+   55.4417,
+   85.5219,
+   -4.6839
+  ],
+  "family": "pink",
+  "family_gap": 13.77
+ },
+ {
+  "name": "muted purple",
+  "hex": "#805b87",
+  "rgb": [
+   128,
+   91,
+   135
+  ],
+  "note": "",
+  "lab": [
+   43.9746,
+   23.2891,
+   -18.5531
+  ],
+  "family": "purple",
+  "family_gap": 7.99
+ },
+ {
+  "name": "mid green",
+  "hex": "#50a747",
+  "rgb": [
+   80,
+   167,
+   71
+  ],
+  "note": "",
+  "lab": [
+   61.4794,
+   -45.4355,
+   41.1524
+  ],
+  "family": "green",
+  "family_gap": 12.36
+ },
+ {
+  "name": "greyish",
+  "hex": "#a8a495",
+  "rgb": [
+   168,
+   164,
+   149
+  ],
+  "note": "",
+  "lab": [
+   67.3113,
+   -1.2389,
+   8.2974
+  ],
+  "family": "grey",
+  "family_gap": 14.51
+ },
+ {
+  "name": "neon yellow",
+  "hex": "#cfff04",
+  "rgb": [
+   207,
+   255,
+   4
+  ],
+  "note": "",
+  "lab": [
+   93.7943,
+   -40.7602,
+   90.2221
+  ],
+  "family": "yellow",
+  "family_gap": 3.63
+ },
+ {
+  "name": "banana",
+  "hex": "#ffff7e",
+  "rgb": [
+   255,
+   255,
+   126
+  ],
+  "note": "",
+  "lab": [
+   97.7473,
+   -16.7078,
+   60.8624
+  ],
+  "family": "yellow",
+  "family_gap": 10.51
+ },
+ {
+  "name": "carnation pink",
+  "hex": "#ff7fa7",
+  "rgb": [
+   255,
+   127,
+   167
+  ],
+  "note": "",
+  "lab": [
+   68.9167,
+   52.6535,
+   1.7694
+  ],
+  "family": "pink",
+  "family_gap": 18.33
+ },
+ {
+  "name": "tomato",
+  "hex": "#ef4026",
+  "rgb": [
+   239,
+   64,
+   38
+  ],
+  "note": "",
+  "lab": [
+   54.1937,
+   65.0669,
+   53.8865
+  ],
+  "family": "red",
+  "family_gap": 1.41
+ },
+ {
+  "name": "sea",
+  "hex": "#3c9992",
+  "rgb": [
+   60,
+   153,
+   146
+  ],
+  "note": "",
+  "lab": [
+   57.8643,
+   -28.9153,
+   -4.5031
+  ],
+  "family": "blue",
+  "family_gap": 0.08
+ },
+ {
+  "name": "muddy brown",
+  "hex": "#886806",
+  "rgb": [
+   136,
+   104,
+   6
+  ],
+  "note": "",
+  "lab": [
+   45.8363,
+   4.4802,
+   51.3436
+  ],
+  "family": "brown",
+  "family_gap": 9.82
+ },
+ {
+  "name": "turquoise green",
+  "hex": "#04f489",
+  "rgb": [
+   4,
+   244,
+   137
+  ],
+  "note": "",
+  "lab": [
+   85.2677,
+   -71.6962,
+   38.1748
+  ],
+  "family": "green",
+  "family_gap": 6.89
+ },
+ {
+  "name": "buff",
+  "hex": "#fef69e",
+  "rgb": [
+   254,
+   246,
+   158
+  ],
+  "note": "",
+  "lab": [
+   95.7686,
+   -9.68,
+   43.3001
+  ],
+  "family": "yellow",
+  "family_gap": 8.26
+ },
+ {
+  "name": "fawn",
+  "hex": "#cfaf7b",
+  "rgb": [
+   207,
+   175,
+   123
+  ],
+  "note": "",
+  "lab": [
+   73.1253,
+   4.4831,
+   30.9731
+  ],
+  "family": "brown",
+  "family_gap": 10.65
+ },
+ {
+  "name": "muted blue",
+  "hex": "#3b719f",
+  "rgb": [
+   59,
+   113,
+   159
+  ],
+  "note": "",
+  "lab": [
+   45.9656,
+   -3.2466,
+   -30.1686
+  ],
+  "family": "blue",
+  "family_gap": 13.26
+ },
+ {
+  "name": "pale rose",
+  "hex": "#fdc1c5",
+  "rgb": [
+   253,
+   193,
+   197
+  ],
+  "note": "",
+  "lab": [
+   83.4707,
+   22.0349,
+   6.3452
+  ],
+  "family": "pink",
+  "family_gap": 6.43
+ },
+ {
+  "name": "dark mint green",
+  "hex": "#20c073",
+  "rgb": [
+   32,
+   192,
+   115
+  ],
+  "note": "",
+  "lab": [
+   68.9278,
+   -56.5854,
+   28.0052
+  ],
+  "family": "green",
+  "family_gap": 10.84
+ },
+ {
+  "name": "amethyst",
+  "hex": "#9b5fc0",
+  "rgb": [
+   155,
+   95,
+   192
+  ],
+  "note": "",
+  "lab": [
+   50.6389,
+   41.947,
+   -41.5271
+  ],
+  "family": "purple",
+  "family_gap": 3.49
+ },
+ {
+  "name": "blue/green",
+  "hex": "#0f9b8e",
+  "rgb": [
+   15,
+   155,
+   142
+  ],
+  "note": "",
+  "lab": [
+   57.5567,
+   -36.4493,
+   -2.7718
+  ],
+  "family": "blue",
+  "family_gap": 0.61
+ },
+ {
+  "name": "chestnut",
+  "hex": "#742802",
+  "rgb": [
+   116,
+   40,
+   2
+  ],
+  "note": "",
+  "lab": [
+   27.394,
+   31.8233,
+   37.968
+  ],
+  "family": "brown",
+  "family_gap": 4.55
+ },
+ {
+  "name": "pea",
+  "hex": "#a4bf20",
+  "rgb": [
+   164,
+   191,
+   32
+  ],
+  "note": "",
+  "lab": [
+   73.0617,
+   -28.2551,
+   68.759
+  ],
+  "family": "green",
+  "family_gap": 5.15
+ },
+ {
+  "name": "rusty orange",
+  "hex": "#cd5909",
+  "rgb": [
+   205,
+   89,
+   9
+  ],
+  "note": "",
+  "lab": [
+   51.9992,
+   42.7222,
+   59.4391
+  ],
+  "family": "orange",
+  "family_gap": 7.52
+ },
+ {
+  "name": "stone",
+  "hex": "#ada587",
+  "rgb": [
+   173,
+   165,
+   135
+  ],
+  "note": "",
+  "lab": [
+   67.683,
+   -2.113,
+   16.6214
+  ],
+  "family": "brown",
+  "family_gap": 1.75
+ },
+ {
+  "name": "rose red",
+  "hex": "#be013c",
+  "rgb": [
+   190,
+   1,
+   60
+  ],
+  "note": "",
+  "lab": [
+   40.0731,
+   65.584,
+   23.6922
+  ],
+  "family": "red",
+  "family_gap": 9.54
+ },
+ {
+  "name": "pale aqua",
+  "hex": "#b8ffeb",
+  "rgb": [
+   184,
+   255,
+   235
+  ],
+  "note": "",
+  "lab": [
+   95.0381,
+   -25.9629,
+   2.508
+  ],
+  "family": "blue",
+  "family_gap": 7.91
+ },
+ {
+  "name": "deep orange",
+  "hex": "#dc4d01",
+  "rgb": [
+   220,
+   77,
+   1
+  ],
+  "note": "",
+  "lab": [
+   52.4263,
+   53.5221,
+   62.7348
+  ],
+  "family": "orange",
+  "family_gap": 5.89
+ },
+ {
+  "name": "earth",
+  "hex": "#a2653e",
+  "rgb": [
+   162,
+   101,
+   62
+  ],
+  "note": "",
+  "lab": [
+   48.6813,
+   20.6776,
+   32.0678
+  ],
+  "family": "brown",
+  "family_gap": 3.79
+ },
+ {
+  "name": "mossy green",
+  "hex": "#638b27",
+  "rgb": [
+   99,
+   139,
+   39
+  ],
+  "note": "",
+  "lab": [
+   53.2376,
+   -29.7829,
+   46.5998
+  ],
+  "family": "green",
+  "family_gap": 15.07
+ },
+ {
+  "name": "grassy green",
+  "hex": "#419c03",
+  "rgb": [
+   65,
+   156,
+   3
+  ],
+  "note": "",
+  "lab": [
+   56.985,
+   -50.0025,
+   58.5253
+  ],
+  "family": "green",
+  "family_gap": 16.87
+ },
+ {
+  "name": "pale lime green",
+  "hex": "#b1ff65",
+  "rgb": [
+   177,
+   255,
+   101
+  ],
+  "note": "",
+  "lab": [
+   92.4895,
+   -47.866,
+   64.3641
+  ],
+  "family": "green",
+  "family_gap": 7.95
+ },
+ {
+  "name": "light grey blue",
+  "hex": "#9dbcd4",
+  "rgb": [
+   157,
+   188,
+   212
+  ],
+  "note": "",
+  "lab": [
+   74.7542,
+   -5.0672,
+   -15.4917
+  ],
+  "family": "blue",
+  "family_gap": 4.97
+ },
+ {
+  "name": "asparagus",
+  "hex": "#77ab56",
+  "rgb": [
+   119,
+   171,
+   86
+  ],
+  "note": "",
+  "lab": [
+   64.7394,
+   -32.6467,
+   38.1325
+  ],
+  "family": "green",
+  "family_gap": 7.16
+ },
+ {
+  "name": "blueberry",
+  "hex": "#464196",
+  "rgb": [
+   70,
+   65,
+   150
+  ],
+  "note": "",
+  "lab": [
+   32.4464,
+   26.597,
+   -46.2259
+  ],
+  "family": "blue",
+  "family_gap": 0.8
+ },
+ {
+  "name": "purple red",
+  "hex": "#990147",
+  "rgb": [
+   153,
+   1,
+   71
+  ],
+  "note": "",
+  "lab": [
+   32.367,
+   57.357,
+   4.8016
+  ],
+  "family": "red",
+  "family_gap": 0.61
+ },
+ {
+  "name": "pale lime",
+  "hex": "#befd73",
+  "rgb": [
+   190,
+   253,
+   115
+  ],
+  "note": "",
+  "lab": [
+   92.7667,
+   -41.2113,
+   58.8595
+  ],
+  "family": "green",
+  "family_gap": 6.48
+ },
+ {
+  "name": "greenish teal",
+  "hex": "#32bf84",
+  "rgb": [
+   50,
+   191,
+   132
+  ],
+  "note": "",
+  "lab": [
+   69.1877,
+   -50.6757,
+   19.3913
+  ],
+  "family": "green",
+  "family_gap": 4.34
+ },
+ {
+  "name": "caramel",
+  "hex": "#af6f09",
+  "rgb": [
+   175,
+   111,
+   9
+  ],
+  "note": "",
+  "lab": [
+   52.4007,
+   18.5974,
+   57.6511
+  ],
+  "family": "brown",
+  "family_gap": 1.09
+ },
+ {
+  "name": "deep magenta",
+  "hex": "#a0025c",
+  "rgb": [
+   160,
+   2,
+   92
+  ],
+  "note": "",
+  "lab": [
+   34.5791,
+   60.6291,
+   -5.5361
+  ],
+  "family": "red",
+  "family_gap": 0.46
+ },
+ {
+  "name": "light peach",
+  "hex": "#ffd8b1",
+  "rgb": [
+   255,
+   216,
+   177
+  ],
+  "note": "",
+  "lab": [
+   88.7075,
+   8.0883,
+   24.3031
+  ],
+  "family": "brown",
+  "family_gap": 4.44
+ },
+ {
+  "name": "milk chocolate",
+  "hex": "#7f4e1e",
+  "rgb": [
+   127,
+   78,
+   30
+  ],
+  "note": "",
+  "lab": [
+   37.9401,
+   16.3004,
+   35.7688
+  ],
+  "family": "brown",
+  "family_gap": 11.38
+ },
+ {
+  "name": "ocher",
+  "hex": "#bf9b0c",
+  "rgb": [
+   191,
+   155,
+   12
+  ],
+  "note": "",
+  "lab": [
+   65.3933,
+   1.553,
+   67.4872
+  ],
+  "family": "yellow",
+  "family_gap": 2.33
+ },
+ {
+  "name": "off green",
+  "hex": "#6ba353",
+  "rgb": [
+   107,
+   163,
+   83
+  ],
+  "note": "",
+  "lab": [
+   61.6065,
+   -33.5827,
+   35.6531
+  ],
+  "family": "green",
+  "family_gap": 9.3
+ },
+ {
+  "name": "purply pink",
+  "hex": "#f075e6",
+  "rgb": [
+   240,
+   117,
+   230
+  ],
+  "note": "",
+  "lab": [
+   67.2478,
+   61.7761,
+   -36.187
+  ],
+  "family": "pink",
+  "family_gap": 10.17
+ },
+ {
+  "name": "lightblue",
+  "hex": "#7bc8f6",
+  "rgb": [
+   123,
+   200,
+   246
+  ],
+  "note": "",
+  "lab": [
+   77.3844,
+   -11.5097,
+   -30.0014
+  ],
+  "family": "blue",
+  "family_gap": 10.54
+ },
+ {
+  "name": "dusky blue",
+  "hex": "#475f94",
+  "rgb": [
+   71,
+   95,
+   148
+  ],
+  "note": "",
+  "lab": [
+   40.674,
+   6.7965,
+   -31.8894
+  ],
+  "family": "blue",
+  "family_gap": 14.02
+ },
+ {
+  "name": "golden",
+  "hex": "#f5bf03",
+  "rgb": [
+   245,
+   191,
+   3
+  ],
+  "note": "",
+  "lab": [
+   79.9996,
+   6.1262,
+   81.5482
+  ],
+  "family": "yellow",
+  "family_gap": 7.42
+ },
+ {
+  "name": "light beige",
+  "hex": "#fffeb6",
+  "rgb": [
+   255,
+   254,
+   182
+  ],
+  "note": "",
+  "lab": [
+   98.2416,
+   -10.4668,
+   34.6583
+  ],
+  "family": "yellow",
+  "family_gap": 3.04
+ },
+ {
+  "name": "butter yellow",
+  "hex": "#fffd74",
+  "rgb": [
+   255,
+   253,
+   116
+  ],
+  "note": "",
+  "lab": [
+   97.1348,
+   -16.5203,
+   64.5807
+  ],
+  "family": "yellow",
+  "family_gap": 10.7
+ },
+ {
+  "name": "dusky purple",
+  "hex": "#895b7b",
+  "rgb": [
+   137,
+   91,
+   123
+  ],
+  "note": "",
+  "lab": [
+   44.5618,
+   24.1203,
+   -10.311
+  ],
+  "family": "purple",
+  "family_gap": 8.22
+ },
+ {
+  "name": "french blue",
+  "hex": "#436bad",
+  "rgb": [
+   67,
+   107,
+   173
+  ],
+  "note": "",
+  "lab": [
+   45.2563,
+   6.8529,
+   -39.4804
+  ],
+  "family": "blue",
+  "family_gap": 14.83
+ },
+ {
+  "name": "greeny yellow",
+  "hex": "#c6f808",
+  "rgb": [
+   198,
+   248,
+   8
+  ],
+  "note": "",
+  "lab": [
+   91.3058,
+   -41.1294,
+   87.7865
+  ],
+  "family": "yellow",
+  "family_gap": 2.05
+ },
+ {
+  "name": "orangish red",
+  "hex": "#f43605",
+  "rgb": [
+   244,
+   54,
+   5
+  ],
+  "note": "",
+  "lab": [
+   53.902,
+   69.1405,
+   64.998
+  ],
+  "family": "red",
+  "family_gap": 2.94
+ },
+ {
+  "name": "shamrock green",
+  "hex": "#02c14d",
+  "rgb": [
+   2,
+   193,
+   77
+  ],
+  "note": "",
+  "lab": [
+   68.5251,
+   -64.802,
+   46.2268
+  ],
+  "family": "green",
+  "family_gap": 16.36
+ },
+ {
+  "name": "orangish brown",
+  "hex": "#b25f03",
+  "rgb": [
+   178,
+   95,
+   3
+  ],
+  "note": "",
+  "lab": [
+   49.0761,
+   28.6562,
+   56.8377
+  ],
+  "family": "brown",
+  "family_gap": 6.24
+ },
+ {
+  "name": "tree green",
+  "hex": "#2a7e19",
+  "rgb": [
+   42,
+   126,
+   25
+  ],
+  "note": "",
+  "lab": [
+   46.2903,
+   -44.1027,
+   44.0786
+  ],
+  "family": "green",
+  "family_gap": 19.71
+ },
+ {
+  "name": "deep violet",
+  "hex": "#490648",
+  "rgb": [
+   73,
+   6,
+   72
+  ],
+  "note": "",
+  "lab": [
+   15.5637,
+   37.6113,
+   -22.9715
+  ],
+  "family": "purple",
+  "family_gap": 12.47
+ },
+ {
+  "name": "gunmetal",
+  "hex": "#536267",
+  "rgb": [
+   83,
+   98,
+   103
+  ],
+  "note": "",
+  "lab": [
+   40.4977,
+   -4.5076,
+   -4.7525
+  ],
+  "family": "grey",
+  "family_gap": 23.85
+ },
+ {
+  "name": "blue/purple",
+  "hex": "#5a06ef",
+  "rgb": [
+   90,
+   6,
+   239
+  ],
+  "note": "",
+  "lab": [
+   35.0749,
+   76.5537,
+   -94.0862
+  ],
+  "family": "blue",
+  "family_gap": 6.09
+ },
+ {
+  "name": "cherry",
+  "hex": "#cf0234",
+  "rgb": [
+   207,
+   2,
+   52
+  ],
+  "note": "",
+  "lab": [
+   43.5904,
+   69.2637,
+   33.7233
+  ],
+  "family": "red",
+  "family_gap": 9.21
+ },
+ {
+  "name": "sandy brown",
+  "hex": "#c4a661",
+  "rgb": [
+   196,
+   166,
+   97
+  ],
+  "note": "",
+  "lab": [
+   69.3777,
+   2.1279,
+   39.5715
+  ],
+  "family": "brown",
+  "family_gap": 9.08
+ },
+ {
+  "name": "warm grey",
+  "hex": "#978a84",
+  "rgb": [
+   151,
+   138,
+   132
+  ],
+  "note": "",
+  "lab": [
+   58.4357,
+   3.794,
+   4.9701
+  ],
+  "family": "grey",
+  "family_gap": 29.71
+ },
+ {
+  "name": "dark indigo",
+  "hex": "#1f0954",
+  "rgb": [
+   31,
+   9,
+   84
+  ],
+  "note": "",
+  "lab": [
+   10.0058,
+   31.7463,
+   -40.5871
+  ],
+  "family": "blue",
+  "family_gap": 3.75
+ },
+ {
+  "name": "midnight",
+  "hex": "#03012d",
+  "rgb": [
+   3,
+   1,
+   45
+  ],
+  "note": "",
+  "lab": [
+   2.0824,
+   12.4094,
+   -25.6623
+  ],
+  "family": "blue",
+  "family_gap": 9.99
+ },
+ {
+  "name": "bluey green",
+  "hex": "#2bb179",
+  "rgb": [
+   43,
+   177,
+   121
+  ],
+  "note": "",
+  "lab": [
+   64.4339,
+   -48.4678,
+   18.7836
+  ],
+  "family": "green",
+  "family_gap": 6.93
+ },
+ {
+  "name": "grey pink",
+  "hex": "#c3909b",
+  "rgb": [
+   195,
+   144,
+   155
+  ],
+  "note": "",
+  "lab": [
+   64.8952,
+   20.9253,
+   1.7859
+  ],
+  "family": "pink",
+  "family_gap": 8.13
+ },
+ {
+  "name": "soft purple",
+  "hex": "#a66fb5",
+  "rgb": [
+   166,
+   111,
+   181
+  ],
+  "note": "",
+  "lab": [
+   54.8782,
+   33.9741,
+   -28.456
+  ],
+  "family": "purple",
+  "family_gap": 9.17
+ },
+ {
+  "name": "blood",
+  "hex": "#770001",
+  "rgb": [
+   119,
+   0,
+   1
+  ],
+  "note": "",
+  "lab": [
+   23.419,
+   45.621,
+   34.8732
+  ],
+  "family": "brown",
+  "family_gap": 0.54
+ },
+ {
+  "name": "brown red",
+  "hex": "#922b05",
+  "rgb": [
+   146,
+   43,
+   5
+  ],
+  "note": "",
+  "lab": [
+   33.6679,
+   41.8335,
+   43.9356
+  ],
+  "family": "brown",
+  "family_gap": 0.37
+ },
+ {
+  "name": "medium grey",
+  "hex": "#7d7f7c",
+  "rgb": [
+   125,
+   127,
+   124
+  ],
+  "note": "",
+  "lab": [
+   52.9429,
+   -1.3456,
+   1.3655
+  ],
+  "family": "grey",
+  "family_gap": 33.9
+ },
+ {
+  "name": "berry",
+  "hex": "#990f4b",
+  "rgb": [
+   153,
+   15,
+   75
+  ],
+  "note": "",
+  "lab": [
+   33.1828,
+   55.6438,
+   3.3333
+  ],
+  "family": "red",
+  "family_gap": 0.75
+ },
+ {
+  "name": "purpley pink",
+  "hex": "#c83cb9",
+  "rgb": [
+   200,
+   60,
+   185
+  ],
+  "note": "",
+  "lab": [
+   50.7034,
+   68.0853,
+   -36.9542
+  ],
+  "family": "pink",
+  "family_gap": 2.85
+ },
+ {
+  "name": "light salmon",
+  "hex": "#fea993",
+  "rgb": [
+   254,
+   169,
+   147
+  ],
+  "note": "",
+  "lab": [
+   77.013,
+   28.7743,
+   24.191
+  ],
+  "family": "pink",
+  "family_gap": 8.87
+ },
+ {
+  "name": "easter purple",
+  "hex": "#c071fe",
+  "rgb": [
+   192,
+   113,
+   254
+  ],
+  "note": "",
+  "lab": [
+   61.8028,
+   55.8689,
+   -58.4151
+  ],
+  "family": "purple",
+  "family_gap": 9.79
+ },
+ {
+  "name": "light yellow green",
+  "hex": "#ccfd7f",
+  "rgb": [
+   204,
+   253,
+   127
+  ],
+  "note": "",
+  "lab": [
+   93.7192,
+   -35.0117,
+   54.7723
+  ],
+  "family": "green",
+  "family_gap": 6.74
+ },
+ {
+  "name": "dark navy blue",
+  "hex": "#00022e",
+  "rgb": [
+   0,
+   2,
+   46
+  ],
+  "note": "",
+  "lab": [
+   2.174,
+   11.7191,
+   -26.2854
+  ],
+  "family": "blue",
+  "family_gap": 11.56
+ },
+ {
+  "name": "drab",
+  "hex": "#828344",
+  "rgb": [
+   130,
+   131,
+   68
+  ],
+  "note": "",
+  "lab": [
+   53.38,
+   -9.9917,
+   33.7122
+  ],
+  "family": "green",
+  "family_gap": 7.36
+ },
+ {
+  "name": "light rose",
+  "hex": "#ffc5cb",
+  "rgb": [
+   255,
+   197,
+   203
+  ],
+  "note": "",
+  "lab": [
+   84.7429,
+   21.5217,
+   5.0001
+  ],
+  "family": "pink",
+  "family_gap": 8.01
+ },
+ {
+  "name": "rouge",
+  "hex": "#ab1239",
+  "rgb": [
+   171,
+   18,
+   57
+  ],
+  "note": "",
+  "lab": [
+   36.717,
+   58.5617,
+   20.5038
+  ],
+  "family": "red",
+  "family_gap": 7.13
+ },
+ {
+  "name": "purplish red",
+  "hex": "#b0054b",
+  "rgb": [
+   176,
+   5,
+   75
+  ],
+  "note": "",
+  "lab": [
+   37.5658,
+   62.6322,
+   10.2158
+  ],
+  "family": "red",
+  "family_gap": 6.36
+ },
+ {
+  "name": "slime green",
+  "hex": "#99cc04",
+  "rgb": [
+   153,
+   204,
+   4
+  ],
+  "note": "",
+  "lab": [
+   76.0489,
+   -39.2336,
+   75.1949
+  ],
+  "family": "green",
+  "family_gap": 9.13
+ },
+ {
+  "name": "irish green",
+  "hex": "#019529",
+  "rgb": [
+   1,
+   149,
+   41
+  ],
+  "note": "",
+  "lab": [
+   53.6659,
+   -55.4474,
+   45.3411
+  ],
+  "family": "green",
+  "family_gap": 16.68
+ },
+ {
+  "name": "pink/purple",
+  "hex": "#ef1de7",
+  "rgb": [
+   239,
+   29,
+   231
+  ],
+  "note": "",
+  "lab": [
+   57.0744,
+   89.8805,
+   -52.776
+  ],
+  "family": "purple",
+  "family_gap": 1.68
+ },
+ {
+  "name": "dark navy",
+  "hex": "#000435",
+  "rgb": [
+   0,
+   4,
+   53
+  ],
+  "note": "",
+  "lab": [
+   3.1062,
+   14.7125,
+   -30.025
+  ],
+  "family": "blue",
+  "family_gap": 10.37
+ },
+ {
+  "name": "greeny blue",
+  "hex": "#42b395",
+  "rgb": [
+   66,
+   179,
+   149
+  ],
+  "note": "",
+  "lab": [
+   66.1888,
+   -39.1529,
+   5.9654
+  ],
+  "family": "blue",
+  "family_gap": 6.93
+ },
+ {
+  "name": "light plum",
+  "hex": "#9d5783",
+  "rgb": [
+   157,
+   87,
+   131
+  ],
+  "note": "",
+  "lab": [
+   46.4762,
+   34.9266,
+   -12.0055
+  ],
+  "family": "purple",
+  "family_gap": 6.82
+ },
+ {
+  "name": "pinkish grey",
+  "hex": "#c8aca9",
+  "rgb": [
+   200,
+   172,
+   169
+  ],
+  "note": "",
+  "lab": [
+   72.6602,
+   9.6435,
+   5.2941
+  ],
+  "family": "grey",
+  "family_gap": 11.43
+ },
+ {
+  "name": "dirty orange",
+  "hex": "#c87606",
+  "rgb": [
+   200,
+   118,
+   6
+  ],
+  "note": "",
+  "lab": [
+   57.3176,
+   25.6512,
+   63.1421
+  ],
+  "family": "orange",
+  "family_gap": 7.27
+ },
+ {
+  "name": "rust red",
+  "hex": "#aa2704",
+  "rgb": [
+   170,
+   39,
+   4
+  ],
+  "note": "",
+  "lab": [
+   37.8529,
+   51.3692,
+   49.1878
+  ],
+  "family": "red",
+  "family_gap": 6.8
+ },
+ {
+  "name": "pale lilac",
+  "hex": "#e4cbff",
+  "rgb": [
+   228,
+   203,
+   255
+  ],
+  "note": "",
+  "lab": [
+   85.2132,
+   18.2571,
+   -22.2376
+  ],
+  "family": "purple",
+  "family_gap": 8.64
+ },
+ {
+  "name": "orangey red",
+  "hex": "#fa4224",
+  "rgb": [
+   250,
+   66,
+   36
+  ],
+  "note": "",
+  "lab": [
+   56.4343,
+   67.6807,
+   57.4685
+  ],
+  "family": "red",
+  "family_gap": 2.24
+ },
+ {
+  "name": "primary blue",
+  "hex": "#0804f9",
+  "rgb": [
+   8,
+   4,
+   249
+  ],
+  "note": "",
+  "lab": [
+   31.7568,
+   77.1946,
+   -105.3901
+  ],
+  "family": "blue",
+  "family_gap": 10.12
+ },
+ {
+  "name": "kermit green",
+  "hex": "#5cb200",
+  "rgb": [
+   92,
+   178,
+   0
+  ],
+  "note": "",
+  "lab": [
+   65.0546,
+   -50.3349,
+   65.7617
+  ],
+  "family": "green",
+  "family_gap": 17.66
+ },
+ {
+  "name": "brownish purple",
+  "hex": "#76424e",
+  "rgb": [
+   118,
+   66,
+   78
+  ],
+  "note": "",
+  "lab": [
+   34.596,
+   24.0469,
+   2.6408
+  ],
+  "family": "purple",
+  "family_gap": 3.78
+ },
+ {
+  "name": "murky green",
+  "hex": "#6c7a0e",
+  "rgb": [
+   108,
+   122,
+   14
+  ],
+  "note": "",
+  "lab": [
+   48.4346,
+   -18.6572,
+   50.5123
+  ],
+  "family": "green",
+  "family_gap": 10.39
+ },
+ {
+  "name": "wheat",
+  "hex": "#fbdd7e",
+  "rgb": [
+   251,
+   221,
+   126
+  ],
+  "note": "",
+  "lab": [
+   88.794,
+   -1.4504,
+   50.0952
+  ],
+  "family": "yellow",
+  "family_gap": 8.9
+ },
+ {
+  "name": "very dark purple",
+  "hex": "#2a0134",
+  "rgb": [
+   42,
+   1,
+   52
+  ],
+  "note": "",
+  "lab": [
+   6.8821,
+   29.1254,
+   -22.9788
+  ],
+  "family": "purple",
+  "family_gap": 10.02
+ },
+ {
+  "name": "bottle green",
+  "hex": "#044a05",
+  "rgb": [
+   4,
+   74,
+   5
+  ],
+  "note": "",
+  "lab": [
+   26.5468,
+   -34.1771,
+   32.0004
+  ],
+  "family": "green",
+  "family_gap": 20.88
+ },
+ {
+  "name": "watermelon",
+  "hex": "#fd4659",
+  "rgb": [
+   253,
+   70,
+   89
+  ],
+  "note": "",
+  "lab": [
+   58.0221,
+   69.1883,
+   31.4183
+  ],
+  "family": "pink",
+  "family_gap": 0.05
+ },
+ {
+  "name": "deep sky blue",
+  "hex": "#0d75f8",
+  "rgb": [
+   13,
+   117,
+   248
+  ],
+  "note": "",
+  "lab": [
+   51.3652,
+   23.3175,
+   -72.4743
+  ],
+  "family": "blue",
+  "family_gap": 15.78
+ },
+ {
+  "name": "fire engine red",
+  "hex": "#fe0002",
+  "rgb": [
+   254,
+   0,
+   2
+  ],
+  "note": "",
+  "lab": [
+   53.0317,
+   79.8801,
+   66.5135
+  ],
+  "family": "red",
+  "family_gap": 5.3
+ },
+ {
+  "name": "yellow ochre",
+  "hex": "#cb9d06",
+  "rgb": [
+   203,
+   157,
+   6
+  ],
+  "note": "",
+  "lab": [
+   67.1445,
+   5.769,
+   70.1272
+  ],
+  "family": "yellow",
+  "family_gap": 7.01
+ },
+ {
+  "name": "pumpkin orange",
+  "hex": "#fb7d07",
+  "rgb": [
+   251,
+   125,
+   7
+  ],
+  "note": "",
+  "lab": [
+   65.8977,
+   42.812,
+   72.0157
+  ],
+  "family": "orange",
+  "family_gap": 15.01
+ },
+ {
+  "name": "pale olive",
+  "hex": "#b9cc81",
+  "rgb": [
+   185,
+   204,
+   129
+  ],
+  "note": "",
+  "lab": [
+   79.0902,
+   -18.5596,
+   35.2759
+  ],
+  "family": "green",
+  "family_gap": 9.44
+ },
+ {
+  "name": "light lilac",
+  "hex": "#edc8ff",
+  "rgb": [
+   237,
+   200,
+   255
+  ],
+  "note": "",
+  "lab": [
+   85.2676,
+   22.7028,
+   -22.0825
+  ],
+  "family": "purple",
+  "family_gap": 9.61
+ },
+ {
+  "name": "lightish green",
+  "hex": "#61e160",
+  "rgb": [
+   97,
+   225,
+   96
+  ],
+  "note": "",
+  "lab": [
+   80.3123,
+   -60.3244,
+   51.762
+  ],
+  "family": "green",
+  "family_gap": 12.19
+ },
+ {
+  "name": "carolina blue",
+  "hex": "#8ab8fe",
+  "rgb": [
+   138,
+   184,
+   254
+  ],
+  "note": "",
+  "lab": [
+   74.0873,
+   2.8562,
+   -39.3373
+  ],
+  "family": "blue",
+  "family_gap": 13.34
+ },
+ {
+  "name": "mulberry",
+  "hex": "#920a4e",
+  "rgb": [
+   146,
+   10,
+   78
+  ],
+  "note": "",
+  "lab": [
+   31.5279,
+   54.9631,
+   -1.2289
+  ],
+  "family": "purple",
+  "family_gap": 2.54
+ },
+ {
+  "name": "shocking pink",
+  "hex": "#fe02a2",
+  "rgb": [
+   254,
+   2,
+   162
+  ],
+  "note": "",
+  "lab": [
+   55.8093,
+   87.0249,
+   -14.8151
+  ],
+  "family": "pink",
+  "family_gap": 11.01
+ },
+ {
+  "name": "auburn",
+  "hex": "#9a3001",
+  "rgb": [
+   154,
+   48,
+   1
+  ],
+  "note": "",
+  "lab": [
+   35.9576,
+   42.523,
+   47.6333
+  ],
+  "family": "brown",
+  "family_gap": 0.56
+ },
+ {
+  "name": "bright lime green",
+  "hex": "#65fe08",
+  "rgb": [
+   101,
+   254,
+   8
+  ],
+  "note": "",
+  "lab": [
+   88.7653,
+   -74.2409,
+   83.9637
+  ],
+  "family": "green",
+  "family_gap": 11.01
+ },
+ {
+  "name": "celadon",
+  "hex": "#befdb7",
+  "rgb": [
+   190,
+   253,
+   183
+  ],
+  "note": "",
+  "lab": [
+   93.7177,
+   -32.6181,
+   27.3202
+  ],
+  "family": "green",
+  "family_gap": 8.42
+ },
+ {
+  "name": "pinkish brown",
+  "hex": "#b17261",
+  "rgb": [
+   177,
+   114,
+   97
+  ],
+  "note": "",
+  "lab": [
+   54.2858,
+   22.8857,
+   19.7249
+  ],
+  "family": "brown",
+  "family_gap": 7.02
+ },
+ {
+  "name": "bright sky blue",
+  "hex": "#02ccfe",
+  "rgb": [
+   2,
+   204,
+   254
+  ],
+  "note": "",
+  "lab": [
+   76.2863,
+   -24.64,
+   -36.1867
+  ],
+  "family": "blue",
+  "family_gap": 17.62
+ },
+ {
+  "name": "celery",
+  "hex": "#c1fd95",
+  "rgb": [
+   193,
+   253,
+   149
+  ],
+  "note": "",
+  "lab": [
+   93.3453,
+   -36.4277,
+   43.7539
+  ],
+  "family": "green",
+  "family_gap": 10.19
+ },
+ {
+  "name": "dirt brown",
+  "hex": "#836539",
+  "rgb": [
+   131,
+   101,
+   57
+  ],
+  "note": "",
+  "lab": [
+   44.8407,
+   6.4586,
+   29.3125
+  ],
+  "family": "brown",
+  "family_gap": 9.6
+ },
+ {
+  "name": "strawberry",
+  "hex": "#fb2943",
+  "rgb": [
+   251,
+   41,
+   67
+  ],
+  "note": "",
+  "lab": [
+   54.5539,
+   75.4782,
+   39.8064
+  ],
+  "family": "red",
+  "family_gap": 2.84
+ },
+ {
+  "name": "dark lime",
+  "hex": "#84b701",
+  "rgb": [
+   132,
+   183,
+   1
+  ],
+  "note": "",
+  "lab": [
+   68.5877,
+   -38.1497,
+   69.239
+  ],
+  "family": "green",
+  "family_gap": 11.52
+ },
+ {
+  "name": "copper",
+  "hex": "#b66325",
+  "rgb": [
+   182,
+   99,
+   37
+  ],
+  "note": "",
+  "lab": [
+   50.6899,
+   28.9517,
+   47.6871
+  ],
+  "family": "brown",
+  "family_gap": 0.95
+ },
+ {
+  "name": "medium brown",
+  "hex": "#7f5112",
+  "rgb": [
+   127,
+   81,
+   18
+  ],
+  "note": "",
+  "lab": [
+   38.6218,
+   14.0183,
+   41.7147
+  ],
+  "family": "brown",
+  "family_gap": 16.32
+ },
+ {
+  "name": "muted green",
+  "hex": "#5fa052",
+  "rgb": [
+   95,
+   160,
+   82
+  ],
+  "note": "",
+  "lab": [
+   60.0543,
+   -36.4316,
+   34.1091
+  ],
+  "family": "green",
+  "family_gap": 9.54
+ },
+ {
+  "name": "robin's egg",
+  "hex": "#6dedfd",
+  "rgb": [
+   109,
+   237,
+   253
+  ],
+  "note": "",
+  "lab": [
+   87.442,
+   -30.9415,
+   -18.4498
+  ],
+  "family": "blue",
+  "family_gap": 19.27
+ },
+ {
+  "name": "bright aqua",
+  "hex": "#0bf9ea",
+  "rgb": [
+   11,
+   249,
+   234
+  ],
+  "note": "",
+  "lab": [
+   88.8104,
+   -51.2233,
+   -6.6344
+  ],
+  "family": "blue",
+  "family_gap": 11.07
+ },
+ {
+  "name": "bright lavender",
+  "hex": "#c760ff",
+  "rgb": [
+   199,
+   96,
+   255
+  ],
+  "note": "",
+  "lab": [
+   59.6421,
+   65.9063,
+   -62.3757
+  ],
+  "family": "purple",
+  "family_gap": 5.64
+ },
+ {
+  "name": "ivory",
+  "hex": "#ffffcb",
+  "rgb": [
+   255,
+   255,
+   203
+  ],
+  "note": "",
+  "lab": [
+   98.8644,
+   -8.1934,
+   24.9339
+  ],
+  "family": "white",
+  "family_gap": 4.11
+ },
+ {
+  "name": "very light purple",
+  "hex": "#f6cefc",
+  "rgb": [
+   246,
+   206,
+   252
+  ],
+  "note": "",
+  "lab": [
+   87.3701,
+   21.8473,
+   -17.2426
+  ],
+  "family": "purple",
+  "family_gap": 9.96
+ },
+ {
+  "name": "light navy",
+  "hex": "#155084",
+  "rgb": [
+   21,
+   80,
+   132
+  ],
+  "note": "",
+  "lab": [
+   33.055,
+   1.5035,
+   -34.3589
+  ],
+  "family": "blue",
+  "family_gap": 13.34
+ },
+ {
+  "name": "pink red",
+  "hex": "#f5054f",
+  "rgb": [
+   245,
+   5,
+   79
+  ],
+  "note": "",
+  "lab": [
+   51.9338,
+   79.1098,
+   29.3315
+  ],
+  "family": "red",
+  "family_gap": 1.28
+ },
+ {
+  "name": "olive brown",
+  "hex": "#645403",
+  "rgb": [
+   100,
+   84,
+   3
+  ],
+  "note": "",
+  "lab": [
+   36.0929,
+   -1.4523,
+   43.0831
+  ],
+  "family": "brown",
+  "family_gap": 9.16
+ },
+ {
+  "name": "mustard green",
+  "hex": "#a8b504",
+  "rgb": [
+   168,
+   181,
+   4
+  ],
+  "note": "",
+  "lab": [
+   70.4423,
+   -22.2668,
+   71.3648
+  ],
+  "family": "green",
+  "family_gap": 6.07
+ },
+ {
+  "name": "ocean green",
+  "hex": "#3d9973",
+  "rgb": [
+   61,
+   153,
+   115
+  ],
+  "note": "",
+  "lab": [
+   57.0875,
+   -36.6184,
+   11.9844
+  ],
+  "family": "green",
+  "family_gap": 7.61
+ },
+ {
+  "name": "very dark blue",
+  "hex": "#000133",
+  "rgb": [
+   0,
+   1,
+   51
+  ],
+  "note": "",
+  "lab": [
+   2.3551,
+   14.7702,
+   -29.7485
+  ],
+  "family": "blue",
+  "family_gap": 10.78
+ },
+ {
+  "name": "dusty green",
+  "hex": "#76a973",
+  "rgb": [
+   118,
+   169,
+   115
+  ],
+  "note": "",
+  "lab": [
+   64.5359,
+   -27.8372,
+   22.6248
+  ],
+  "family": "green",
+  "family_gap": 4.91
+ },
+ {
+  "name": "light navy blue",
+  "hex": "#2e5a88",
+  "rgb": [
+   46,
+   90,
+   136
+  ],
+  "note": "",
+  "lab": [
+   37.2449,
+   0.289,
+   -30.1238
+  ],
+  "family": "blue",
+  "family_gap": 13.59
+ },
+ {
+  "name": "minty green",
+  "hex": "#0bf77d",
+  "rgb": [
+   11,
+   247,
+   125
+  ],
+  "note": "",
+  "lab": [
+   86.0431,
+   -74.4322,
+   44.9593
+  ],
+  "family": "green",
+  "family_gap": 8.62
+ },
+ {
+  "name": "adobe",
+  "hex": "#bd6c48",
+  "rgb": [
+   189,
+   108,
+   72
+  ],
+  "note": "",
+  "lab": [
+   54.0395,
+   28.8766,
+   33.8701
+  ],
+  "family": "brown",
+  "family_gap": 1.94
+ },
+ {
+  "name": "barney",
+  "hex": "#ac1db8",
+  "rgb": [
+   172,
+   29,
+   184
+  ],
+  "note": "",
+  "lab": [
+   42.9286,
+   71.0024,
+   -49.0057
+  ],
+  "family": "purple",
+  "family_gap": 3.07
+ },
+ {
+  "name": "jade green",
+  "hex": "#2baf6a",
+  "rgb": [
+   43,
+   175,
+   106
+  ],
+  "note": "",
+  "lab": [
+   63.5195,
+   -50.7769,
+   25.6293
+  ],
+  "family": "green",
+  "family_gap": 9.84
+ },
+ {
+  "name": "bright light blue",
+  "hex": "#26f7fd",
+  "rgb": [
+   38,
+   247,
+   253
+  ],
+  "note": "",
+  "lab": [
+   88.9345,
+   -43.9214,
+   -16.3397
+  ],
+  "family": "blue",
+  "family_gap": 23.08
+ },
+ {
+  "name": "light lime",
+  "hex": "#aefd6c",
+  "rgb": [
+   174,
+   253,
+   108
+  ],
+  "note": "",
+  "lab": [
+   91.8336,
+   -47.4229,
+   60.6197
+  ],
+  "family": "green",
+  "family_gap": 7.76
+ },
+ {
+  "name": "dark khaki",
+  "hex": "#9b8f55",
+  "rgb": [
+   155,
+   143,
+   85
+  ],
+  "note": "",
+  "lab": [
+   59.2228,
+   -3.9671,
+   32.3897
+  ],
+  "family": "brown",
+  "family_gap": 1.38
+ },
+ {
+  "name": "orange yellow",
+  "hex": "#ffad01",
+  "rgb": [
+   255,
+   173,
+   1
+  ],
+  "note": "",
+  "lab": [
+   76.7694,
+   19.7652,
+   80.0605
+  ],
+  "family": "orange",
+  "family_gap": 3.3
+ },
+ {
+  "name": "ocre",
+  "hex": "#c69c04",
+  "rgb": [
+   198,
+   156,
+   4
+  ],
+  "note": "",
+  "lab": [
+   66.3603,
+   4.0555,
+   69.5906
+  ],
+  "family": "yellow",
+  "family_gap": 4.98
+ },
+ {
+  "name": "maize",
+  "hex": "#f4d054",
+  "rgb": [
+   244,
+   208,
+   84
+  ],
+  "note": "",
+  "lab": [
+   84.476,
+   -0.7113,
+   64.1053
+  ],
+  "family": "yellow",
+  "family_gap": 8.86
+ },
+ {
+  "name": "faded pink",
+  "hex": "#de9dac",
+  "rgb": [
+   222,
+   157,
+   172
+  ],
+  "note": "",
+  "lab": [
+   71.2977,
+   26.3351,
+   1.9431
+  ],
+  "family": "pink",
+  "family_gap": 11.43
+ },
+ {
+  "name": "british racing green",
+  "hex": "#05480d",
+  "rgb": [
+   5,
+   72,
+   13
+  ],
+  "note": "",
+  "lab": [
+   25.8507,
+   -32.6406,
+   28.177
+  ],
+  "family": "green",
+  "family_gap": 21.46
+ },
+ {
+  "name": "sandstone",
+  "hex": "#c9ae74",
+  "rgb": [
+   201,
+   174,
+   116
+  ],
+  "note": "",
+  "lab": [
+   72.1954,
+   1.8138,
+   33.3495
+  ],
+  "family": "brown",
+  "family_gap": 8.69
+ },
+ {
+  "name": "mud brown",
+  "hex": "#60460f",
+  "rgb": [
+   96,
+   70,
+   15
+  ],
+  "note": "",
+  "lab": [
+   31.5819,
+   5.4826,
+   35.0758
+  ],
+  "family": "brown",
+  "family_gap": 15.98
+ },
+ {
+  "name": "light sea green",
+  "hex": "#98f6b0",
+  "rgb": [
+   152,
+   246,
+   176
+  ],
+  "note": "",
+  "lab": [
+   89.7299,
+   -42.2836,
+   25.1156
+  ],
+  "family": "green",
+  "family_gap": 5.36
+ },
+ {
+  "name": "robin egg blue",
+  "hex": "#8af1fe",
+  "rgb": [
+   138,
+   241,
+   254
+  ],
+  "note": "",
+  "lab": [
+   89.6125,
+   -26.7281,
+   -15.6056
+  ],
+  "family": "blue",
+  "family_gap": 20.33
+ },
+ {
+  "name": "aqua marine",
+  "hex": "#2ee8bb",
+  "rgb": [
+   46,
+   232,
+   187
+  ],
+  "note": "",
+  "lab": [
+   82.8506,
+   -54.6879,
+   9.3411
+  ],
+  "family": "blue",
+  "family_gap": 0.99
+ },
+ {
+  "name": "dark sea green",
+  "hex": "#11875d",
+  "rgb": [
+   17,
+   135,
+   93
+  ],
+  "note": "",
+  "lab": [
+   49.7828,
+   -40.8439,
+   14.182
+  ],
+  "family": "green",
+  "family_gap": 12.89
+ },
+ {
+  "name": "soft pink",
+  "hex": "#fdb0c0",
+  "rgb": [
+   253,
+   176,
+   192
+  ],
+  "note": "",
+  "lab": [
+   79.4651,
+   30.2578,
+   3.2515
+  ],
+  "family": "pink",
+  "family_gap": 13.65
+ },
+ {
+  "name": "orangey brown",
+  "hex": "#b16002",
+  "rgb": [
+   177,
+   96,
+   2
+  ],
+  "note": "",
+  "lab": [
+   49.1513,
+   27.6728,
+   57.042
+  ],
+  "family": "brown",
+  "family_gap": 6.26
+ },
+ {
+  "name": "cherry red",
+  "hex": "#f7022a",
+  "rgb": [
+   247,
+   2,
+   42
+  ],
+  "note": "",
+  "lab": [
+   51.82,
+   78.5698,
+   50.4314
+  ],
+  "family": "red",
+  "family_gap": 8.65
+ },
+ {
+  "name": "burnt yellow",
+  "hex": "#d5ab09",
+  "rgb": [
+   213,
+   171,
+   9
+  ],
+  "note": "",
+  "lab": [
+   71.7525,
+   2.75,
+   73.5465
+  ],
+  "family": "yellow",
+  "family_gap": 9.77
+ },
+ {
+  "name": "brownish grey",
+  "hex": "#86775f",
+  "rgb": [
+   134,
+   119,
+   95
+  ],
+  "note": "",
+  "lab": [
+   50.7902,
+   1.8423,
+   15.343
+  ],
+  "family": "grey",
+  "family_gap": 5.24
+ },
+ {
+  "name": "camel",
+  "hex": "#c69f59",
+  "rgb": [
+   198,
+   159,
+   89
+  ],
+  "note": "",
+  "lab": [
+   67.6678,
+   6.0462,
+   41.618
+  ],
+  "family": "brown",
+  "family_gap": 6.62
+ },
+ {
+  "name": "purplish grey",
+  "hex": "#7a687f",
+  "rgb": [
+   122,
+   104,
+   127
+  ],
+  "note": "",
+  "lab": [
+   46.4059,
+   11.6496,
+   -10.1083
+  ],
+  "family": "grey",
+  "family_gap": 5.37
+ },
+ {
+  "name": "marine",
+  "hex": "#042e60",
+  "rgb": [
+   4,
+   46,
+   96
+  ],
+  "note": "",
+  "lab": [
+   19.3262,
+   8.1383,
+   -33.4785
+  ],
+  "family": "blue",
+  "family_gap": 15.43
+ },
+ {
+  "name": "greyish pink",
+  "hex": "#c88d94",
+  "rgb": [
+   200,
+   141,
+   148
+  ],
+  "note": "",
+  "lab": [
+   64.5375,
+   23.4091,
+   5.2893
+  ],
+  "family": "pink",
+  "family_gap": 11.46
+ },
+ {
+  "name": "pale turquoise",
+  "hex": "#a5fbd5",
+  "rgb": [
+   165,
+   251,
+   213
+  ],
+  "note": "",
+  "lab": [
+   92.4855,
+   -33.9258,
+   10.0551
+  ],
+  "family": "blue",
+  "family_gap": 0.96
+ },
+ {
+  "name": "pastel yellow",
+  "hex": "#fffe71",
+  "rgb": [
+   255,
+   254,
+   113
+  ],
+  "note": "",
+  "lab": [
+   97.3637,
+   -17.2214,
+   66.1348
+  ],
+  "family": "yellow",
+  "family_gap": 10.48
+ },
+ {
+  "name": "bluey purple",
+  "hex": "#6241c7",
+  "rgb": [
+   98,
+   65,
+   199
+  ],
+  "note": "",
+  "lab": [
+   38.7266,
+   47.1176,
+   -65.0624
+  ],
+  "family": "purple",
+  "family_gap": 4.45
+ },
+ {
+  "name": "canary yellow",
+  "hex": "#fffe40",
+  "rgb": [
+   255,
+   254,
+   64
+  ],
+  "note": "",
+  "lab": [
+   97.0299,
+   -19.8719,
+   83.8788
+  ],
+  "family": "yellow",
+  "family_gap": 10.45
+ },
+ {
+  "name": "faded red",
+  "hex": "#d3494e",
+  "rgb": [
+   211,
+   73,
+   78
+  ],
+  "note": "",
+  "lab": [
+   50.8786,
+   54.4946,
+   27.2564
+  ],
+  "family": "red",
+  "family_gap": 7.38
+ },
+ {
+  "name": "sepia",
+  "hex": "#985e2b",
+  "rgb": [
+   152,
+   94,
+   43
+  ],
+  "note": "",
+  "lab": [
+   45.4353,
+   19.028,
+   38.1556
+  ],
+  "family": "brown",
+  "family_gap": 4.82
+ },
+ {
+  "name": "coffee",
+  "hex": "#a6814c",
+  "rgb": [
+   166,
+   129,
+   76
+  ],
+  "note": "",
+  "lab": [
+   56.416,
+   7.7073,
+   33.9613
+  ],
+  "family": "brown",
+  "family_gap": 8.03
+ },
+ {
+  "name": "bright magenta",
+  "hex": "#ff08e8",
+  "rgb": [
+   255,
+   8,
+   232
+  ],
+  "note": "",
+  "lab": [
+   59.2141,
+   94.6946,
+   -49.7684
+  ],
+  "family": "purple",
+  "family_gap": 0.16
+ },
+ {
+  "name": "mocha",
+  "hex": "#9d7651",
+  "rgb": [
+   157,
+   118,
+   81
+  ],
+  "note": "",
+  "lab": [
+   52.6406,
+   10.5131,
+   26.2555
+  ],
+  "family": "brown",
+  "family_gap": 4.27
+ },
+ {
+  "name": "ecru",
+  "hex": "#feffca",
+  "rgb": [
+   254,
+   255,
+   202
+  ],
+  "note": "",
+  "lab": [
+   98.771,
+   -8.6906,
+   25.2997
+  ],
+  "family": "white",
+  "family_gap": 3.53
+ },
+ {
+  "name": "purpleish",
+  "hex": "#98568d",
+  "rgb": [
+   152,
+   86,
+   141
+  ],
+  "note": "",
+  "lab": [
+   45.9802,
+   35.5164,
+   -18.8318
+  ],
+  "family": "purple",
+  "family_gap": 5.72
+ },
+ {
+  "name": "cranberry",
+  "hex": "#9e003a",
+  "rgb": [
+   158,
+   0,
+   58
+  ],
+  "note": "",
+  "lab": [
+   33.0807,
+   57.8263,
+   14.5595
+  ],
+  "family": "red",
+  "family_gap": 5.2
+ },
+ {
+  "name": "darkish green",
+  "hex": "#287c37",
+  "rgb": [
+   40,
+   124,
+   55
+  ],
+  "note": "",
+  "lab": [
+   45.8284,
+   -40.5458,
+   30.1822
+  ],
+  "family": "green",
+  "family_gap": 18.6
+ },
+ {
+  "name": "brown orange",
+  "hex": "#b96902",
+  "rgb": [
+   185,
+   105,
+   2
+  ],
+  "note": "",
+  "lab": [
+   52.3108,
+   26.2119,
+   59.618
+  ],
+  "family": "brown",
+  "family_gap": 0.48
+ },
+ {
+  "name": "dusky rose",
+  "hex": "#ba6873",
+  "rgb": [
+   186,
+   104,
+   115
+  ],
+  "note": "",
+  "lab": [
+   53.5759,
+   33.9556,
+   8.4118
+  ],
+  "family": "pink",
+  "family_gap": 4.39
+ },
+ {
+  "name": "melon",
+  "hex": "#ff7855",
+  "rgb": [
+   255,
+   120,
+   85
+  ],
+  "note": "",
+  "lab": [
+   66.0193,
+   49.0018,
+   43.4347
+  ],
+  "family": "orange",
+  "family_gap": 8.17
+ },
+ {
+  "name": "silver",
+  "hex": "#c5c9c7",
+  "rgb": [
+   197,
+   201,
+   199
+  ],
+  "note": "",
+  "lab": [
+   80.6091,
+   -1.7421,
+   0.5163
+  ],
+  "family": "grey",
+  "family_gap": 7.5
+ },
+ {
+  "name": "purply blue",
+  "hex": "#661aee",
+  "rgb": [
+   102,
+   26,
+   238
+  ],
+  "note": "",
+  "lab": [
+   37.3655,
+   73.589,
+   -89.6815
+  ],
+  "family": "blue",
+  "family_gap": 4.82
+ },
+ {
+  "name": "purpleish blue",
+  "hex": "#6140ef",
+  "rgb": [
+   97,
+   64,
+   239
+  ],
+  "note": "",
+  "lab": [
+   41.9073,
+   58.9792,
+   -82.7648
+  ],
+  "family": "blue",
+  "family_gap": 2.38
+ },
+ {
+  "name": "hospital green",
+  "hex": "#9be5aa",
+  "rgb": [
+   155,
+   229,
+   170
+  ],
+  "note": "",
+  "lab": [
+   84.9502,
+   -34.7826,
+   21.6547
+  ],
+  "family": "green",
+  "family_gap": 7.53
+ },
+ {
+  "name": "mid blue",
+  "hex": "#276ab3",
+  "rgb": [
+   39,
+   106,
+   179
+  ],
+  "note": "",
+  "lab": [
+   44.2244,
+   5.2661,
+   -44.6944
+  ],
+  "family": "blue",
+  "family_gap": 15.44
+ },
+ {
+  "name": "amber",
+  "hex": "#feb308",
+  "rgb": [
+   254,
+   179,
+   8
+  ],
+  "note": "",
+  "lab": [
+   78.0686,
+   16.2655,
+   80.1454
+  ],
+  "family": "yellow",
+  "family_gap": 1.05
+ },
+ {
+  "name": "easter green",
+  "hex": "#8cfd7e",
+  "rgb": [
+   140,
+   253,
+   126
+  ],
+  "note": "",
+  "lab": [
+   90.4744,
+   -56.1098,
+   50.5485
+  ],
+  "family": "green",
+  "family_gap": 11.25
+ },
+ {
+  "name": "soft blue",
+  "hex": "#6488ea",
+  "rgb": [
+   100,
+   136,
+   234
+  ],
+  "note": "",
+  "lab": [
+   58.2813,
+   16.0808,
+   -53.4266
+  ],
+  "family": "blue",
+  "family_gap": 12.44
+ },
+ {
+  "name": "cerulean blue",
+  "hex": "#056eee",
+  "rgb": [
+   5,
+   110,
+   238
+  ],
+  "note": "",
+  "lab": [
+   48.707,
+   23.6998,
+   -71.22
+  ],
+  "family": "blue",
+  "family_gap": 16.28
+ },
+ {
+  "name": "golden brown",
+  "hex": "#b27a01",
+  "rgb": [
+   178,
+   122,
+   1
+  ],
+  "note": "",
+  "lab": [
+   55.468,
+   13.6869,
+   61.4528
+  ],
+  "family": "brown",
+  "family_gap": 7.27
+ },
+ {
+  "name": "bright turquoise",
+  "hex": "#0ffef9",
+  "rgb": [
+   15,
+   254,
+   249
+  ],
+  "note": "",
+  "lab": [
+   90.6999,
+   -49.054,
+   -11.6316
+  ],
+  "family": "blue",
+  "family_gap": 16.49
+ },
+ {
+  "name": "red pink",
+  "hex": "#fa2a55",
+  "rgb": [
+   250,
+   42,
+   85
+  ],
+  "note": "",
+  "lab": [
+   54.6952,
+   75.7866,
+   29.4402
+  ],
+  "family": "pink",
+  "family_gap": 2.35
+ },
+ {
+  "name": "red purple",
+  "hex": "#820747",
+  "rgb": [
+   130,
+   7,
+   71
+  ],
+  "note": "",
+  "lab": [
+   27.7169,
+   50.8587,
+   -2.5673
+  ],
+  "family": "purple",
+  "family_gap": 3.72
+ },
+ {
+  "name": "greyish brown",
+  "hex": "#7a6a4f",
+  "rgb": [
+   122,
+   106,
+   79
+  ],
+  "note": "",
+  "lab": [
+   45.6481,
+   1.9977,
+   17.51
+  ],
+  "family": "brown",
+  "family_gap": 5.24
+ },
+ {
+  "name": "vermillion",
+  "hex": "#f4320c",
+  "rgb": [
+   244,
+   50,
+   12
+  ],
+  "note": "",
+  "lab": [
+   53.5364,
+   70.2698,
+   63.2338
+  ],
+  "family": "red",
+  "family_gap": 2.26
+ },
+ {
+  "name": "russet",
+  "hex": "#a13905",
+  "rgb": [
+   161,
+   57,
+   5
+  ],
+  "note": "",
+  "lab": [
+   38.75,
+   41.1624,
+   48.4566
+  ],
+  "family": "red",
+  "family_gap": 0.28
+ },
+ {
+  "name": "steel grey",
+  "hex": "#6f828a",
+  "rgb": [
+   111,
+   130,
+   138
+  ],
+  "note": "",
+  "lab": [
+   53.1457,
+   -5.0482,
+   -6.6207
+  ],
+  "family": "grey",
+  "family_gap": 34.62
+ },
+ {
+  "name": "lighter purple",
+  "hex": "#a55af4",
+  "rgb": [
+   165,
+   90,
+   244
+  ],
+  "note": "",
+  "lab": [
+   53.8604,
+   58.9627,
+   -65.7904
+  ],
+  "family": "purple",
+  "family_gap": 12.9
+ },
+ {
+  "name": "bright violet",
+  "hex": "#ad0afd",
+  "rgb": [
+   173,
+   10,
+   253
+  ],
+  "note": "",
+  "lab": [
+   47.2269,
+   86.0935,
+   -81.5545
+  ],
+  "family": "purple",
+  "family_gap": 9.49
+ },
+ {
+  "name": "prussian blue",
+  "hex": "#004577",
+  "rgb": [
+   0,
+   69,
+   119
+  ],
+  "note": "",
+  "lab": [
+   28.3487,
+   1.7399,
+   -33.7901
+  ],
+  "family": "blue",
+  "family_gap": 17.88
+ },
+ {
+  "name": "slate green",
+  "hex": "#658d6d",
+  "rgb": [
+   101,
+   141,
+   109
+  ],
+  "note": "",
+  "lab": [
+   54.9904,
+   -20.7268,
+   12.7149
+  ],
+  "family": "green",
+  "family_gap": 7.13
+ },
+ {
+  "name": "dirty pink",
+  "hex": "#ca7b80",
+  "rgb": [
+   202,
+   123,
+   128
+  ],
+  "note": "",
+  "lab": [
+   60.1417,
+   31.3257,
+   10.4412
+  ],
+  "family": "pink",
+  "family_gap": 10.39
+ },
+ {
+  "name": "dark blue green",
+  "hex": "#005249",
+  "rgb": [
+   0,
+   82,
+   73
+  ],
+  "note": "",
+  "lab": [
+   30.6778,
+   -24.1511,
+   -0.9086
+  ],
+  "family": "green",
+  "family_gap": 4.77
+ },
+ {
+  "name": "pine",
+  "hex": "#2b5d34",
+  "rgb": [
+   43,
+   93,
+   52
+  ],
+  "note": "",
+  "lab": [
+   35.1831,
+   -26.8677,
+   18.5159
+  ],
+  "family": "green",
+  "family_gap": 12.18
+ },
+ {
+  "name": "yellowy green",
+  "hex": "#bff128",
+  "rgb": [
+   191,
+   241,
+   40
+  ],
+  "note": "",
+  "lab": [
+   88.9887,
+   -40.1609,
+   81.2728
+  ],
+  "family": "green",
+  "family_gap": 2.05
+ },
+ {
+  "name": "dark gold",
+  "hex": "#b59410",
+  "rgb": [
+   181,
+   148,
+   16
+  ],
+  "note": "",
+  "lab": [
+   62.5422,
+   0.8966,
+   64.2131
+  ],
+  "family": "brown",
+  "family_gap": 2.02
+ },
+ {
+  "name": "bluish",
+  "hex": "#2976bb",
+  "rgb": [
+   41,
+   118,
+   187
+  ],
+  "note": "",
+  "lab": [
+   48.2804,
+   1.0733,
+   -42.8814
+  ],
+  "family": "blue",
+  "family_gap": 13.48
+ },
+ {
+  "name": "darkish blue",
+  "hex": "#014182",
+  "rgb": [
+   1,
+   65,
+   130
+  ],
+  "note": "",
+  "lab": [
+   27.8419,
+   9.3563,
+   -41.4938
+  ],
+  "family": "blue",
+  "family_gap": 17.06
+ },
+ {
+  "name": "dull red",
+  "hex": "#bb3f3f",
+  "rgb": [
+   187,
+   63,
+   63
+  ],
+  "note": "",
+  "lab": [
+   44.9118,
+   49.7816,
+   27.7665
+  ],
+  "family": "red",
+  "family_gap": 12.58
+ },
+ {
+  "name": "pinky red",
+  "hex": "#fc2647",
+  "rgb": [
+   252,
+   38,
+   71
+  ],
+  "note": "",
+  "lab": [
+   54.5918,
+   76.4845,
+   37.6035
+  ],
+  "family": "red",
+  "family_gap": 2.9
+ },
+ {
+  "name": "bronze",
+  "hex": "#a87900",
+  "rgb": [
+   168,
+   121,
+   0
+  ],
+  "note": "",
+  "lab": [
+   54.0266,
+   9.6719,
+   60.099
+  ],
+  "family": "brown",
+  "family_gap": 8.19
+ },
+ {
+  "name": "pale teal",
+  "hex": "#82cbb2",
+  "rgb": [
+   130,
+   203,
+   178
+  ],
+  "note": "",
+  "lab": [
+   76.4799,
+   -28.3606,
+   5.294
+  ],
+  "family": "blue",
+  "family_gap": 8.37
+ },
+ {
+  "name": "military green",
+  "hex": "#667c3e",
+  "rgb": [
+   102,
+   124,
+   62
+  ],
+  "note": "",
+  "lab": [
+   48.9924,
+   -18.9014,
+   31.0429
+  ],
+  "family": "green",
+  "family_gap": 13.33
+ },
+ {
+  "name": "barbie pink",
+  "hex": "#fe46a5",
+  "rgb": [
+   254,
+   70,
+   165
+  ],
+  "note": "",
+  "lab": [
+   60.04,
+   75.4732,
+   -10.201
+  ],
+  "family": "pink",
+  "family_gap": 12.56
+ },
+ {
+  "name": "bubblegum pink",
+  "hex": "#fe83cc",
+  "rgb": [
+   254,
+   131,
+   204
+  ],
+  "note": "",
+  "lab": [
+   70.638,
+   55.2079,
+   -16.3967
+  ],
+  "family": "pink",
+  "family_gap": 14.85
+ },
+ {
+  "name": "pea soup green",
+  "hex": "#94a617",
+  "rgb": [
+   148,
+   166,
+   23
+  ],
+  "note": "",
+  "lab": [
+   64.668,
+   -23.1202,
+   63.2706
+  ],
+  "family": "green",
+  "family_gap": 10.03
+ },
+ {
+  "name": "dark mustard",
+  "hex": "#a88905",
+  "rgb": [
+   168,
+   137,
+   5
+  ],
+  "note": "",
+  "lab": [
+   58.252,
+   0.8223,
+   62.1992
+  ],
+  "family": "brown",
+  "family_gap": 6.78
+ },
+ {
+  "name": "medium purple",
+  "hex": "#9e43a2",
+  "rgb": [
+   158,
+   67,
+   162
+  ],
+  "note": "",
+  "lab": [
+   44.0777,
+   50.9358,
+   -34.2846
+  ],
+  "family": "purple",
+  "family_gap": 8.08
+ },
+ {
+  "name": "very dark green",
+  "hex": "#062e03",
+  "rgb": [
+   6,
+   46,
+   3
+  ],
+  "note": "",
+  "lab": [
+   15.4835,
+   -23.6967,
+   20.7502
+  ],
+  "family": "green",
+  "family_gap": 21.16
+ },
+ {
+  "name": "dirt",
+  "hex": "#8a6e45",
+  "rgb": [
+   138,
+   110,
+   69
+  ],
+  "note": "",
+  "lab": [
+   48.2409,
+   5.5333,
+   26.9776
+  ],
+  "family": "brown",
+  "family_gap": 5.18
+ },
+ {
+  "name": "dusky pink",
+  "hex": "#cc7a8b",
+  "rgb": [
+   204,
+   122,
+   139
+  ],
+  "note": "",
+  "lab": [
+   60.4452,
+   33.993,
+   4.5871
+  ],
+  "family": "pink",
+  "family_gap": 13.37
+ },
+ {
+  "name": "red violet",
+  "hex": "#9e0168",
+  "rgb": [
+   158,
+   1,
+   104
+  ],
+  "note": "",
+  "lab": [
+   34.5803,
+   61.5212,
+   -13.3017
+  ],
+  "family": "red",
+  "family_gap": 5.14
+ },
+ {
+  "name": "lemon yellow",
+  "hex": "#fdff38",
+  "rgb": [
+   253,
+   255,
+   56
+  ],
+  "note": "",
+  "lab": [
+   97.1009,
+   -21.4366,
+   86.1129
+  ],
+  "family": "yellow",
+  "family_gap": 10.06
+ },
+ {
+  "name": "pistachio",
+  "hex": "#c0fa8b",
+  "rgb": [
+   192,
+   250,
+   139
+  ],
+  "note": "",
+  "lab": [
+   92.3279,
+   -36.63,
+   47.2737
+  ],
+  "family": "green",
+  "family_gap": 9.71
+ },
+ {
+  "name": "dull yellow",
+  "hex": "#eedc5b",
+  "rgb": [
+   238,
+   220,
+   91
+  ],
+  "note": "",
+  "lab": [
+   87.0551,
+   -8.8543,
+   63.7614
+  ],
+  "family": "yellow",
+  "family_gap": 13.26
+ },
+ {
+  "name": "dark lime green",
+  "hex": "#7ebd01",
+  "rgb": [
+   126,
+   189,
+   1
+  ],
+  "note": "",
+  "lab": [
+   70.0588,
+   -43.0465,
+   70.2264
+  ],
+  "family": "green",
+  "family_gap": 14.13
+ },
+ {
+  "name": "denim blue",
+  "hex": "#3b5b92",
+  "rgb": [
+   59,
+   91,
+   146
+  ],
+  "note": "",
+  "lab": [
+   38.7032,
+   5.8826,
+   -33.8412
+  ],
+  "family": "blue",
+  "family_gap": 14.35
+ },
+ {
+  "name": "teal blue",
+  "hex": "#01889f",
+  "rgb": [
+   1,
+   136,
+   159
+  ],
+  "note": "",
+  "lab": [
+   51.9703,
+   -22.3293,
+   -20.9573
+  ],
+  "family": "blue",
+  "family_gap": 13.04
+ },
+ {
+  "name": "lightish blue",
+  "hex": "#3d7afd",
+  "rgb": [
+   61,
+   122,
+   253
+  ],
+  "note": "",
+  "lab": [
+   54.0302,
+   25.2508,
+   -70.8756
+  ],
+  "family": "blue",
+  "family_gap": 14.61
+ },
+ {
+  "name": "purpley blue",
+  "hex": "#5f34e7",
+  "rgb": [
+   95,
+   52,
+   231
+  ],
+  "note": "",
+  "lab": [
+   38.9991,
+   62.1552,
+   -83.03
+  ],
+  "family": "blue",
+  "family_gap": 2.8
+ },
+ {
+  "name": "light indigo",
+  "hex": "#6d5acf",
+  "rgb": [
+   109,
+   90,
+   207
+  ],
+  "note": "",
+  "lab": [
+   45.7279,
+   37.2768,
+   -58.2772
+  ],
+  "family": "blue",
+  "family_gap": 1.62
+ },
+ {
+  "name": "swamp green",
+  "hex": "#748500",
+  "rgb": [
+   116,
+   133,
+   0
+  ],
+  "note": "",
+  "lab": [
+   52.3846,
+   -21.0655,
+   56.6219
+  ],
+  "family": "green",
+  "family_gap": 14.28
+ },
+ {
+  "name": "brown green",
+  "hex": "#706c11",
+  "rgb": [
+   112,
+   108,
+   17
+  ],
+  "note": "",
+  "lab": [
+   44.5331,
+   -9.0763,
+   46.5348
+  ],
+  "family": "green",
+  "family_gap": 3.57
+ },
+ {
+  "name": "dark maroon",
+  "hex": "#3c0008",
+  "rgb": [
+   60,
+   0,
+   8
+  ],
+  "note": "",
+  "lab": [
+   8.8084,
+   28.938,
+   10.639
+  ],
+  "family": "brown",
+  "family_gap": 9.12
+ },
+ {
+  "name": "hot purple",
+  "hex": "#cb00f5",
+  "rgb": [
+   203,
+   0,
+   245
+  ],
+  "note": "",
+  "lab": [
+   51.0237,
+   89.2295,
+   -70.688
+  ],
+  "family": "purple",
+  "family_gap": 9.18
+ },
+ {
+  "name": "dark forest green",
+  "hex": "#002d04",
+  "rgb": [
+   0,
+   45,
+   4
+  ],
+  "note": "",
+  "lab": [
+   14.8747,
+   -24.99,
+   19.5223
+  ],
+  "family": "green",
+  "family_gap": 21.19
+ },
+ {
+  "name": "faded blue",
+  "hex": "#658cbb",
+  "rgb": [
+   101,
+   140,
+   187
+  ],
+  "note": "",
+  "lab": [
+   57.1831,
+   -0.6763,
+   -28.74
+  ],
+  "family": "blue",
+  "family_gap": 11.05
+ },
+ {
+  "name": "drab green",
+  "hex": "#749551",
+  "rgb": [
+   116,
+   149,
+   81
+  ],
+  "note": "",
+  "lab": [
+   57.8486,
+   -23.7476,
+   32.137
+  ],
+  "family": "green",
+  "family_gap": 8.59
+ },
+ {
+  "name": "light lime green",
+  "hex": "#b9ff66",
+  "rgb": [
+   185,
+   255,
+   102
+  ],
+  "note": "",
+  "lab": [
+   92.924,
+   -45.0023,
+   64.5506
+  ],
+  "family": "green",
+  "family_gap": 7.21
+ },
+ {
+  "name": "yellowish",
+  "hex": "#faee66",
+  "rgb": [
+   250,
+   238,
+   102
+  ],
+  "note": "",
+  "lab": [
+   92.7654,
+   -12.1911,
+   65.613
+  ],
+  "family": "yellow",
+  "family_gap": 10.47
+ },
+ {
+  "name": "light blue green",
+  "hex": "#7efbb3",
+  "rgb": [
+   126,
+   251,
+   179
+  ],
+  "note": "",
+  "lab": [
+   90.1763,
+   -50.7291,
+   24.0325
+  ],
+  "family": "green",
+  "family_gap": 1.35
+ },
+ {
+  "name": "bordeaux",
+  "hex": "#7b002c",
+  "rgb": [
+   123,
+   0,
+   44
+  ],
+  "note": "",
+  "lab": [
+   24.9297,
+   48.2456,
+   11.7055
+  ],
+  "family": "red",
+  "family_gap": 6.13
+ },
+ {
+  "name": "light mauve",
+  "hex": "#c292a1",
+  "rgb": [
+   194,
+   146,
+   161
+  ],
+  "note": "",
+  "lab": [
+   65.4363,
+   20.3962,
+   -0.8195
+  ],
+  "family": "pink",
+  "family_gap": 6.54
+ },
+ {
+  "name": "ocean",
+  "hex": "#017b92",
+  "rgb": [
+   1,
+   123,
+   146
+  ],
+  "note": "",
+  "lab": [
+   47.2978,
+   -20.0433,
+   -20.5407
+  ],
+  "family": "blue",
+  "family_gap": 8.73
+ },
+ {
+  "name": "marigold",
+  "hex": "#fcc006",
+  "rgb": [
+   252,
+   192,
+   6
+  ],
+  "note": "",
+  "lab": [
+   80.965,
+   8.6306,
+   82.2649
+  ],
+  "family": "yellow",
+  "family_gap": 6.53
+ },
+ {
+  "name": "muddy green",
+  "hex": "#657432",
+  "rgb": [
+   101,
+   116,
+   50
+  ],
+  "note": "",
+  "lab": [
+   46.2952,
+   -16.3808,
+   34.0889
+  ],
+  "family": "green",
+  "family_gap": 9.9
+ },
+ {
+  "name": "dull orange",
+  "hex": "#d8863b",
+  "rgb": [
+   216,
+   134,
+   59
+  ],
+  "note": "",
+  "lab": [
+   63.3139,
+   25.2802,
+   51.8694
+  ],
+  "family": "orange",
+  "family_gap": 9.73
+ },
+ {
+  "name": "steel",
+  "hex": "#738595",
+  "rgb": [
+   115,
+   133,
+   149
+  ],
+  "note": "",
+  "lab": [
+   54.6473,
+   -2.8105,
+   -10.7333
+  ],
+  "family": "grey",
+  "family_gap": 1.81
+ },
+ {
+  "name": "electric purple",
+  "hex": "#aa23ff",
+  "rgb": [
+   170,
+   35,
+   255
+  ],
+  "note": "",
+  "lab": [
+   48.2198,
+   82.3474,
+   -81.0623
+  ],
+  "family": "purple",
+  "family_gap": 10.59
+ },
+ {
+  "name": "fluorescent green",
+  "hex": "#08ff08",
+  "rgb": [
+   8,
+   255,
+   8
+  ],
+  "note": "",
+  "lab": [
+   87.7705,
+   -85.8488,
+   82.6179
+  ],
+  "family": "green",
+  "family_gap": 14.02
+ },
+ {
+  "name": "yellowish brown",
+  "hex": "#9b7a01",
+  "rgb": [
+   155,
+   122,
+   1
+  ],
+  "note": "",
+  "lab": [
+   52.8287,
+   3.0895,
+   58.3925
+  ],
+  "family": "brown",
+  "family_gap": 12.48
+ },
+ {
+  "name": "blush",
+  "hex": "#f29e8e",
+  "rgb": [
+   242,
+   158,
+   142
+  ],
+  "note": "",
+  "lab": [
+   73.0785,
+   29.4542,
+   21.3146
+  ],
+  "family": "pink",
+  "family_gap": 9.52
+ },
+ {
+  "name": "soft green",
+  "hex": "#6fc276",
+  "rgb": [
+   111,
+   194,
+   118
+  ],
+  "note": "",
+  "lab": [
+   71.7386,
+   -41.1266,
+   30.5388
+  ],
+  "family": "green",
+  "family_gap": 12.21
+ },
+ {
+  "name": "bright orange",
+  "hex": "#ff5b00",
+  "rgb": [
+   255,
+   91,
+   0
+  ],
+  "note": "",
+  "lab": [
+   60.5534,
+   59.6676,
+   70.4198
+  ],
+  "family": "orange",
+  "family_gap": 8.2
+ },
+ {
+  "name": "lemon",
+  "hex": "#fdff52",
+  "rgb": [
+   253,
+   255,
+   82
+  ],
+  "note": "",
+  "lab": [
+   97.2324,
+   -20.376,
+   78.168
+  ],
+  "family": "yellow",
+  "family_gap": 9.13
+ },
+ {
+  "name": "purple grey",
+  "hex": "#866f85",
+  "rgb": [
+   134,
+   111,
+   133
+  ],
+  "note": "",
+  "lab": [
+   49.6542,
+   13.1534,
+   -8.689
+  ],
+  "family": "purple",
+  "family_gap": 0.06
+ },
+ {
+  "name": "acid green",
+  "hex": "#8ffe09",
+  "rgb": [
+   143,
+   254,
+   9
+  ],
+  "note": "",
+  "lab": [
+   90.2032,
+   -62.8976,
+   85.6428
+  ],
+  "family": "green",
+  "family_gap": 7.6
+ },
+ {
+  "name": "pale lavender",
+  "hex": "#eecffe",
+  "rgb": [
+   238,
+   207,
+   254
+  ],
+  "note": "",
+  "lab": [
+   86.9765,
+   19.1157,
+   -18.9605
+  ],
+  "family": "purple",
+  "family_gap": 8.91
+ },
+ {
+  "name": "violet blue",
+  "hex": "#510ac9",
+  "rgb": [
+   81,
+   10,
+   201
+  ],
+  "note": "",
+  "lab": [
+   29.8707,
+   66.6166,
+   -80.8694
+  ],
+  "family": "blue",
+  "family_gap": 8.85
+ },
+ {
+  "name": "light forest green",
+  "hex": "#4f9153",
+  "rgb": [
+   79,
+   145,
+   83
+  ],
+  "note": "",
+  "lab": [
+   54.5928,
+   -34.6152,
+   26.5036
+  ],
+  "family": "green",
+  "family_gap": 10.22
+ },
+ {
+  "name": "burnt red",
+  "hex": "#9f2305",
+  "rgb": [
+   159,
+   35,
+   5
+  ],
+  "note": "",
+  "lab": [
+   35.1706,
+   49.1937,
+   46.1529
+  ],
+  "family": "red",
+  "family_gap": 5.64
+ },
+ {
+  "name": "khaki green",
+  "hex": "#728639",
+  "rgb": [
+   114,
+   134,
+   57
+  ],
+  "note": "",
+  "lab": [
+   52.8651,
+   -19.5952,
+   38.4059
+  ],
+  "family": "green",
+  "family_gap": 13.86
+ },
+ {
+  "name": "cerise",
+  "hex": "#de0c62",
+  "rgb": [
+   222,
+   12,
+   98
+  ],
+  "note": "",
+  "lab": [
+   47.8471,
+   74.2885,
+   11.4456
+  ],
+  "family": "pink",
+  "family_gap": 7.63
+ },
+ {
+  "name": "faded purple",
+  "hex": "#916e99",
+  "rgb": [
+   145,
+   110,
+   153
+  ],
+  "note": "",
+  "lab": [
+   51.2343,
+   21.7837,
+   -17.983
+  ],
+  "family": "purple",
+  "family_gap": 8.11
+ },
+ {
+  "name": "apricot",
+  "hex": "#ffb16d",
+  "rgb": [
+   255,
+   177,
+   109
+  ],
+  "note": "",
+  "lab": [
+   78.3499,
+   21.5706,
+   45.8435
+  ],
+  "family": "orange",
+  "family_gap": 9.01
+ },
+ {
+  "name": "dark olive green",
+  "hex": "#3c4d03",
+  "rgb": [
+   60,
+   77,
+   3
+  ],
+  "note": "",
+  "lab": [
+   30.0959,
+   -17.3577,
+   36.7946
+  ],
+  "family": "green",
+  "family_gap": 11.93
+ },
+ {
+  "name": "grey brown",
+  "hex": "#7f7053",
+  "rgb": [
+   127,
+   112,
+   83
+  ],
+  "note": "",
+  "lab": [
+   47.9115,
+   1.2128,
+   18.2995
+  ],
+  "family": "brown",
+  "family_gap": 1.02
+ },
+ {
+  "name": "green grey",
+  "hex": "#77926f",
+  "rgb": [
+   119,
+   146,
+   111
+  ],
+  "note": "",
+  "lab": [
+   57.6817,
+   -16.5012,
+   15.4941
+  ],
+  "family": "green",
+  "family_gap": 0.26
+ },
+ {
+  "name": "true blue",
+  "hex": "#010fcc",
+  "rgb": [
+   1,
+   15,
+   204
+  ],
+  "note": "",
+  "lab": [
+   25.8853,
+   63.7265,
+   -89.3886
+  ],
+  "family": "blue",
+  "family_gap": 11.69
+ },
+ {
+  "name": "pale violet",
+  "hex": "#ceaefa",
+  "rgb": [
+   206,
+   174,
+   250
+  ],
+  "note": "",
+  "lab": [
+   76.2506,
+   26.0837,
+   -33.4468
+  ],
+  "family": "purple",
+  "family_gap": 8.31
+ },
+ {
+  "name": "periwinkle blue",
+  "hex": "#8f99fb",
+  "rgb": [
+   143,
+   153,
+   251
+  ],
+  "note": "",
+  "lab": [
+   66.2033,
+   20.7763,
+   -50.0527
+  ],
+  "family": "blue",
+  "family_gap": 10.52
+ },
+ {
+  "name": "light sky blue",
+  "hex": "#c6fcff",
+  "rgb": [
+   198,
+   252,
+   255
+  ],
+  "note": "",
+  "lab": [
+   95.5163,
+   -16.2928,
+   -7.02
+  ],
+  "family": "blue",
+  "family_gap": 15.26
+ },
+ {
+  "name": "blurple",
+  "hex": "#5539cc",
+  "rgb": [
+   85,
+   57,
+   204
+  ],
+  "note": "",
+  "lab": [
+   36.3991,
+   50.8387,
+   -71.8272
+  ],
+  "family": "purple",
+  "family_gap": 1.03
+ },
+ {
+  "name": "green brown",
+  "hex": "#544e03",
+  "rgb": [
+   84,
+   78,
+   3
+  ],
+  "note": "",
+  "lab": [
+   32.5691,
+   -5.9683,
+   39.6613
+  ],
+  "family": "brown",
+  "family_gap": 3.51
+ },
+ {
+  "name": "bluegreen",
+  "hex": "#017a79",
+  "rgb": [
+   1,
+   122,
+   121
+  ],
+  "note": "",
+  "lab": [
+   46.0505,
+   -28.1346,
+   -7.6286
+  ],
+  "family": "blue",
+  "family_gap": 8.68
+ },
+ {
+  "name": "bright teal",
+  "hex": "#01f9c6",
+  "rgb": [
+   1,
+   249,
+   198
+  ],
+  "note": "",
+  "lab": [
+   87.8891,
+   -60.7745,
+   10.7531
+  ],
+  "family": "blue",
+  "family_gap": 1.97
+ },
+ {
+  "name": "brownish yellow",
+  "hex": "#c9b003",
+  "rgb": [
+   201,
+   176,
+   3
+  ],
+  "note": "",
+  "lab": [
+   71.876,
+   -5.247,
+   73.7968
+  ],
+  "family": "yellow",
+  "family_gap": 9.53
+ },
+ {
+  "name": "pea soup",
+  "hex": "#929901",
+  "rgb": [
+   146,
+   153,
+   1
+  ],
+  "note": "",
+  "lab": [
+   60.6894,
+   -17.8551,
+   63.6951
+  ],
+  "family": "green",
+  "family_gap": 5.74
+ },
+ {
+  "name": "forest",
+  "hex": "#0b5509",
+  "rgb": [
+   11,
+   85,
+   9
+  ],
+  "note": "",
+  "lab": [
+   30.8496,
+   -36.6166,
+   34.4997
+  ],
+  "family": "green",
+  "family_gap": 18.16
+ },
+ {
+  "name": "barney purple",
+  "hex": "#a00498",
+  "rgb": [
+   160,
+   4,
+   152
+  ],
+  "note": "",
+  "lab": [
+   37.5309,
+   67.6834,
+   -38.6132
+  ],
+  "family": "purple",
+  "family_gap": 9.6
+ },
+ {
+  "name": "ultramarine",
+  "hex": "#2000b1",
+  "rgb": [
+   32,
+   0,
+   177
+  ],
+  "note": "",
+  "lab": [
+   21.877,
+   60.6059,
+   -80.0641
+  ],
+  "family": "blue",
+  "family_gap": 9.83
+ },
+ {
+  "name": "purplish",
+  "hex": "#94568c",
+  "rgb": [
+   148,
+   86,
+   140
+  ],
+  "note": "",
+  "lab": [
+   45.4211,
+   33.9987,
+   -19.1342
+  ],
+  "family": "purple",
+  "family_gap": 6.7
+ },
+ {
+  "name": "bluish grey",
+  "hex": "#748b97",
+  "rgb": [
+   116,
+   139,
+   151
+  ],
+  "note": "",
+  "lab": [
+   56.4986,
+   -5.4043,
+   -9.1068
+  ],
+  "family": "grey",
+  "family_gap": 7.23
+ },
+ {
+  "name": "dark periwinkle",
+  "hex": "#665fd1",
+  "rgb": [
+   102,
+   95,
+   209
+  ],
+  "note": "",
+  "lab": [
+   46.4621,
+   33.4197,
+   -58.268
+  ],
+  "family": "blue",
+  "family_gap": 4.12
+ },
+ {
+  "name": "dark lilac",
+  "hex": "#9c6da5",
+  "rgb": [
+   156,
+   109,
+   165
+  ],
+  "note": "",
+  "lab": [
+   52.6437,
+   28.5707,
+   -22.7342
+  ],
+  "family": "purple",
+  "family_gap": 6.81
+ },
+ {
+  "name": "reddish",
+  "hex": "#c44240",
+  "rgb": [
+   196,
+   66,
+   64
+  ],
+  "note": "",
+  "lab": [
+   46.9776,
+   51.6055,
+   30.0698
+  ],
+  "family": "red",
+  "family_gap": 9.12
+ },
+ {
+  "name": "light maroon",
+  "hex": "#a24857",
+  "rgb": [
+   162,
+   72,
+   87
+  ],
+  "note": "",
+  "lab": [
+   42.7696,
+   38.7146,
+   9.5332
+  ],
+  "family": "red",
+  "family_gap": 1.98
+ },
+ {
+  "name": "dusty purple",
+  "hex": "#825f87",
+  "rgb": [
+   130,
+   95,
+   135
+  ],
+  "note": "",
+  "lab": [
+   45.1921,
+   21.6114,
+   -16.6697
+  ],
+  "family": "purple",
+  "family_gap": 6.78
+ },
+ {
+  "name": "terra cotta",
+  "hex": "#c9643b",
+  "rgb": [
+   201,
+   100,
+   59
+  ],
+  "note": "",
+  "lab": [
+   53.8649,
+   37.1323,
+   41.0981
+  ],
+  "family": "orange",
+  "family_gap": 2.34
+ },
+ {
+  "name": "avocado",
+  "hex": "#90b134",
+  "rgb": [
+   144,
+   177,
+   52
+  ],
+  "note": "",
+  "lab": [
+   67.7407,
+   -28.8829,
+   57.1254
+  ],
+  "family": "green",
+  "family_gap": 9.67
+ },
+ {
+  "name": "marine blue",
+  "hex": "#01386a",
+  "rgb": [
+   1,
+   56,
+   106
+  ],
+  "note": "",
+  "lab": [
+   23.2552,
+   5.1204,
+   -33.6689
+  ],
+  "family": "blue",
+  "family_gap": 18.69
+ },
+ {
+  "name": "teal green",
+  "hex": "#25a36f",
+  "rgb": [
+   37,
+   163,
+   111
+  ],
+  "note": "",
+  "lab": [
+   59.6489,
+   -45.8658,
+   17.6805
+  ],
+  "family": "green",
+  "family_gap": 8.31
+ },
+ {
+  "name": "slate grey",
+  "hex": "#59656d",
+  "rgb": [
+   89,
+   101,
+   109
+  ],
+  "note": "",
+  "lab": [
+   42.0546,
+   -2.6963,
+   -6.0516
+  ],
+  "family": "grey",
+  "family_gap": 28.03
+ },
+ {
+  "name": "lighter green",
+  "hex": "#75fd63",
+  "rgb": [
+   117,
+   253,
+   99
+  ],
+  "note": "",
+  "lab": [
+   89.3618,
+   -65.2804,
+   61.0005
+  ],
+  "family": "green",
+  "family_gap": 13.2
+ },
+ {
+  "name": "electric green",
+  "hex": "#21fc0d",
+  "rgb": [
+   33,
+   252,
+   13
+  ],
+  "note": "",
+  "lab": [
+   86.9837,
+   -83.7837,
+   81.6329
+  ],
+  "family": "green",
+  "family_gap": 13.8
+ },
+ {
+  "name": "dusty blue",
+  "hex": "#5a86ad",
+  "rgb": [
+   90,
+   134,
+   173
+  ],
+  "note": "",
+  "lab": [
+   54.2818,
+   -4.1438,
+   -25.277
+  ],
+  "family": "blue",
+  "family_gap": 9.37
+ },
+ {
+  "name": "golden yellow",
+  "hex": "#fec615",
+  "rgb": [
+   254,
+   198,
+   21
+  ],
+  "note": "",
+  "lab": [
+   82.6538,
+   6.5279,
+   81.8392
+  ],
+  "family": "yellow",
+  "family_gap": 9.72
+ },
+ {
+  "name": "bright yellow",
+  "hex": "#fffd01",
+  "rgb": [
+   255,
+   253,
+   1
+  ],
+  "note": "",
+  "lab": [
+   96.6208,
+   -20.6035,
+   94.0398
+  ],
+  "family": "yellow",
+  "family_gap": 11.25
+ },
+ {
+  "name": "light lavender",
+  "hex": "#dfc5fe",
+  "rgb": [
+   223,
+   197,
+   254
+  ],
+  "note": "",
+  "lab": [
+   83.3245,
+   19.6923,
+   -24.6156
+  ],
+  "family": "purple",
+  "family_gap": 8.75
+ },
+ {
+  "name": "umber",
+  "hex": "#b26400",
+  "rgb": [
+   178,
+   100,
+   0
+  ],
+  "note": "",
+  "lab": [
+   50.1914,
+   25.8929,
+   58.2191
+  ],
+  "family": "brown",
+  "family_gap": 3.98
+ },
+ {
+  "name": "dark peach",
+  "hex": "#de7e5d",
+  "rgb": [
+   222,
+   126,
+   93
+  ],
+  "note": "",
+  "lab": [
+   62.7111,
+   34.0423,
+   34.0503
+  ],
+  "family": "orange",
+  "family_gap": 3.84
+ },
+ {
+  "name": "jungle green",
+  "hex": "#048243",
+  "rgb": [
+   4,
+   130,
+   67
+  ],
+  "note": "",
+  "lab": [
+   47.4902,
+   -45.3843,
+   25.7094
+  ],
+  "family": "green",
+  "family_gap": 17.7
+ },
+ {
+  "name": "eggshell",
+  "hex": "#ffffd4",
+  "rgb": [
+   255,
+   255,
+   212
+  ],
+  "note": "",
+  "lab": [
+   99.0383,
+   -6.9099,
+   20.6071
+  ],
+  "family": "white",
+  "family_gap": 6.94
+ },
+ {
+  "name": "denim",
+  "hex": "#3b638c",
+  "rgb": [
+   59,
+   99,
+   140
+  ],
+  "note": "",
+  "lab": [
+   40.8111,
+   -1.2223,
+   -26.9114
+  ],
+  "family": "blue",
+  "family_gap": 8.58
+ },
+ {
+  "name": "yellow brown",
+  "hex": "#b79400",
+  "rgb": [
+   183,
+   148,
+   0
+  ],
+  "note": "",
+  "lab": [
+   62.7157,
+   1.5843,
+   66.8607
+  ],
+  "family": "brown",
+  "family_gap": 1.32
+ },
+ {
+  "name": "dull purple",
+  "hex": "#84597e",
+  "rgb": [
+   132,
+   89,
+   126
+  ],
+  "note": "",
+  "lab": [
+   43.5903,
+   24.0465,
+   -13.656
+  ],
+  "family": "purple",
+  "family_gap": 8.14
+ },
+ {
+  "name": "chocolate brown",
+  "hex": "#411900",
+  "rgb": [
+   65,
+   25,
+   0
+  ],
+  "note": "",
+  "lab": [
+   14.5076,
+   17.7429,
+   21.8969
+  ],
+  "family": "brown",
+  "family_gap": 15.34
+ },
+ {
+  "name": "wine red",
+  "hex": "#7b0323",
+  "rgb": [
+   123,
+   3,
+   35
+  ],
+  "note": "",
+  "lab": [
+   24.9441,
+   47.1482,
+   17.9082
+  ],
+  "family": "red",
+  "family_gap": 9.99
+ },
+ {
+  "name": "neon blue",
+  "hex": "#04d9ff",
+  "rgb": [
+   4,
+   217,
+   255
+  ],
+  "note": "",
+  "lab": [
+   80.1073,
+   -30.6819,
+   -30.8238
+  ],
+  "family": "blue",
+  "family_gap": 19.79
+ },
+ {
+  "name": "dirty green",
+  "hex": "#667e2c",
+  "rgb": [
+   102,
+   126,
+   44
+  ],
+  "note": "",
+  "lab": [
+   49.4091,
+   -21.7401,
+   40.5081
+  ],
+  "family": "green",
+  "family_gap": 12.97
+ },
+ {
+  "name": "light tan",
+  "hex": "#fbeeac",
+  "rgb": [
+   251,
+   238,
+   172
+  ],
+  "note": "",
+  "lab": [
+   93.7264,
+   -5.2368,
+   33.6003
+  ],
+  "family": "yellow",
+  "family_gap": 2.15
+ },
+ {
+  "name": "ice blue",
+  "hex": "#d7fffe",
+  "rgb": [
+   215,
+   255,
+   254
+  ],
+  "note": "",
+  "lab": [
+   97.2774,
+   -12.9149,
+   -3.7937
+  ],
+  "family": "blue",
+  "family_gap": 13.05
+ },
+ {
+  "name": "cadet blue",
+  "hex": "#4e7496",
+  "rgb": [
+   78,
+   116,
+   150
+  ],
+  "note": "",
+  "lab": [
+   47.3818,
+   -3.6472,
+   -22.5938
+  ],
+  "family": "blue",
+  "family_gap": 10.02
+ },
+ {
+  "name": "dark mauve",
+  "hex": "#874c62",
+  "rgb": [
+   135,
+   76,
+   98
+  ],
+  "note": "",
+  "lab": [
+   39.918,
+   27.8496,
+   -1.9109
+  ],
+  "family": "purple",
+  "family_gap": 3.19
+ },
+ {
+  "name": "very light blue",
+  "hex": "#d5ffff",
+  "rgb": [
+   213,
+   255,
+   255
+  ],
+  "note": "",
+  "lab": [
+   97.1814,
+   -13.3232,
+   -4.4636
+  ],
+  "family": "blue",
+  "family_gap": 13.43
+ },
+ {
+  "name": "grey purple",
+  "hex": "#826d8c",
+  "rgb": [
+   130,
+   109,
+   140
+  ],
+  "note": "",
+  "lab": [
+   48.9784,
+   14.3498,
+   -13.8918
+  ],
+  "family": "purple",
+  "family_gap": 1.83
+ },
+ {
+  "name": "pastel pink",
+  "hex": "#ffbacd",
+  "rgb": [
+   255,
+   186,
+   205
+  ],
+  "note": "",
+  "lab": [
+   82.2633,
+   27.5888,
+   0.329
+  ],
+  "family": "pink",
+  "family_gap": 11.85
+ },
+ {
+  "name": "very light green",
+  "hex": "#d1ffbd",
+  "rgb": [
+   209,
+   255,
+   189
+  ],
+  "note": "",
+  "lab": [
+   95.4756,
+   -26.3195,
+   26.8666
+  ],
+  "family": "green",
+  "family_gap": 12.9
+ },
+ {
+  "name": "dark sky blue",
+  "hex": "#448ee4",
+  "rgb": [
+   68,
+   142,
+   228
+  ],
+  "note": "",
+  "lab": [
+   58.2041,
+   4.9778,
+   -50.2986
+  ],
+  "family": "blue",
+  "family_gap": 13.68
+ },
+ {
+  "name": "evergreen",
+  "hex": "#05472a",
+  "rgb": [
+   5,
+   71,
+   42
+  ],
+  "note": "",
+  "lab": [
+   25.8799,
+   -27.324,
+   12.1087
+  ],
+  "family": "green",
+  "family_gap": 15.88
+ },
+ {
+  "name": "dull pink",
+  "hex": "#d5869d",
+  "rgb": [
+   213,
+   134,
+   157
+  ],
+  "note": "",
+  "lab": [
+   64.6683,
+   33.2812,
+   0.5726
+  ],
+  "family": "pink",
+  "family_gap": 15.34
+ },
+ {
+  "name": "aubergine",
+  "hex": "#3d0734",
+  "rgb": [
+   61,
+   7,
+   52
+  ],
+  "note": "",
+  "lab": [
+   11.9042,
+   30.7666,
+   -14.7385
+  ],
+  "family": "purple",
+  "family_gap": 11.6
+ },
+ {
+  "name": "mahogany",
+  "hex": "#4a0100",
+  "rgb": [
+   74,
+   1,
+   0
+  ],
+  "note": "",
+  "lab": [
+   12.4646,
+   32.367,
+   19.5489
+  ],
+  "family": "brown",
+  "family_gap": 8.39
+ },
+ {
+  "name": "reddish orange",
+  "hex": "#f8481c",
+  "rgb": [
+   248,
+   72,
+   28
+  ],
+  "note": "",
+  "lab": [
+   56.7574,
+   64.9084,
+   60.7376
+  ],
+  "family": "orange",
+  "family_gap": 2.24
+ },
+ {
+  "name": "deep green",
+  "hex": "#02590f",
+  "rgb": [
+   2,
+   89,
+   15
+  ],
+  "note": "",
+  "lab": [
+   32.2404,
+   -38.7284,
+   33.7232
+  ],
+  "family": "green",
+  "family_gap": 20.14
+ },
+ {
+  "name": "purple pink",
+  "hex": "#e03fd8",
+  "rgb": [
+   224,
+   63,
+   216
+  ],
+  "note": "",
+  "lab": [
+   56.4466,
+   77.1715,
+   -45.4492
+  ],
+  "family": "purple",
+  "family_gap": 1.82
+ },
+ {
+  "name": "dusty pink",
+  "hex": "#d58a94",
+  "rgb": [
+   213,
+   138,
+   148
+  ],
+  "note": "",
+  "lab": [
+   65.327,
+   29.9064,
+   6.6176
+  ],
+  "family": "pink",
+  "family_gap": 13.51
+ },
+ {
+  "name": "faded green",
+  "hex": "#7bb274",
+  "rgb": [
+   123,
+   178,
+   116
+  ],
+  "note": "",
+  "lab": [
+   67.511,
+   -30.305,
+   26.1191
+  ],
+  "family": "green",
+  "family_gap": 7.36
+ },
+ {
+  "name": "camo green",
+  "hex": "#526525",
+  "rgb": [
+   82,
+   101,
+   37
+  ],
+  "note": "",
+  "lab": [
+   39.9731,
+   -17.9572,
+   33.084
+  ],
+  "family": "green",
+  "family_gap": 9.57
+ },
+ {
+  "name": "pinky purple",
+  "hex": "#c94cbe",
+  "rgb": [
+   201,
+   76,
+   190
+  ],
+  "note": "",
+  "lab": [
+   53.2807,
+   63.0223,
+   -35.7952
+  ],
+  "family": "purple",
+  "family_gap": 2.85
+ },
+ {
+  "name": "pink purple",
+  "hex": "#db4bda",
+  "rgb": [
+   219,
+   75,
+   218
+  ],
+  "note": "",
+  "lab": [
+   57.2253,
+   72.2821,
+   -45.4003
+  ],
+  "family": "purple",
+  "family_gap": 2.21
+ },
+ {
+  "name": "brownish red",
+  "hex": "#9e3623",
+  "rgb": [
+   158,
+   54,
+   35
+  ],
+  "note": "",
+  "lab": [
+   37.894,
+   42.1705,
+   34.6224
+  ],
+  "family": "red",
+  "family_gap": 7.75
+ },
+ {
+  "name": "dark rose",
+  "hex": "#b5485d",
+  "rgb": [
+   181,
+   72,
+   93
+  ],
+  "note": "",
+  "lab": [
+   45.9731,
+   46.018,
+   10.7834
+  ],
+  "family": "pink",
+  "family_gap": 0.19
+ },
+ {
+  "name": "mud",
+  "hex": "#735c12",
+  "rgb": [
+   115,
+   92,
+   18
+  ],
+  "note": "",
+  "lab": [
+   40.1519,
+   1.6738,
+   42.496
+  ],
+  "family": "brown",
+  "family_gap": 4.61
+ },
+ {
+  "name": "brownish",
+  "hex": "#9c6d57",
+  "rgb": [
+   156,
+   109,
+   87
+  ],
+  "note": "",
+  "lab": [
+   50.3265,
+   15.8941,
+   19.7579
+  ],
+  "family": "brown",
+  "family_gap": 1.67
+ },
+ {
+  "name": "emerald green",
+  "hex": "#028f1e",
+  "rgb": [
+   2,
+   143,
+   30
+  ],
+  "note": "",
+  "lab": [
+   51.5552,
+   -54.5037,
+   47.2819
+  ],
+  "family": "green",
+  "family_gap": 17.85
+ },
+ {
+  "name": "pale brown",
+  "hex": "#b1916e",
+  "rgb": [
+   177,
+   145,
+   110
+  ],
+  "note": "",
+  "lab": [
+   62.2737,
+   7.0473,
+   23.1112
+  ],
+  "family": "brown",
+  "family_gap": 11.89
+ },
+ {
+  "name": "dull blue",
+  "hex": "#49759c",
+  "rgb": [
+   73,
+   117,
+   156
+  ],
+  "note": "",
+  "lab": [
+   47.6743,
+   -3.6025,
+   -25.6943
+  ],
+  "family": "blue",
+  "family_gap": 11.16
+ },
+ {
+  "name": "burnt umber",
+  "hex": "#a0450e",
+  "rgb": [
+   160,
+   69,
+   14
+  ],
+  "note": "",
+  "lab": [
+   40.8346,
+   35.0921,
+   46.9951
+  ],
+  "family": "brown",
+  "family_gap": 0.94
+ },
+ {
+  "name": "medium green",
+  "hex": "#39ad48",
+  "rgb": [
+   57,
+   173,
+   72
+  ],
+  "note": "",
+  "lab": [
+   62.697,
+   -53.1465,
+   41.9252
+  ],
+  "family": "green",
+  "family_gap": 13.8
+ },
+ {
+  "name": "clay",
+  "hex": "#b66a50",
+  "rgb": [
+   182,
+   106,
+   80
+  ],
+  "note": "",
+  "lab": [
+   52.7655,
+   27.7243,
+   27.5975
+  ],
+  "family": "brown",
+  "family_gap": 5.8
+ },
+ {
+  "name": "light aqua",
+  "hex": "#8cffdb",
+  "rgb": [
+   140,
+   255,
+   219
+  ],
+  "note": "",
+  "lab": [
+   92.6674,
+   -41.0077,
+   7.0791
+  ],
+  "family": "blue",
+  "family_gap": 4.89
+ },
+ {
+  "name": "light olive green",
+  "hex": "#a4be5c",
+  "rgb": [
+   164,
+   190,
+   92
+  ],
+  "note": "",
+  "lab": [
+   73.2148,
+   -23.9459,
+   46.0731
+  ],
+  "family": "green",
+  "family_gap": 12.43
+ },
+ {
+  "name": "brownish orange",
+  "hex": "#cb7723",
+  "rgb": [
+   203,
+   119,
+   35
+  ],
+  "note": "",
+  "lab": [
+   58.048,
+   26.9438,
+   56.2967
+  ],
+  "family": "orange",
+  "family_gap": 6.97
+ },
+ {
+  "name": "dark aqua",
+  "hex": "#05696b",
+  "rgb": [
+   5,
+   105,
+   107
+  ],
+  "note": "",
+  "lab": [
+   39.9102,
+   -24.011,
+   -8.3884
+  ],
+  "family": "blue",
+  "family_gap": 4.12
+ },
+ {
+  "name": "purplish pink",
+  "hex": "#ce5dae",
+  "rgb": [
+   206,
+   93,
+   174
+  ],
+  "note": "",
+  "lab": [
+   56.0943,
+   54.3535,
+   -22.116
+  ],
+  "family": "pink",
+  "family_gap": 5.72
+ },
+ {
+  "name": "dark salmon",
+  "hex": "#c85a53",
+  "rgb": [
+   200,
+   90,
+   83
+  ],
+  "note": "",
+  "lab": [
+   52.0808,
+   43.2945,
+   25.5098
+  ],
+  "family": "red",
+  "family_gap": 5.53
+ },
+ {
+  "name": "greenish grey",
+  "hex": "#96ae8d",
+  "rgb": [
+   150,
+   174,
+   141
+  ],
+  "note": "",
+  "lab": [
+   68.5183,
+   -14.5919,
+   14.2251
+  ],
+  "family": "grey",
+  "family_gap": 4.79
+ },
+ {
+  "name": "jade",
+  "hex": "#1fa774",
+  "rgb": [
+   31,
+   167,
+   116
+  ],
+  "note": "",
+  "lab": [
+   60.9487,
+   -47.0342,
+   16.697
+  ],
+  "family": "green",
+  "family_gap": 6.63
+ },
+ {
+  "name": "dark beige",
+  "hex": "#ac9362",
+  "rgb": [
+   172,
+   147,
+   98
+  ],
+  "note": "",
+  "lab": [
+   62.1003,
+   2.4667,
+   29.3782
+  ],
+  "family": "brown",
+  "family_gap": 7.05
+ },
+ {
+  "name": "emerald",
+  "hex": "#01a049",
+  "rgb": [
+   1,
+   160,
+   73
+  ],
+  "note": "",
+  "lab": [
+   57.6833,
+   -54.8978,
+   35.2613
+  ],
+  "family": "green",
+  "family_gap": 9.55
+ },
+ {
+  "name": "pale red",
+  "hex": "#d9544d",
+  "rgb": [
+   217,
+   84,
+   77
+  ],
+  "note": "",
+  "lab": [
+   53.6303,
+   51.7312,
+   31.5072
+  ],
+  "family": "red",
+  "family_gap": 8.03
+ },
+ {
+  "name": "light magenta",
+  "hex": "#fa5ff7",
+  "rgb": [
+   250,
+   95,
+   247
+  ],
+  "note": "",
+  "lab": [
+   65.9225,
+   76.5247,
+   -47.5583
+  ],
+  "family": "pink",
+  "family_gap": 8.06
+ },
+ {
+  "name": "sky",
+  "hex": "#82cafc",
+  "rgb": [
+   130,
+   202,
+   252
+  ],
+  "note": "",
+  "lab": [
+   78.4706,
+   -9.3173,
+   -31.5138
+  ],
+  "family": "blue",
+  "family_gap": 12.18
+ },
+ {
+  "name": "light cyan",
+  "hex": "#acfffc",
+  "rgb": [
+   172,
+   255,
+   252
+  ],
+  "note": "",
+  "lab": [
+   94.8734,
+   -25.6357,
+   -6.5741
+  ],
+  "family": "blue",
+  "family_gap": 14.55
+ },
+ {
+  "name": "yellow orange",
+  "hex": "#fcb001",
+  "rgb": [
+   252,
+   176,
+   1
+  ],
+  "note": "",
+  "lab": [
+   77.1301,
+   16.9285,
+   80.1387
+  ],
+  "family": "orange",
+  "family_gap": 0.18
+ },
+ {
+  "name": "reddish purple",
+  "hex": "#910951",
+  "rgb": [
+   145,
+   9,
+   81
+  ],
+  "note": "",
+  "lab": [
+   31.3685,
+   55.1436,
+   -3.4663
+  ],
+  "family": "purple",
+  "family_gap": 4.01
+ },
+ {
+  "name": "reddish pink",
+  "hex": "#fe2c54",
+  "rgb": [
+   254,
+   44,
+   84
+  ],
+  "note": "",
+  "lab": [
+   55.5961,
+   76.3383,
+   31.3264
+  ],
+  "family": "pink",
+  "family_gap": 2.8
+ },
+ {
+  "name": "orchid",
+  "hex": "#c875c4",
+  "rgb": [
+   200,
+   117,
+   196
+  ],
+  "note": "",
+  "lab": [
+   60.7706,
+   44.2335,
+   -27.5863
+  ],
+  "family": "pink",
+  "family_gap": 1.45
+ },
+ {
+  "name": "dirty yellow",
+  "hex": "#cdc50a",
+  "rgb": [
+   205,
+   197,
+   10
+  ],
+  "note": "",
+  "lab": [
+   77.8358,
+   -14.2003,
+   77.5988
+  ],
+  "family": "yellow",
+  "family_gap": 7.4
+ },
+ {
+  "name": "orange red",
+  "hex": "#fd411e",
+  "rgb": [
+   253,
+   65,
+   30
+  ],
+  "note": "",
+  "lab": [
+   56.8379,
+   68.7804,
+   60.4579
+  ],
+  "family": "red",
+  "family_gap": 0.51
+ },
+ {
+  "name": "deep red",
+  "hex": "#9a0200",
+  "rgb": [
+   154,
+   2,
+   0
+  ],
+  "note": "",
+  "lab": [
+   31.609,
+   54.6806,
+   45.4756
+  ],
+  "family": "red",
+  "family_gap": 7.25
+ },
+ {
+  "name": "orange brown",
+  "hex": "#be6400",
+  "rgb": [
+   190,
+   100,
+   0
+  ],
+  "note": "",
+  "lab": [
+   51.9067,
+   31.0041,
+   60.1415
+  ],
+  "family": "brown",
+  "family_gap": 0.19
+ },
+ {
+  "name": "cobalt blue",
+  "hex": "#030aa7",
+  "rgb": [
+   3,
+   10,
+   167
+  ],
+  "note": "",
+  "lab": [
+   20.1496,
+   54.9661,
+   -76.9389
+  ],
+  "family": "blue",
+  "family_gap": 11.42
+ },
+ {
+  "name": "neon pink",
+  "hex": "#fe019a",
+  "rgb": [
+   254,
+   1,
+   154
+  ],
+  "note": "",
+  "lab": [
+   55.5081,
+   86.3629,
+   -10.5438
+  ],
+  "family": "pink",
+  "family_gap": 12.09
+ },
+ {
+  "name": "rose pink",
+  "hex": "#f7879a",
+  "rgb": [
+   247,
+   135,
+   154
+  ],
+  "note": "",
+  "lab": [
+   69.0653,
+   44.5013,
+   9.1505
+  ],
+  "family": "pink",
+  "family_gap": 15.49
+ },
+ {
+  "name": "greyish purple",
+  "hex": "#887191",
+  "rgb": [
+   136,
+   113,
+   145
+  ],
+  "note": "",
+  "lab": [
+   50.791,
+   15.1862,
+   -14.0415
+  ],
+  "family": "purple",
+  "family_gap": 5.37
+ },
+ {
+  "name": "raspberry",
+  "hex": "#b00149",
+  "rgb": [
+   176,
+   1,
+   73
+  ],
+  "note": "",
+  "lab": [
+   37.3586,
+   62.9601,
+   11.2219
+  ],
+  "family": "red",
+  "family_gap": 6.19
+ },
+ {
+  "name": "aqua green",
+  "hex": "#12e193",
+  "rgb": [
+   18,
+   225,
+   147
+  ],
+  "note": "",
+  "lab": [
+   79.6625,
+   -62.9156,
+   25.7309
+  ],
+  "family": "green",
+  "family_gap": 6.23
+ },
+ {
+  "name": "salmon pink",
+  "hex": "#fe7b7c",
+  "rgb": [
+   254,
+   123,
+   124
+  ],
+  "note": "",
+  "lab": [
+   67.0453,
+   49.9138,
+   23.3359
+  ],
+  "family": "pink",
+  "family_gap": 9.96
+ },
+ {
+  "name": "tangerine",
+  "hex": "#ff9408",
+  "rgb": [
+   255,
+   148,
+   8
+  ],
+  "note": "",
+  "lab": [
+   71.1851,
+   32.8054,
+   75.5462
+  ],
+  "family": "orange",
+  "family_gap": 7.17
+ },
+ {
+  "name": "brownish green",
+  "hex": "#6a6e09",
+  "rgb": [
+   106,
+   110,
+   9
+  ],
+  "note": "",
+  "lab": [
+   44.5692,
+   -13.2828,
+   48.3836
+  ],
+  "family": "green",
+  "family_gap": 5.77
+ },
+ {
+  "name": "red brown",
+  "hex": "#8b2e16",
+  "rgb": [
+   139,
+   46,
+   22
+  ],
+  "note": "",
+  "lab": [
+   32.921,
+   38.3457,
+   35.4994
+  ],
+  "family": "brown",
+  "family_gap": 0.62
+ },
+ {
+  "name": "greenish brown",
+  "hex": "#696112",
+  "rgb": [
+   105,
+   97,
+   18
+  ],
+  "note": "",
+  "lab": [
+   40.5672,
+   -6.1464,
+   42.4674
+  ],
+  "family": "brown",
+  "family_gap": 4.41
+ },
+ {
+  "name": "pumpkin",
+  "hex": "#e17701",
+  "rgb": [
+   225,
+   119,
+   1
+  ],
+  "note": "",
+  "lab": [
+   60.9607,
+   35.4888,
+   68.0251
+  ],
+  "family": "orange",
+  "family_gap": 6.5
+ },
+ {
+  "name": "pine green",
+  "hex": "#0a481e",
+  "rgb": [
+   10,
+   72,
+   30
+  ],
+  "note": "",
+  "lab": [
+   26.1367,
+   -29.5003,
+   19.7739
+  ],
+  "family": "green",
+  "family_gap": 21.46
+ },
+ {
+  "name": "charcoal",
+  "hex": "#343837",
+  "rgb": [
+   52,
+   56,
+   55
+  ],
+  "note": "",
+  "lab": [
+   23.1157,
+   -1.9424,
+   0.035
+  ],
+  "family": "grey",
+  "family_gap": 10.73
+ },
+ {
+  "name": "baby pink",
+  "hex": "#ffb7ce",
+  "rgb": [
+   255,
+   183,
+   206
+  ],
+  "note": "",
+  "lab": [
+   81.6111,
+   29.3114,
+   -1.1625
+  ],
+  "family": "pink",
+  "family_gap": 11.49
+ },
+ {
+  "name": "cornflower",
+  "hex": "#6a79f7",
+  "rgb": [
+   106,
+   121,
+   247
+  ],
+  "note": "",
+  "lab": [
+   55.5373,
+   30.4433,
+   -65.0152
+  ],
+  "family": "blue",
+  "family_gap": 7.16
+ },
+ {
+  "name": "blue violet",
+  "hex": "#5d06e9",
+  "rgb": [
+   93,
+   6,
+   233
+  ],
+  "note": "",
+  "lab": [
+   34.6824,
+   75.3582,
+   -91.3194
+  ],
+  "family": "blue",
+  "family_gap": 6.91
+ },
+ {
+  "name": "chocolate",
+  "hex": "#3d1c02",
+  "rgb": [
+   61,
+   28,
+   2
+  ],
+  "note": "",
+  "lab": [
+   14.5518,
+   13.9858,
+   20.9965
+  ],
+  "family": "brown",
+  "family_gap": 14.64
+ },
+ {
+  "name": "greyish green",
+  "hex": "#82a67d",
+  "rgb": [
+   130,
+   166,
+   125
+  ],
+  "note": "",
+  "lab": [
+   64.5629,
+   -20.435,
+   17.313
+  ],
+  "family": "green",
+  "family_gap": 1.91
+ },
+ {
+  "name": "scarlet",
+  "hex": "#be0119",
+  "rgb": [
+   190,
+   1,
+   25
+  ],
+  "note": "",
+  "lab": [
+   39.6462,
+   64.4231,
+   43.8749
+  ],
+  "family": "red",
+  "family_gap": 8.28
+ },
+ {
+  "name": "green yellow",
+  "hex": "#c9ff27",
+  "rgb": [
+   201,
+   255,
+   39
+  ],
+  "note": "",
+  "lab": [
+   93.487,
+   -42.5047,
+   85.5381
+  ],
+  "family": "yellow",
+  "family_gap": 1.5
+ },
+ {
+  "name": "dark olive",
+  "hex": "#373e02",
+  "rgb": [
+   55,
+   62,
+   2
+  ],
+  "note": "",
+  "lab": [
+   24.5189,
+   -11.3864,
+   32.1824
+  ],
+  "family": "green",
+  "family_gap": 7.22
+ },
+ {
+  "name": "sienna",
+  "hex": "#a9561e",
+  "rgb": [
+   169,
+   86,
+   30
+  ],
+  "note": "",
+  "lab": [
+   45.8856,
+   30.268,
+   45.5729
+  ],
+  "family": "orange",
+  "family_gap": 0.66
+ },
+ {
+  "name": "pastel purple",
+  "hex": "#caa0ff",
+  "rgb": [
+   202,
+   160,
+   255
+  ],
+  "note": "",
+  "lab": [
+   72.838,
+   33.674,
+   -41.4731
+  ],
+  "family": "purple",
+  "family_gap": 11.08
+ },
+ {
+  "name": "terracotta",
+  "hex": "#ca6641",
+  "rgb": [
+   202,
+   102,
+   65
+  ],
+  "note": "",
+  "lab": [
+   54.4918,
+   36.8218,
+   38.6634
+  ],
+  "family": "orange",
+  "family_gap": 0.76
+ },
+ {
+  "name": "aqua blue",
+  "hex": "#02d8e9",
+  "rgb": [
+   2,
+   216,
+   233
+  ],
+  "note": "",
+  "lab": [
+   79.0458,
+   -37.2233,
+   -20.7325
+  ],
+  "family": "blue",
+  "family_gap": 20.75
+ },
+ {
+  "name": "sage green",
+  "hex": "#88b378",
+  "rgb": [
+   136,
+   179,
+   120
+  ],
+  "note": "",
+  "lab": [
+   68.6283,
+   -25.6255,
+   25.6081
+  ],
+  "family": "green",
+  "family_gap": 7.05
+ },
+ {
+  "name": "blood red",
+  "hex": "#980002",
+  "rgb": [
+   152,
+   0,
+   2
+  ],
+  "note": "",
+  "lab": [
+   31.0665,
+   54.4742,
+   44.0712
+  ],
+  "family": "red",
+  "family_gap": 7.35
+ },
+ {
+  "name": "deep pink",
+  "hex": "#cb0162",
+  "rgb": [
+   203,
+   1,
+   98
+  ],
+  "note": "",
+  "lab": [
+   43.6538,
+   70.9179,
+   4.97
+  ],
+  "family": "pink",
+  "family_gap": 6.36
+ },
+ {
+  "name": "grass",
+  "hex": "#5cac2d",
+  "rgb": [
+   92,
+   172,
+   45
+  ],
+  "note": "",
+  "lab": [
+   63.3179,
+   -46.2917,
+   54.3463
+  ],
+  "family": "green",
+  "family_gap": 12.26
+ },
+ {
+  "name": "moss",
+  "hex": "#769958",
+  "rgb": [
+   118,
+   153,
+   88
+  ],
+  "note": "",
+  "lab": [
+   59.2864,
+   -24.0577,
+   30.2719
+  ],
+  "family": "green",
+  "family_gap": 5.73
+ },
+ {
+  "name": "pastel blue",
+  "hex": "#a2bffe",
+  "rgb": [
+   162,
+   191,
+   254
+  ],
+  "note": "",
+  "lab": [
+   77.3398,
+   5.0828,
+   -34.1831
+  ],
+  "family": "blue",
+  "family_gap": 14.5
+ },
+ {
+  "name": "bluish green",
+  "hex": "#10a674",
+  "rgb": [
+   16,
+   166,
+   116
+  ],
+  "note": "",
+  "lab": [
+   60.4657,
+   -47.8711,
+   16.0053
+  ],
+  "family": "green",
+  "family_gap": 7.37
+ },
+ {
+  "name": "green blue",
+  "hex": "#06b48b",
+  "rgb": [
+   6,
+   180,
+   139
+  ],
+  "note": "",
+  "lab": [
+   65.3931,
+   -48.2931,
+   10.2207
+  ],
+  "family": "blue",
+  "family_gap": 0.76
+ },
+ {
+  "name": "dark tan",
+  "hex": "#af884a",
+  "rgb": [
+   175,
+   136,
+   74
+  ],
+  "note": "",
+  "lab": [
+   59.1744,
+   7.5466,
+   38.5727
+  ],
+  "family": "brown",
+  "family_gap": 6.52
+ },
+ {
+  "name": "greenish blue",
+  "hex": "#0b8b87",
+  "rgb": [
+   11,
+   139,
+   135
+  ],
+  "note": "",
+  "lab": [
+   52.1587,
+   -31.3524,
+   -6.7376
+  ],
+  "family": "blue",
+  "family_gap": 10.02
+ },
+ {
+  "name": "pale orange",
+  "hex": "#ffa756",
+  "rgb": [
+   255,
+   167,
+   86
+  ],
+  "note": "",
+  "lab": [
+   75.8041,
+   25.2889,
+   54.1264
+  ],
+  "family": "orange",
+  "family_gap": 12.68
+ },
+ {
+  "name": "forrest green",
+  "hex": "#154406",
+  "rgb": [
+   21,
+   68,
+   6
+  ],
+  "note": "",
+  "lab": [
+   24.6609,
+   -28.3878,
+   29.9821
+  ],
+  "family": "green",
+  "family_gap": 20.15
+ },
+ {
+  "name": "dark lavender",
+  "hex": "#856798",
+  "rgb": [
+   133,
+   103,
+   152
+  ],
+  "note": "",
+  "lab": [
+   48.2021,
+   21.6007,
+   -22.1526
+  ],
+  "family": "purple",
+  "family_gap": 4.2
+ },
+ {
+  "name": "dark violet",
+  "hex": "#34013f",
+  "rgb": [
+   52,
+   1,
+   63
+  ],
+  "note": "",
+  "lab": [
+   9.8812,
+   33.5693,
+   -25.9985
+  ],
+  "family": "purple",
+  "family_gap": 9.71
+ },
+ {
+  "name": "purple blue",
+  "hex": "#632de9",
+  "rgb": [
+   99,
+   45,
+   233
+  ],
+  "note": "",
+  "lab": [
+   38.573,
+   66.0382,
+   -84.857
+  ],
+  "family": "blue",
+  "family_gap": 2.01
+ },
+ {
+  "name": "dark cyan",
+  "hex": "#0a888a",
+  "rgb": [
+   10,
+   136,
+   138
+  ],
+  "note": "",
+  "lab": [
+   51.2761,
+   -29.0014,
+   -9.8022
+  ],
+  "family": "blue",
+  "family_gap": 9.12
+ },
+ {
+  "name": "olive drab",
+  "hex": "#6f7632",
+  "rgb": [
+   111,
+   118,
+   50
+  ],
+  "note": "",
+  "lab": [
+   47.7093,
+   -13.0306,
+   35.9248
+  ],
+  "family": "green",
+  "family_gap": 6.04
+ },
+ {
+  "name": "pinkish",
+  "hex": "#d46a7e",
+  "rgb": [
+   212,
+   106,
+   126
+  ],
+  "note": "",
+  "lab": [
+   57.8577,
+   43.6463,
+   8.548
+  ],
+  "family": "pink",
+  "family_gap": 5.79
+ },
+ {
+  "name": "cobalt",
+  "hex": "#1e488f",
+  "rgb": [
+   30,
+   72,
+   143
+  ],
+  "note": "",
+  "lab": [
+   31.5642,
+   12.3602,
+   -43.4902
+  ],
+  "family": "blue",
+  "family_gap": 11.45
+ },
+ {
+  "name": "neon purple",
+  "hex": "#bc13fe",
+  "rgb": [
+   188,
+   19,
+   254
+  ],
+  "note": "",
+  "lab": [
+   49.8734,
+   87.1636,
+   -77.6948
+  ],
+  "family": "purple",
+  "family_gap": 11.14
+ },
+ {
+  "name": "light turquoise",
+  "hex": "#7ef4cc",
+  "rgb": [
+   126,
+   244,
+   204
+  ],
+  "note": "",
+  "lab": [
+   88.684,
+   -42.673,
+   9.0598
+  ],
+  "family": "blue",
+  "family_gap": 3.52
+ },
+ {
+  "name": "apple green",
+  "hex": "#76cd26",
+  "rgb": [
+   118,
+   205,
+   38
+  ],
+  "note": "",
+  "lab": [
+   74.6063,
+   -51.4353,
+   67.6131
+  ],
+  "family": "green",
+  "family_gap": 13.76
+ },
+ {
+  "name": "dull green",
+  "hex": "#74a662",
+  "rgb": [
+   116,
+   166,
+   98
+  ],
+  "note": "",
+  "lab": [
+   63.233,
+   -29.7519,
+   30.004
+  ],
+  "family": "green",
+  "family_gap": 7.09
+ },
+ {
+  "name": "wine",
+  "hex": "#80013f",
+  "rgb": [
+   128,
+   1,
+   63
+  ],
+  "note": "",
+  "lab": [
+   26.6485,
+   50.7071,
+   1.2309
+  ],
+  "family": "purple",
+  "family_gap": 1.44
+ },
+ {
+  "name": "powder blue",
+  "hex": "#b1d1fc",
+  "rgb": [
+   177,
+   209,
+   252
+  ],
+  "note": "",
+  "lab": [
+   82.9008,
+   -0.9813,
+   -24.5069
+  ],
+  "family": "blue",
+  "family_gap": 15.7
+ },
+ {
+  "name": "off white",
+  "hex": "#ffffe4",
+  "rgb": [
+   255,
+   255,
+   228
+  ],
+  "note": "",
+  "lab": [
+   99.3707,
+   -4.4861,
+   12.9169
+  ],
+  "family": "white",
+  "family_gap": 10.74
+ },
+ {
+  "name": "electric blue",
+  "hex": "#0652ff",
+  "rgb": [
+   6,
+   82,
+   255
+  ],
+  "note": "",
+  "lab": [
+   43.2019,
+   47.7692,
+   -89.7359
+  ],
+  "family": "blue",
+  "family_gap": 10.01
+ },
+ {
+  "name": "dark turquoise",
+  "hex": "#045c5a",
+  "rgb": [
+   4,
+   92,
+   90
+  ],
+  "note": "",
+  "lab": [
+   34.8393,
+   -23.1665,
+   -5.4785
+  ],
+  "family": "blue",
+  "family_gap": 1.02
+ },
+ {
+  "name": "blue purple",
+  "hex": "#5729ce",
+  "rgb": [
+   87,
+   41,
+   206
+  ],
+  "note": "",
+  "lab": [
+   34.1248,
+   59.2346,
+   -76.7266
+  ],
+  "family": "blue",
+  "family_gap": 1.31
+ },
+ {
+  "name": "azure",
+  "hex": "#069af3",
+  "rgb": [
+   6,
+   154,
+   243
+  ],
+  "note": "",
+  "lab": [
+   61.3258,
+   -1.3725,
+   -53.7013
+  ],
+  "family": "blue",
+  "family_gap": 8.83
+ },
+ {
+  "name": "bright red",
+  "hex": "#ff000d",
+  "rgb": [
+   255,
+   0,
+   13
+  ],
+  "note": "",
+  "lab": [
+   53.2644,
+   80.1916,
+   64.0374
+  ],
+  "family": "red",
+  "family_gap": 5.61
+ },
+ {
+  "name": "pinkish red",
+  "hex": "#f10c45",
+  "rgb": [
+   241,
+   12,
+   69
+  ],
+  "note": "",
+  "lab": [
+   51.1443,
+   77.2397,
+   34.1593
+  ],
+  "family": "red",
+  "family_gap": 4.47
+ },
+ {
+  "name": "cornflower blue",
+  "hex": "#5170d7",
+  "rgb": [
+   81,
+   112,
+   215
+  ],
+  "note": "",
+  "lab": [
+   49.7907,
+   20.8468,
+   -56.4003
+  ],
+  "family": "blue",
+  "family_gap": 14.1
+ },
+ {
+  "name": "light olive",
+  "hex": "#acbf69",
+  "rgb": [
+   172,
+   191,
+   105
+  ],
+  "note": "",
+  "lab": [
+   74.2231,
+   -19.929,
+   41.0581
+  ],
+  "family": "green",
+  "family_gap": 10.82
+ },
+ {
+  "name": "grape",
+  "hex": "#6c3461",
+  "rgb": [
+   108,
+   52,
+   97
+  ],
+  "note": "",
+  "lab": [
+   30.6576,
+   31.4968,
+   -15.6021
+  ],
+  "family": "purple",
+  "family_gap": 3.48
+ },
+ {
+  "name": "greyish blue",
+  "hex": "#5e819d",
+  "rgb": [
+   94,
+   129,
+   157
+  ],
+  "note": "",
+  "lab": [
+   52.414,
+   -4.8528,
+   -18.885
+  ],
+  "family": "blue",
+  "family_gap": 7.23
+ },
+ {
+  "name": "purplish blue",
+  "hex": "#601ef9",
+  "rgb": [
+   96,
+   30,
+   249
+  ],
+  "note": "",
+  "lab": [
+   38.2961,
+   74.7468,
+   -94.3663
+  ],
+  "family": "blue",
+  "family_gap": 4.62
+ },
+ {
+  "name": "yellowish green",
+  "hex": "#b0dd16",
+  "rgb": [
+   176,
+   221,
+   22
+  ],
+  "note": "",
+  "lab": [
+   82.3792,
+   -37.5393,
+   78.7338
+  ],
+  "family": "green",
+  "family_gap": 5.2
+ },
+ {
+  "name": "greenish yellow",
+  "hex": "#cdfd02",
+  "rgb": [
+   205,
+   253,
+   2
+  ],
+  "note": "",
+  "lab": [
+   93.1168,
+   -40.6729,
+   89.796
+  ],
+  "family": "yellow",
+  "family_gap": 3.25
+ },
+ {
+  "name": "medium blue",
+  "hex": "#2c6fbb",
+  "rgb": [
+   44,
+   111,
+   187
+  ],
+  "note": "",
+  "lab": [
+   46.3011,
+   5.7566,
+   -46.0252
+  ],
+  "family": "blue",
+  "family_gap": 15.71
+ },
+ {
+  "name": "dusty rose",
+  "hex": "#c0737a",
+  "rgb": [
+   192,
+   115,
+   122
+  ],
+  "note": "",
+  "lab": [
+   56.9515,
+   31.1311,
+   9.2142
+  ],
+  "family": "pink",
+  "family_gap": 6.88
+ },
+ {
+  "name": "light violet",
+  "hex": "#d6b4fc",
+  "rgb": [
+   214,
+   180,
+   252
+  ],
+  "note": "",
+  "lab": [
+   78.4424,
+   25.6682,
+   -31.0863
+  ],
+  "family": "purple",
+  "family_gap": 7.05
+ },
+ {
+  "name": "midnight blue",
+  "hex": "#020035",
+  "rgb": [
+   2,
+   0,
+   53
+  ],
+  "note": "",
+  "lab": [
+   2.4384,
+   16.8379,
+   -31.0941
+  ],
+  "family": "blue",
+  "family_gap": 10.0
+ },
+ {
+  "name": "bluish purple",
+  "hex": "#703be7",
+  "rgb": [
+   112,
+   59,
+   231
+  ],
+  "note": "",
+  "lab": [
+   41.7549,
+   61.133,
+   -78.4362
+  ],
+  "family": "purple",
+  "family_gap": 2.38
+ },
+ {
+  "name": "red orange",
+  "hex": "#fd3c06",
+  "rgb": [
+   253,
+   60,
+   6
+  ],
+  "note": "",
+  "lab": [
+   56.2152,
+   70.0346,
+   66.8642
+  ],
+  "family": "orange",
+  "family_gap": 0.57
+ },
+ {
+  "name": "dark magenta",
+  "hex": "#960056",
+  "rgb": [
+   150,
+   0,
+   86
+  ],
+  "note": "",
+  "lab": [
+   32.1593,
+   58.081,
+   -5.4616
+  ],
+  "family": "purple",
+  "family_gap": 2.41
+ },
+ {
+  "name": "greenish",
+  "hex": "#40a368",
+  "rgb": [
+   64,
+   163,
+   104
+  ],
+  "note": "",
+  "lab": [
+   60.1443,
+   -42.6285,
+   22.2956
+  ],
+  "family": "green",
+  "family_gap": 6.96
+ },
+ {
+  "name": "ocean blue",
+  "hex": "#03719c",
+  "rgb": [
+   3,
+   113,
+   156
+  ],
+  "note": "",
+  "lab": [
+   44.5609,
+   -10.6029,
+   -30.6892
+  ],
+  "family": "blue",
+  "family_gap": 14.06
+ },
+ {
+  "name": "coral",
+  "hex": "#fc5a50",
+  "rgb": [
+   252,
+   90,
+   80
+  ],
+  "note": "",
+  "lab": [
+   60.4154,
+   61.0347,
+   39.3976
+  ],
+  "family": "red",
+  "family_gap": 0.89
+ },
+ {
+  "name": "cream",
+  "hex": "#ffffc2",
+  "rgb": [
+   255,
+   255,
+   194
+  ],
+  "note": "",
+  "lab": [
+   98.6998,
+   -9.4181,
+   29.2548
+  ],
+  "family": "white",
+  "family_gap": 1.19
+ },
+ {
+  "name": "reddish brown",
+  "hex": "#7f2b0a",
+  "rgb": [
+   127,
+   43,
+   10
+  ],
+  "note": "",
+  "lab": [
+   30.0633,
+   34.8744,
+   37.7336
+  ],
+  "family": "brown",
+  "family_gap": 5.25
+ },
+ {
+  "name": "burnt sienna",
+  "hex": "#b04e0f",
+  "rgb": [
+   176,
+   78,
+   15
+  ],
+  "note": "",
+  "lab": [
+   45.2391,
+   36.9334,
+   51.1133
+  ],
+  "family": "orange",
+  "family_gap": 3.68
+ },
+ {
+  "name": "brick",
+  "hex": "#a03623",
+  "rgb": [
+   160,
+   54,
+   35
+  ],
+  "note": "",
+  "lab": [
+   38.2579,
+   42.8912,
+   35.1163
+  ],
+  "family": "red",
+  "family_gap": 7.55
+ },
+ {
+  "name": "sage",
+  "hex": "#87ae73",
+  "rgb": [
+   135,
+   174,
+   115
+  ],
+  "note": "",
+  "lab": [
+   67.0218,
+   -24.2854,
+   26.1294
+  ],
+  "family": "green",
+  "family_gap": 4.76
+ },
+ {
+  "name": "grey green",
+  "hex": "#789b73",
+  "rgb": [
+   120,
+   155,
+   115
+  ],
+  "note": "",
+  "lab": [
+   60.4924,
+   -20.1267,
+   17.1393
+  ],
+  "family": "grey",
+  "family_gap": 1.62
+ },
+ {
+  "name": "white",
+  "hex": "#ffffff",
+  "rgb": [
+   255,
+   255,
+   255
+  ],
+  "note": "",
+  "lab": [
+   100.0,
+   0.0,
+   0.0
+  ],
+  "family": "white",
+  "family_gap": 8.67
+ },
+ {
+  "name": "robin's egg blue",
+  "hex": "#98eff9",
+  "rgb": [
+   152,
+   239,
+   249
+  ],
+  "note": "",
+  "lab": [
+   89.509,
+   -23.6991,
+   -13.0888
+  ],
+  "family": "blue",
+  "family_gap": 18.94
+ },
+ {
+  "name": "moss green",
+  "hex": "#658b38",
+  "rgb": [
+   101,
+   139,
+   56
+  ],
+  "note": "",
+  "lab": [
+   53.5112,
+   -27.5508,
+   39.3981
+  ],
+  "family": "green",
+  "family_gap": 13.03
+ },
+ {
+  "name": "steel blue",
+  "hex": "#5a7d9a",
+  "rgb": [
+   90,
+   125,
+   154
+  ],
+  "note": "",
+  "lab": [
+   50.8901,
+   -4.5108,
+   -19.4902
+  ],
+  "family": "blue",
+  "family_gap": 7.77
+ },
+ {
+  "name": "eggplant",
+  "hex": "#380835",
+  "rgb": [
+   56,
+   8,
+   53
+  ],
+  "note": "",
+  "lab": [
+   11.0744,
+   29.1735,
+   -16.8426
+  ],
+  "family": "purple",
+  "family_gap": 10.33
+ },
+ {
+  "name": "light yellow",
+  "hex": "#fffe7a",
+  "rgb": [
+   255,
+   254,
+   122
+  ],
+  "note": "",
+  "lab": [
+   97.4499,
+   -16.5451,
+   62.3034
+  ],
+  "family": "yellow",
+  "family_gap": 10.76
+ },
+ {
+  "name": "leaf green",
+  "hex": "#5ca904",
+  "rgb": [
+   92,
+   169,
+   4
+  ],
+  "note": "",
+  "lab": [
+   62.2196,
+   -46.7467,
+   63.0012
+  ],
+  "family": "green",
+  "family_gap": 16.84
+ },
+ {
+  "name": "light grey",
+  "hex": "#d8dcd6",
+  "rgb": [
+   216,
+   220,
+   214
+  ],
+  "note": "",
+  "lab": [
+   87.31,
+   -2.4317,
+   2.4694
+  ],
+  "family": "grey",
+  "family_gap": 8.67
+ },
+ {
+  "name": "dull olive",
+  "hex": "#a5a502",
+  "rgb": [
+   165,
+   165,
+   2
+  ],
+  "note": "renamed from 'puke' (crude name)",
+  "lab": [
+   65.6816,
+   -15.5378,
+   67.9527
+  ],
+  "family": "green",
+  "family_gap": 1.13
+ },
+ {
+  "name": "pinkish purple",
+  "hex": "#d648d7",
+  "rgb": [
+   214,
+   72,
+   215
+  ],
+  "note": "",
+  "lab": [
+   55.9244,
+   71.7638,
+   -45.808
+  ],
+  "family": "purple",
+  "family_gap": 3.86
+ },
+ {
+  "name": "sea blue",
+  "hex": "#047495",
+  "rgb": [
+   4,
+   116,
+   149
+  ],
+  "note": "",
+  "lab": [
+   45.2018,
+   -14.9351,
+   -25.5491
+  ],
+  "family": "blue",
+  "family_gap": 13.42
+ },
+ {
+  "name": "pale purple",
+  "hex": "#b790d4",
+  "rgb": [
+   183,
+   144,
+   212
+  ],
+  "note": "",
+  "lab": [
+   65.5671,
+   27.385,
+   -29.3151
+  ],
+  "family": "purple",
+  "family_gap": 8.47
+ },
+ {
+  "name": "slate blue",
+  "hex": "#5b7c99",
+  "rgb": [
+   91,
+   124,
+   153
+  ],
+  "note": "",
+  "lab": [
+   50.6162,
+   -3.9353,
+   -19.3205
+  ],
+  "family": "blue",
+  "family_gap": 7.77
+ },
+ {
+  "name": "blue grey",
+  "hex": "#607c8e",
+  "rgb": [
+   96,
+   124,
+   142
+  ],
+  "note": "",
+  "lab": [
+   50.5172,
+   -5.478,
+   -13.0029
+  ],
+  "family": "blue",
+  "family_gap": 0.25
+ },
+ {
+  "name": "hunter green",
+  "hex": "#0b4008",
+  "rgb": [
+   11,
+   64,
+   8
+  ],
+  "note": "",
+  "lab": [
+   22.846,
+   -29.0528,
+   27.2565
+  ],
+  "family": "green",
+  "family_gap": 21.79
+ },
+ {
+  "name": "fuchsia",
+  "hex": "#ed0dd9",
+  "rgb": [
+   237,
+   13,
+   217
+  ],
+  "note": "",
+  "lab": [
+   55.3822,
+   89.3586,
+   -47.5661
+  ],
+  "family": "purple",
+  "family_gap": 1.02
+ },
+ {
+  "name": "crimson",
+  "hex": "#8c000f",
+  "rgb": [
+   140,
+   0,
+   15
+  ],
+  "note": "",
+  "lab": [
+   28.4062,
+   51.5235,
+   35.2443
+  ],
+  "family": "red",
+  "family_gap": 2.93
+ },
+ {
+  "name": "pale yellow",
+  "hex": "#ffff84",
+  "rgb": [
+   255,
+   255,
+   132
+  ],
+  "note": "",
+  "lab": [
+   97.8114,
+   -16.2057,
+   58.2173
+  ],
+  "family": "yellow",
+  "family_gap": 11.07
+ },
+ {
+  "name": "ochre",
+  "hex": "#bf9005",
+  "rgb": [
+   191,
+   144,
+   5
+  ],
+  "note": "",
+  "lab": [
+   62.5362,
+   7.4432,
+   66.3951
+  ],
+  "family": "yellow",
+  "family_gap": 0.02
+ },
+ {
+  "name": "mustard yellow",
+  "hex": "#d2bd0a",
+  "rgb": [
+   210,
+   189,
+   10
+  ],
+  "note": "",
+  "lab": [
+   76.1421,
+   -7.9596,
+   76.5294
+  ],
+  "family": "yellow",
+  "family_gap": 9.21
+ },
+ {
+  "name": "light red",
+  "hex": "#ff474c",
+  "rgb": [
+   255,
+   71,
+   76
+  ],
+  "note": "",
+  "lab": [
+   58.3097,
+   68.8087,
+   39.2622
+  ],
+  "family": "red",
+  "family_gap": 4.64
+ },
+ {
+  "name": "cerulean",
+  "hex": "#0485d1",
+  "rgb": [
+   4,
+   133,
+   209
+  ],
+  "note": "",
+  "lab": [
+   53.3892,
+   -1.9661,
+   -47.3653
+  ],
+  "family": "blue",
+  "family_gap": 13.66
+ },
+ {
+  "name": "pale pink",
+  "hex": "#ffcfdc",
+  "rgb": [
+   255,
+   207,
+   220
+  ],
+  "note": "",
+  "lab": [
+   87.5107,
+   18.8674,
+   -0.0135
+  ],
+  "family": "pink",
+  "family_gap": 10.44
+ },
+ {
+  "name": "deep blue",
+  "hex": "#040273",
+  "rgb": [
+   4,
+   2,
+   115
+  ],
+  "note": "",
+  "lab": [
+   11.3246,
+   43.1019,
+   -59.0895
+  ],
+  "family": "blue",
+  "family_gap": 9.34
+ },
+ {
+  "name": "rust",
+  "hex": "#a83c09",
+  "rgb": [
+   168,
+   60,
+   9
+  ],
+  "note": "",
+  "lab": [
+   40.5346,
+   42.4508,
+   48.9626
+  ],
+  "family": "red",
+  "family_gap": 2.41
+ },
+ {
+  "name": "light teal",
+  "hex": "#90e4c1",
+  "rgb": [
+   144,
+   228,
+   193
+  ],
+  "note": "",
+  "lab": [
+   84.6208,
+   -33.1494,
+   9.0936
+  ],
+  "family": "blue",
+  "family_gap": 1.41
+ },
+ {
+  "name": "slate",
+  "hex": "#516572",
+  "rgb": [
+   81,
+   101,
+   114
+  ],
+  "note": "",
+  "lab": [
+   41.6446,
+   -4.1876,
+   -9.7681
+  ],
+  "family": "grey",
+  "family_gap": 4.16
+ },
+ {
+  "name": "goldenrod",
+  "hex": "#fac205",
+  "rgb": [
+   250,
+   194,
+   5
+  ],
+  "note": "",
+  "lab": [
+   81.2468,
+   6.7311,
+   82.4637
+  ],
+  "family": "yellow",
+  "family_gap": 8.3
+ },
+ {
+  "name": "dark yellow",
+  "hex": "#d5b60a",
+  "rgb": [
+   213,
+   182,
+   10
+  ],
+  "note": "",
+  "lab": [
+   74.5871,
+   -3.023,
+   75.5053
+  ],
+  "family": "yellow",
+  "family_gap": 11.26
+ },
+ {
+  "name": "dark grey",
+  "hex": "#363737",
+  "rgb": [
+   54,
+   55,
+   55
+  ],
+  "note": "",
+  "lab": [
+   22.9732,
+   -0.4307,
+   -0.151
+  ],
+  "family": "grey",
+  "family_gap": 12.84
+ },
+ {
+  "name": "army green",
+  "hex": "#4b5d16",
+  "rgb": [
+   75,
+   93,
+   22
+  ],
+  "note": "",
+  "lab": [
+   36.7105,
+   -18.0112,
+   36.3834
+  ],
+  "family": "green",
+  "family_gap": 9.31
+ },
+ {
+  "name": "grey blue",
+  "hex": "#6b8ba4",
+  "rgb": [
+   107,
+   139,
+   164
+  ],
+  "note": "",
+  "lab": [
+   56.3585,
+   -4.9127,
+   -16.8433
+  ],
+  "family": "blue",
+  "family_gap": 1.06
+ },
+ {
+  "name": "seafoam",
+  "hex": "#80f9ad",
+  "rgb": [
+   128,
+   249,
+   173
+  ],
+  "note": "",
+  "lab": [
+   89.5603,
+   -50.5173,
+   26.2527
+  ],
+  "family": "green",
+  "family_gap": 2.77
+ },
+ {
+  "name": "puce",
+  "hex": "#a57e52",
+  "rgb": [
+   165,
+   126,
+   82
+  ],
+  "note": "",
+  "lab": [
+   55.6144,
+   9.527,
+   29.6764
+  ],
+  "family": "brown",
+  "family_gap": 8.08
+ },
+ {
+  "name": "spring green",
+  "hex": "#a9f971",
+  "rgb": [
+   169,
+   249,
+   113
+  ],
+  "note": "",
+  "lab": [
+   90.4956,
+   -46.9288,
+   56.811
+  ],
+  "family": "green",
+  "family_gap": 9.92
+ },
+ {
+  "name": "dark orange",
+  "hex": "#c65102",
+  "rgb": [
+   198,
+   81,
+   2
+  ],
+  "note": "",
+  "lab": [
+   49.3685,
+   43.8149,
+   58.8312
+  ],
+  "family": "orange",
+  "family_gap": 7.61
+ },
+ {
+  "name": "sand",
+  "hex": "#e2ca76",
+  "rgb": [
+   226,
+   202,
+   118
+  ],
+  "note": "",
+  "lab": [
+   81.6846,
+   -2.5053,
+   44.7831
+  ],
+  "family": "yellow",
+  "family_gap": 1.16
+ },
+ {
+  "name": "pastel green",
+  "hex": "#b0ff9d",
+  "rgb": [
+   176,
+   255,
+   157
+  ],
+  "note": "",
+  "lab": [
+   93.0951,
+   -41.9199,
+   39.3427
+  ],
+  "family": "green",
+  "family_gap": 10.73
+ },
+ {
+  "name": "mint",
+  "hex": "#9ffeb0",
+  "rgb": [
+   159,
+   254,
+   176
+  ],
+  "note": "",
+  "lab": [
+   92.3046,
+   -43.7713,
+   28.6757
+  ],
+  "family": "green",
+  "family_gap": 5.45
+ },
+ {
+  "name": "light orange",
+  "hex": "#fdaa48",
+  "rgb": [
+   253,
+   170,
+   72
+  ],
+  "note": "",
+  "lab": [
+   76.1306,
+   22.1783,
+   60.757
+  ],
+  "family": "orange",
+  "family_gap": 9.44
+ },
+ {
+  "name": "bright pink",
+  "hex": "#fe01b1",
+  "rgb": [
+   254,
+   1,
+   177
+  ],
+  "note": "",
+  "lab": [
+   56.354,
+   88.5511,
+   -22.7773
+  ],
+  "family": "pink",
+  "family_gap": 9.33
+ },
+ {
+  "name": "chartreuse",
+  "hex": "#c1f80a",
+  "rgb": [
+   193,
+   248,
+   10
+  ],
+  "note": "",
+  "lab": [
+   91.0049,
+   -43.0301,
+   87.2755
+  ],
+  "family": "yellow",
+  "family_gap": 0.98
+ },
+ {
+  "name": "deep purple",
+  "hex": "#36013f",
+  "rgb": [
+   54,
+   1,
+   63
+  ],
+  "note": "",
+  "lab": [
+   10.2956,
+   33.9395,
+   -25.3082
+  ],
+  "family": "purple",
+  "family_gap": 10.74
+ },
+ {
+  "name": "dark brown",
+  "hex": "#341c02",
+  "rgb": [
+   52,
+   28,
+   2
+  ],
+  "note": "",
+  "lab": [
+   13.0152,
+   9.2459,
+   18.6874
+  ],
+  "family": "brown",
+  "family_gap": 17.14
+ },
+ {
+  "name": "taupe",
+  "hex": "#b9a281",
+  "rgb": [
+   185,
+   162,
+   129
+  ],
+  "note": "",
+  "lab": [
+   67.8285,
+   3.3881,
+   20.2853
+  ],
+  "family": "brown",
+  "family_gap": 7.36
+ },
+ {
+  "name": "pea green",
+  "hex": "#8eab12",
+  "rgb": [
+   142,
+   171,
+   18
+  ],
+  "note": "",
+  "lab": [
+   65.6865,
+   -28.2454,
+   64.9418
+  ],
+  "family": "green",
+  "family_gap": 11.24
+ },
+ {
+  "name": "kelly green",
+  "hex": "#02ab2e",
+  "rgb": [
+   2,
+   171,
+   46
+  ],
+  "note": "",
+  "lab": [
+   61.077,
+   -61.5439,
+   51.0855
+  ],
+  "family": "green",
+  "family_gap": 16.35
+ },
+ {
+  "name": "seafoam green",
+  "hex": "#7af9ab",
+  "rgb": [
+   122,
+   249,
+   171
+  ],
+  "note": "",
+  "lab": [
+   89.3129,
+   -52.3338,
+   26.8963
+  ],
+  "family": "green",
+  "family_gap": 3.18
+ },
+ {
+  "name": "blue green",
+  "hex": "#137e6d",
+  "rgb": [
+   19,
+   126,
+   109
+  ],
+  "note": "",
+  "lab": [
+   47.1893,
+   -32.5355,
+   1.1841
+  ],
+  "family": "blue",
+  "family_gap": 0.9
+ },
+ {
+  "name": "khaki",
+  "hex": "#aaa662",
+  "rgb": [
+   170,
+   166,
+   98
+  ],
+  "note": "",
+  "lab": [
+   67.0516,
+   -8.6398,
+   35.6506
+  ],
+  "family": "brown",
+  "family_gap": 0.17
+ },
+ {
+  "name": "burgundy",
+  "hex": "#610023",
+  "rgb": [
+   97,
+   0,
+   35
+  ],
+  "note": "",
+  "lab": [
+   18.6392,
+   40.9062,
+   8.5114
+  ],
+  "family": "red",
+  "family_gap": 2.91
+ },
+ {
+  "name": "dark teal",
+  "hex": "#014d4e",
+  "rgb": [
+   1,
+   77,
+   78
+  ],
+  "note": "",
+  "lab": [
+   29.0674,
+   -19.7402,
+   -6.4999
+  ],
+  "family": "blue",
+  "family_gap": 0.34
+ },
+ {
+  "name": "brick red",
+  "hex": "#8f1402",
+  "rgb": [
+   143,
+   20,
+   2
+  ],
+  "note": "",
+  "lab": [
+   30.2651,
+   48.5133,
+   42.582
+  ],
+  "family": "red",
+  "family_gap": 5.25
+ },
+ {
+  "name": "royal purple",
+  "hex": "#4b006e",
+  "rgb": [
+   75,
+   0,
+   110
+  ],
+  "note": "",
+  "lab": [
+   18.4601,
+   47.3587,
+   -43.7747
+  ],
+  "family": "purple",
+  "family_gap": 9.34
+ },
+ {
+  "name": "plum",
+  "hex": "#580f41",
+  "rgb": [
+   88,
+   15,
+   65
+  ],
+  "note": "",
+  "lab": [
+   19.2161,
+   37.4002,
+   -12.1639
+  ],
+  "family": "purple",
+  "family_gap": 9.87
+ },
+ {
+  "name": "mint green",
+  "hex": "#8fff9f",
+  "rgb": [
+   143,
+   255,
+   159
+  ],
+  "note": "",
+  "lab": [
+   91.6233,
+   -51.4614,
+   36.145
+  ],
+  "family": "green",
+  "family_gap": 7.23
+ },
+ {
+  "name": "gold",
+  "hex": "#dbb40c",
+  "rgb": [
+   219,
+   180,
+   12
+  ],
+  "note": "",
+  "lab": [
+   74.6538,
+   0.6721,
+   75.5888
+  ],
+  "family": "yellow",
+  "family_gap": 8.73
+ },
+ {
+  "name": "baby blue",
+  "hex": "#a2cffe",
+  "rgb": [
+   162,
+   207,
+   254
+  ],
+  "note": "",
+  "lab": [
+   81.5453,
+   -3.5432,
+   -27.7185
+  ],
+  "family": "blue",
+  "family_gap": 15.24
+ },
+ {
+  "name": "yellow green",
+  "hex": "#c0fb2d",
+  "rgb": [
+   192,
+   251,
+   45
+  ],
+  "note": "",
+  "lab": [
+   91.8597,
+   -43.9887,
+   82.6523
+  ],
+  "family": "yellow",
+  "family_gap": 0.1
+ },
+ {
+  "name": "bright purple",
+  "hex": "#be03fd",
+  "rgb": [
+   190,
+   3,
+   253
+  ],
+  "note": "",
+  "lab": [
+   49.6222,
+   88.6792,
+   -77.5339
+  ],
+  "family": "purple",
+  "family_gap": 11.0
+ },
+ {
+  "name": "dark red",
+  "hex": "#840000",
+  "rgb": [
+   132,
+   0,
+   0
+  ],
+  "note": "",
+  "lab": [
+   26.4639,
+   49.1325,
+   39.2587
+  ],
+  "family": "red",
+  "family_gap": 4.43
+ },
+ {
+  "name": "pale blue",
+  "hex": "#d0fefe",
+  "rgb": [
+   208,
+   254,
+   254
+  ],
+  "note": "",
+  "lab": [
+   96.5947,
+   -14.5364,
+   -4.847
+  ],
+  "family": "blue",
+  "family_gap": 14.05
+ },
+ {
+  "name": "grass green",
+  "hex": "#3f9b0b",
+  "rgb": [
+   63,
+   155,
+   11
+  ],
+  "note": "",
+  "lab": [
+   56.6083,
+   -49.9739,
+   56.9706
+  ],
+  "family": "green",
+  "family_gap": 16.69
+ },
+ {
+  "name": "navy",
+  "hex": "#01153e",
+  "rgb": [
+   1,
+   21,
+   62
+  ],
+  "note": "",
+  "lab": [
+   8.0445,
+   11.1509,
+   -28.542
+  ],
+  "family": "blue",
+  "family_gap": 9.44
+ },
+ {
+  "name": "aquamarine",
+  "hex": "#04d8b2",
+  "rgb": [
+   4,
+   216,
+   178
+  ],
+  "note": "",
+  "lab": [
+   77.4908,
+   -52.8356,
+   6.3821
+  ],
+  "family": "blue",
+  "family_gap": 2.06
+ },
+ {
+  "name": "burnt orange",
+  "hex": "#c04e01",
+  "rgb": [
+   192,
+   78,
+   1
+  ],
+  "note": "",
+  "lab": [
+   47.8255,
+   42.9577,
+   57.6816
+  ],
+  "family": "orange",
+  "family_gap": 7.56
+ },
+ {
+  "name": "neon green",
+  "hex": "#0cff0c",
+  "rgb": [
+   12,
+   255,
+   12
+  ],
+  "note": "",
+  "lab": [
+   87.7876,
+   -85.6746,
+   82.3288
+  ],
+  "family": "green",
+  "family_gap": 14.02
+ },
+ {
+  "name": "bright blue",
+  "hex": "#0165fc",
+  "rgb": [
+   1,
+   101,
+   252
+  ],
+  "note": "",
+  "lab": [
+   47.4201,
+   34.7271,
+   -81.1351
+  ],
+  "family": "blue",
+  "family_gap": 14.93
+ },
+ {
+  "name": "rose",
+  "hex": "#cf6275",
+  "rgb": [
+   207,
+   98,
+   117
+  ],
+  "note": "",
+  "lab": [
+   55.3648,
+   44.9104,
+   10.183
+  ],
+  "family": "pink",
+  "family_gap": 2.74
+ },
+ {
+  "name": "light pink",
+  "hex": "#ffd1df",
+  "rgb": [
+   255,
+   209,
+   223
+  ],
+  "note": "",
+  "lab": [
+   88.0593,
+   18.2973,
+   -0.7991
+  ],
+  "family": "pink",
+  "family_gap": 9.96
+ },
+ {
+  "name": "mustard",
+  "hex": "#ceb301",
+  "rgb": [
+   206,
+   179,
+   1
+  ],
+  "note": "",
+  "lab": [
+   73.1311,
+   -4.6278,
+   75.1402
+  ],
+  "family": "yellow",
+  "family_gap": 9.06
+ },
+ {
+  "name": "indigo",
+  "hex": "#380282",
+  "rgb": [
+   56,
+   2,
+   130
+  ],
+  "note": "",
+  "lab": [
+   17.8999,
+   49.3808,
+   -57.6494
+  ],
+  "family": "purple",
+  "family_gap": 0.04
+ },
+ {
+  "name": "lime",
+  "hex": "#aaff32",
+  "rgb": [
+   170,
+   255,
+   50
+  ],
+  "note": "",
+  "lab": [
+   91.8177,
+   -53.4166,
+   80.9606
+  ],
+  "family": "green",
+  "family_gap": 3.07
+ },
+ {
+  "name": "sea green",
+  "hex": "#53fca1",
+  "rgb": [
+   83,
+   252,
+   161
+  ],
+  "note": "",
+  "lab": [
+   88.9381,
+   -63.1727,
+   31.2505
+  ],
+  "family": "green",
+  "family_gap": 4.17
+ },
+ {
+  "name": "periwinkle",
+  "hex": "#8e82fe",
+  "rgb": [
+   142,
+   130,
+   254
+  ],
+  "note": "",
+  "lab": [
+   60.6683,
+   34.7018,
+   -60.5012
+  ],
+  "family": "blue",
+  "family_gap": 8.29
+ },
+ {
+  "name": "dark pink",
+  "hex": "#cb416b",
+  "rgb": [
+   203,
+   65,
+   107
+  ],
+  "note": "",
+  "lab": [
+   48.9317,
+   57.3926,
+   6.9523
+  ],
+  "family": "pink",
+  "family_gap": 9.3
+ },
+ {
+  "name": "olive green",
+  "hex": "#677a04",
+  "rgb": [
+   103,
+   122,
+   4
+  ],
+  "note": "",
+  "lab": [
+   48.0215,
+   -21.1809,
+   52.0846
+  ],
+  "family": "green",
+  "family_gap": 11.02
+ },
+ {
+  "name": "peach",
+  "hex": "#ffb07c",
+  "rgb": [
+   255,
+   176,
+   124
+  ],
+  "note": "",
+  "lab": [
+   78.325,
+   23.2992,
+   38.139
+  ],
+  "family": "orange",
+  "family_gap": 7.11
+ },
+ {
+  "name": "pale green",
+  "hex": "#c7fdb5",
+  "rgb": [
+   199,
+   253,
+   181
+  ],
+  "note": "",
+  "lab": [
+   94.1963,
+   -29.9583,
+   29.067
+  ],
+  "family": "green",
+  "family_gap": 11.72
+ },
+ {
+  "name": "light brown",
+  "hex": "#ad8150",
+  "rgb": [
+   173,
+   129,
+   80
+  ],
+  "note": "",
+  "lab": [
+   57.2348,
+   11.1023,
+   32.9879
+  ],
+  "family": "brown",
+  "family_gap": 9.56
+ },
+ {
+  "name": "hot pink",
+  "hex": "#ff028d",
+  "rgb": [
+   255,
+   2,
+   141
+  ],
+  "note": "",
+  "lab": [
+   55.3049,
+   85.408,
+   -3.0979
+  ],
+  "family": "pink",
+  "family_gap": 14.23
+ },
+ {
+  "name": "black",
+  "hex": "#000000",
+  "rgb": [
+   0,
+   0,
+   0
+  ],
+  "note": "",
+  "lab": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "family": "black",
+  "family_gap": 14.61
+ },
+ {
+  "name": "lilac",
+  "hex": "#cea2fd",
+  "rgb": [
+   206,
+   162,
+   253
+  ],
+  "note": "",
+  "lab": [
+   73.5808,
+   33.2963,
+   -39.2055
+  ],
+  "family": "purple",
+  "family_gap": 9.38
+ },
+ {
+  "name": "navy blue",
+  "hex": "#001146",
+  "rgb": [
+   0,
+   17,
+   70
+  ],
+  "note": "",
+  "lab": [
+   7.6156,
+   17.9635,
+   -34.9114
+  ],
+  "family": "blue",
+  "family_gap": 10.84
+ },
+ {
+  "name": "royal blue",
+  "hex": "#0504aa",
+  "rgb": [
+   5,
+   4,
+   170
+  ],
+  "note": "",
+  "lab": [
+   20.1293,
+   57.4006,
+   -78.79
+  ],
+  "family": "blue",
+  "family_gap": 11.47
+ },
+ {
+  "name": "beige",
+  "hex": "#e6daa6",
+  "rgb": [
+   230,
+   218,
+   166
+  ],
+  "note": "",
+  "lab": [
+   86.8588,
+   -3.7797,
+   27.1394
+  ],
+  "family": "brown",
+  "family_gap": 1.04
+ },
+ {
+  "name": "salmon",
+  "hex": "#ff796c",
+  "rgb": [
+   255,
+   121,
+   108
+  ],
+  "note": "",
+  "lab": [
+   66.5333,
+   49.9753,
+   31.6058
+  ],
+  "family": "pink",
+  "family_gap": 2.8
+ },
+ {
+  "name": "olive",
+  "hex": "#6e750e",
+  "rgb": [
+   110,
+   117,
+   14
+  ],
+  "note": "",
+  "lab": [
+   47.0653,
+   -15.0756,
+   49.4319
+  ],
+  "family": "green",
+  "family_gap": 5.79
+ },
+ {
+  "name": "maroon",
+  "hex": "#650021",
+  "rgb": [
+   101,
+   0,
+   33
+  ],
+  "note": "",
+  "lab": [
+   19.5424,
+   41.8355,
+   11.3273
+  ],
+  "family": "red",
+  "family_gap": 4.11
+ },
+ {
+  "name": "bright green",
+  "hex": "#01ff07",
+  "rgb": [
+   1,
+   255,
+   7
+  ],
+  "note": "",
+  "lab": [
+   87.7476,
+   -86.0628,
+   82.6655
+  ],
+  "family": "green",
+  "family_gap": 14.06
+ },
+ {
+  "name": "dark purple",
+  "hex": "#35063e",
+  "rgb": [
+   53,
+   6,
+   62
+  ],
+  "note": "",
+  "lab": [
+   10.8126,
+   31.1722,
+   -23.7717
+  ],
+  "family": "purple",
+  "family_gap": 10.74
+ },
+ {
+  "name": "mauve",
+  "hex": "#ae7181",
+  "rgb": [
+   174,
+   113,
+   129
+  ],
+  "note": "",
+  "lab": [
+   54.4425,
+   26.3551,
+   1.2338
+  ],
+  "family": "pink",
+  "family_gap": 4.13
+ },
+ {
+  "name": "forest green",
+  "hex": "#06470c",
+  "rgb": [
+   6,
+   71,
+   12
+  ],
+  "note": "",
+  "lab": [
+   25.4781,
+   -32.2064,
+   28.2277
+  ],
+  "family": "green",
+  "family_gap": 21.46
+ },
+ {
+  "name": "aqua",
+  "hex": "#13eac9",
+  "rgb": [
+   19,
+   234,
+   201
+  ],
+  "note": "",
+  "lab": [
+   83.5481,
+   -53.6669,
+   2.9508
+  ],
+  "family": "blue",
+  "family_gap": 5.17
+ },
+ {
+  "name": "cyan",
+  "hex": "#00ffff",
+  "rgb": [
+   0,
+   255,
+   255
+  ],
+  "note": "",
+  "lab": [
+   91.1165,
+   -48.084,
+   -14.1278
+  ],
+  "family": "blue",
+  "family_gap": 19.31
+ },
+ {
+  "name": "tan",
+  "hex": "#d1b26f",
+  "rgb": [
+   209,
+   178,
+   111
+  ],
+  "note": "",
+  "lab": [
+   73.897,
+   2.4494,
+   38.2734
+  ],
+  "family": "brown",
+  "family_gap": 6.71
+ },
+ {
+  "name": "dark blue",
+  "hex": "#00035b",
+  "rgb": [
+   0,
+   3,
+   91
+  ],
+  "note": "",
+  "lab": [
+   7.4111,
+   35.2825,
+   -49.73
+  ],
+  "family": "blue",
+  "family_gap": 10.44
+ },
+ {
+  "name": "lavender",
+  "hex": "#c79fef",
+  "rgb": [
+   199,
+   159,
+   239
+  ],
+  "note": "",
+  "lab": [
+   71.6705,
+   29.8123,
+   -34.6198
+  ],
+  "family": "purple",
+  "family_gap": 7.57
+ },
+ {
+  "name": "turquoise",
+  "hex": "#06c2ac",
+  "rgb": [
+   6,
+   194,
+   172
+  ],
+  "note": "",
+  "lab": [
+   70.5948,
+   -45.3326,
+   -0.3758
+  ],
+  "family": "blue",
+  "family_gap": 5.67
+ },
+ {
+  "name": "dark green",
+  "hex": "#033500",
+  "rgb": [
+   3,
+   53,
+   0
+  ],
+  "note": "",
+  "lab": [
+   18.2126,
+   -27.569,
+   25.3069
+  ],
+  "family": "green",
+  "family_gap": 22.24
+ },
+ {
+  "name": "violet",
+  "hex": "#9a0eea",
+  "rgb": [
+   154,
+   14,
+   234
+  ],
+  "note": "",
+  "lab": [
+   42.9504,
+   79.9131,
+   -77.9779
+  ],
+  "family": "purple",
+  "family_gap": 5.54
+ },
+ {
+  "name": "light purple",
+  "hex": "#bf77f6",
+  "rgb": [
+   191,
+   119,
+   246
+  ],
+  "note": "",
+  "lab": [
+   62.4433,
+   50.7582,
+   -52.9953
+  ],
+  "family": "purple",
+  "family_gap": 9.87
+ },
+ {
+  "name": "lime green",
+  "hex": "#89fe05",
+  "rgb": [
+   137,
+   254,
+   5
+  ],
+  "note": "",
+  "lab": [
+   89.9581,
+   -64.7672,
+   85.6416
+  ],
+  "family": "green",
+  "family_gap": 8.15
+ },
+ {
+  "name": "grey",
+  "hex": "#929591",
+  "rgb": [
+   146,
+   149,
+   145
+  ],
+  "note": "",
+  "lab": [
+   61.3512,
+   -1.8646,
+   1.7275
+  ],
+  "family": "grey",
+  "family_gap": 26.73
+ },
+ {
+  "name": "sky blue",
+  "hex": "#75bbfd",
+  "rgb": [
+   117,
+   187,
+   253
+  ],
+  "note": "",
+  "lab": [
+   73.8136,
+   -3.7833,
+   -39.3047
+  ],
+  "family": "blue",
+  "family_gap": 13.77
+ },
+ {
+  "name": "yellow",
+  "hex": "#ffff14",
+  "rgb": [
+   255,
+   255,
+   20
+  ],
+  "note": "",
+  "lab": [
+   97.1588,
+   -21.3946,
+   92.9387
+  ],
+  "family": "yellow",
+  "family_gap": 10.93
+ },
+ {
+  "name": "magenta",
+  "hex": "#c20078",
+  "rgb": [
+   194,
+   0,
+   120
+  ],
+  "note": "",
+  "lab": [
+   42.499,
+   70.9086,
+   -10.6869
+  ],
+  "family": "pink",
+  "family_gap": 0.9
+ },
+ {
+  "name": "light green",
+  "hex": "#96f97b",
+  "rgb": [
+   150,
+   249,
+   123
+  ],
+  "note": "",
+  "lab": [
+   89.7038,
+   -51.92,
+   51.0984
+  ],
+  "family": "green",
+  "family_gap": 12.03
+ },
+ {
+  "name": "orange",
+  "hex": "#f97306",
+  "rgb": [
+   249,
+   115,
+   6
+  ],
+  "note": "",
+  "lab": [
+   63.6839,
+   46.8931,
+   70.6552
+  ],
+  "family": "orange",
+  "family_gap": 14.17
+ },
+ {
+  "name": "teal",
+  "hex": "#029386",
+  "rgb": [
+   2,
+   147,
+   134
+  ],
+  "note": "",
+  "lab": [
+   54.6596,
+   -35.8062,
+   -2.4669
+  ],
+  "family": "blue",
+  "family_gap": 3.43
+ },
+ {
+  "name": "light blue",
+  "hex": "#95d0fc",
+  "rgb": [
+   149,
+   208,
+   252
+  ],
+  "note": "",
+  "lab": [
+   81.0323,
+   -7.9472,
+   -27.5028
+  ],
+  "family": "blue",
+  "family_gap": 15.04
+ },
+ {
+  "name": "red",
+  "hex": "#e50000",
+  "rgb": [
+   229,
+   0,
+   0
+  ],
+  "note": "",
+  "lab": [
+   47.8262,
+   73.8496,
+   61.9731
+  ],
+  "family": "red",
+  "family_gap": 9.27
+ },
+ {
+  "name": "brown",
+  "hex": "#653700",
+  "rgb": [
+   101,
+   55,
+   0
+  ],
+  "note": "",
+  "lab": [
+   28.1118,
+   16.7449,
+   38.3639
+  ],
+  "family": "brown",
+  "family_gap": 16.52
+ },
+ {
+  "name": "pink",
+  "hex": "#ff81c0",
+  "rgb": [
+   255,
+   129,
+   192
+  ],
+  "note": "",
+  "lab": [
+   70.0119,
+   54.8218,
+   -10.637
+  ],
+  "family": "pink",
+  "family_gap": 16.3
+ },
+ {
+  "name": "blue",
+  "hex": "#0343df",
+  "rgb": [
+   3,
+   67,
+   223
+  ],
+  "note": "",
+  "lab": [
+   36.671,
+   45.3366,
+   -82.4555
+  ],
+  "family": "blue",
+  "family_gap": 8.05
+ },
+ {
+  "name": "green",
+  "hex": "#15b01a",
+  "rgb": [
+   21,
+   176,
+   26
+  ],
+  "note": "",
+  "lab": [
+   62.7472,
+   -63.2324,
+   58.9496
+  ],
+  "family": "green",
+  "family_gap": 17.52
+ },
+ {
+  "name": "purple",
+  "hex": "#7e1e9c",
+  "rgb": [
+   126,
+   30,
+   156
+  ],
+  "note": "",
+  "lab": [
+   33.4875,
+   57.3055,
+   -47.8588
+  ],
+  "family": "purple",
+  "family_gap": 10.53
+ }
+]

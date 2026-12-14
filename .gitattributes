@@ -1,0 +1,7 @@
+# Downloaded reference data must stay byte-for-byte identical (checked by SHA-256),
+# so Git must not convert its line endings on Windows.
+backend/data/sharma2005/*.txt -text
+backend/data/xkcd/raw/* -text
+# Data files whose SHA-256 is checked by tests (stored with LF line endings).
+backend/data/okabe_ito/okabe_ito.json -text
+backend/data/machado2009/machado2009_matrices.json -text

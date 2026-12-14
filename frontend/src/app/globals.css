@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/* Single light theme, grey wireframe style (2026-12-12). Contrast ratios (WCAG 2.1 formula):
+   ink #111827 on white 17.7, on page #F3F4F6 16.1; body #374151 on white 10.3, on page 9.4;
+   muted #4B5563 on white 7.6, on page 6.9; white on primary #374151 (dark-grey buttons) 10.3,
+   on primary-dark #1F2937 14.7; link #005A8C on white 7.4, on page 6.7;
+   focus rings brand #0072B2 on white 5.2, on page 4.7 (non-text minimum 3.0);
+   notice #5C3D00 on #FFF4DB 9.1; info #00466E on #E6F1F8 8.7; error #8A3300 on #FDEEE6 7.3;
+   success #00553E on #E3F4EE 7.8; control borders #6B7280 on white 4.8, on page 4.4 (inputs,
+   secondary buttons, dashed upload boxes; non-text minimum 3.0);
+   "line" #D1D5DB is for decorative card borders and hover/disabled fills (body text on it 7.0, ink 12.0).
+   Logo circles (blue, orange, sky blue #56B4E9) are decorative; the brand name next to them is real text.
+   Meaning is never shown by colour alone: every status also has an icon and words. */
+:root {
+  --background: #f3f4f6;
+  --foreground: #111827;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-ink: #111827;
+  --color-body: #374151;
+  --color-muted: #4b5563;
+  --color-line: #d1d5db;
+  --color-control: #6b7280;
+  --color-page: #f3f4f6;
+  --color-primary: #374151;
+  --color-primary-dark: #1f2937;
+
+  --color-brand: #0072b2;
+  --color-brand-dark: #005a8c;
+  --color-brand-soft: #e6f1f8;
+  --color-navy: #0b2540;
+  --color-accent: #e69f00;
+
+  --color-notice-bg: #fff4db;
+  --color-notice-fg: #5c3d00;
+  --color-notice-line: #b47a00;
+  --color-info-fg: #00466e;
+  --color-error-bg: #fdeee6;
+  --color-error-fg: #8a3300;
+  --color-error-line: #d55e00;
+  --color-ok-bg: #e3f4ee;
+  --color-ok-fg: #00553e;
+  --color-ok-line: #009e73;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Respect the user's reduced-motion setting everywhere. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

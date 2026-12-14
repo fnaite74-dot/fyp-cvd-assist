@@ -1,0 +1,10 @@
+[
+ {"name": "Black", "rgb": [0, 0, 0]},
+ {"name": "Orange", "rgb": [230, 159, 0]},
+ {"name": "Sky Blue", "rgb": [86, 180, 233]},
+ {"name": "bluish Green", "rgb": [0, 158, 115]},
+ {"name": "Yellow", "rgb": [240, 228, 66]},
+ {"name": "Blue", "rgb": [0, 114, 178]},
+ {"name": "Vermilion", "rgb": [213, 94, 0]},
+ {"name": "reddish Purple", "rgb": [204, 121, 167]}
+]
