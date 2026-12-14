@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Colour patches</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  /* Mid-grey surround (L* about 50) so the background does not push colours lighter or darker. */
+  html, body { margin: 0; height: 100%; background: #777777; font-family: Arial, sans-serif; }
+  main { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; }
+  #patch { width: 55vmin; height: 55vmin; border: 0; }
+  .bar { background: #fff; color: #000; padding: 10px 16px; border-radius: 8px; display: flex; gap: 16px; align-items: center; font-size: 20px; }
+  button { font-size: 18px; padding: 6px 14px; }
+</style></head>
+<body><main>
+  <div id="patch" role="img" aria-label="colour patch"></div>
+  <div class="bar">
+    <button id="prev" type="button">&larr; Previous</button>
+    <strong id="label" aria-live="polite"></strong>
+    <button id="next" type="button">Next &rarr;</button>
+  </div>
+</main>
+<script>
+  // Only the ID is shown. Colour names and codes are deliberately not on this page.
+  const patches = [["P01","#7d7c61"],["P02","#ad7af7"],["P03","#f71813"],["P04","#3a6d72"],["P05","#6b2973"],["P06","#769467"],["P07","#ca95bf"],["P08","#3a576c"],["P09","#8bbc77"],["P10","#537268"],["P11","#fecaaf"],["P12","#64d870"],["P13","#424516"],["P14","#056047"],["P15","#374f08"],["P16","#cbbcdf"],["P17","#bbc5f3"],["P18","#7d1ea5"],["P19","#181916"],["P20","#a793b0"],["P21","#cfd9ef"],["P22","#274564"],["P23","#c0538f"],["P24","#f1cfcb"],["P25","#4296c2"],["P26","#585654"],["P27","#57a294"],["P28","#2dedd7"],["P29","#02814f"],["P30","#559ab2"],["P31","#95c7eb"],["P32","#a1e0ec"],["P33","#776275"],["P34","#e1b175"],["P35","#cecec9"],["P36","#572f2e"],["P37","#d9c649"],["P38","#674a7e"],["P39","#363031"],["P40","#7492a0"],["P41","#d3793d"],["P42","#d195a0"],["P43","#881234"],["P44","#687f8c"],["P45","#c4c4c4"],["P46","#5a3728"],["P47","#fbd5ea"],["P48","#2bbfde"],["P49","#585129"],["P50","#a0806f"],["P51","#908d41"],["P52","#fdddde"],["P53","#868385"],["P54","#356465"],["P55","#f2dcea"],["P56","#35513a"],["P57","#83b6ae"],["P58","#634121"],["P59","#e8e09d"],["P60","#1c6677"]];
+  let i = 0;
+  function show() {
+    document.getElementById("patch").style.background = patches[i][1];
+    document.getElementById("label").textContent = "Patch " + patches[i][0] + "  (" + (i + 1) + " of " + patches.length + ")";
+  }
+  function go(d) { i = Math.min(patches.length - 1, Math.max(0, i + d)); show(); }
+  document.getElementById("prev").onclick = () => go(-1);
+  document.getElementById("next").onclick = () => go(1);
+  document.addEventListener("keydown", e => { if (e.key === "ArrowLeft") go(-1); if (e.key === "ArrowRight") go(1); });
+  show();
+</script></body></html>

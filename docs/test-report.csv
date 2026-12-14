@@ -1,0 +1,175 @@
+id,input,expected,actual,status,duration_s,test
+TC-CH-01,bar chart with 5 series colours (PNG and JPEG q90),"all 5 found, nothing extra.",As expected,PASS,0.10,tests.test_chart_palette::test_tc_ch_01_bar_chart_png_and_jpeg
+TC-CH-02,"PNG line chart with 4 series, line width 2 and 3 px","all 4 found, nothing extra.",As expected,PASS,0.22,tests.test_chart_palette::test_tc_ch_02_line_chart_png_lines_2px_and_wider
+TC-CH-03,"a chart drawn only in black, greys and white",no colours reported.,As expected,PASS,0.09,tests.test_chart_palette::test_tc_ch_03_neutrals_left_out
+TC-CH-04,,a transparent half with a colour in it is not counted.,As expected,PASS,0.00,tests.test_chart_palette::test_tc_ch_04_transparent_pixels_ignored
+TC-CH-05,,flat colours are reported exactly (HEX equals the drawn colour) with a name and family.,As expected,PASS,0.13,tests.test_chart_palette::test_tc_ch_05_exact_colours_and_names
+TC-CH-06,,the Okabe-Ito values file matches its recorded SHA-256 and has 8 colours (7 chromatic).,As expected,PASS,0.00,tests.test_confusion_threshold::test_tc_ch_06_okabe_ito_file_unchanged
+TC-CH-07,,applying the notebook's pre-written rule to the Okabe-Ito data gives the threshold in the code.,As expected,PASS,0.05,tests.test_confusion_threshold::test_tc_ch_07_threshold_follows_the_rule
+TC-CH-08,,no pair of the chromatic Okabe-Ito colours is flagged for any CVD type.,As expected,PASS,0.02,tests.test_confusion_threshold::test_tc_ch_08_okabe_ito_raises_no_flags
+TC-CH-09,red/green pair (TC-CV-05),"flagged for deutan (simulated 1.3), not protan or tritan.",As expected,PASS,0.00,tests.test_confusion_threshold::test_tc_ch_09_red_green_pair_flagged_for_deutan_only
+TC-CH-10,,two colours already similar in the original (< 20 dE00) are never flagged.,As expected,PASS,0.00,tests.test_confusion_threshold::test_tc_ch_10_similar_original_colours_not_flagged
+TC-CH-11,"red/green bar chart, profile deutan","200, 2 colours, one pair flagged for deutan, fixed suggestions, simulated PNG of the image size, Server-Timing header.",As expected,PASS,0.16,tests.test_charts_api::test_tc_ch_11_red_green_chart_flagged
+TC-CH-12,bar chart in the 7 chromatic Okabe-Ito colours,"no pairs flagged, the 'no flags' message.",As expected,PASS,0.17,tests.test_charts_api::test_tc_ch_12_okabe_ito_chart_not_flagged
+TC-CH-13,profile=none or achromat,422; default profile is deutan.,As expected,PASS,0.19,tests.test_charts_api::test_tc_ch_13_profile_validation
+TC-CH-14,,the simulated image differs between protan and tritan; pairs are the same for both.,As expected,PASS,0.33,tests.test_charts_api::test_tc_ch_14_simulated_image_follows_profile
+TC-CH-15,fake image,"415, empty -> 400, damaged -> 400, over 10 MB -> 413 (shared image_io).",As expected,PASS,0.14,tests.test_charts_api::test_tc_ch_15_upload_validation_reused
+TC-CH-16,chart drawn only in greys,"no colours, no pairs, the 'no flags' message.",As expected,PASS,0.31,tests.test_charts_api::test_tc_ch_16_neutral_chart
+TC-CH-17,,"analysing a chart (incl. building the simulated PNG) opens no file for writing, no temp files.",As expected,PASS,0.16,tests.test_charts_api::test_tc_ch_17_nothing_written_to_disk
+TC-CH-18,,a 12 MP (4000x3000) chart PNG is analysed end-to-end in under 5 s (dev laptop).,"As expected (12 MP chart PNG (0.04 MB): end-to-end 0.75 s, server stages {'read': 0, 'decode': 117, 'analyse': 622, 'total': 739})",PASS,0.96,tests.test_charts_api::test_tc_ch_18_end_to_end_12mp
+TC-CH-19,synthetic red-yellow-green gradient bars,"exact counting finds 0, fallback gives 'approximate_gradient' colours from both ends of the gradient (a green family and a warm family: red, orange or yellow); shares are % of the whole image. Approximate: the warm end may come out as an orange blend of red and yellow.",As expected,PASS,2.07,tests.test_chart_fallback::test_tc_ch_19_gradient_chart_gets_approximate_colours
+TC-CH-20,flat-colour charts,method 'exact' and exactly the same colours as exact counting.,As expected,PASS,0.01,tests.test_chart_fallback::test_tc_ch_20_flat_charts_unchanged
+TC-CH-21,grey chart (0% coloured) and JPEG thin-line chart (~2% coloured),"no fallback, 0 colours.",As expected,PASS,0.53,tests.test_chart_fallback::test_tc_ch_21_grey_and_thin_jpeg_lines_stay_at_zero
+TC-CH-22,a gradient patch covering ~5% of the image,no fallback (0 colours); the same kind of patch covering ~25% -> fallback runs.,As expected,PASS,3.03,tests.test_chart_fallback::test_tc_ch_22_coloured_share_limit
+TC-CH-23,,a photo-like colourful image (smooth random colours + noise) goes through the fallback and is reduced to a few averaged colours (documents a risk; no special rule). Result is printed.,"As expected (photo-like image: method approximate_gradient, 2 colours ['faded green', 'dark lavender'], 0 flagged pairs)",PASS,4.30,tests.test_chart_fallback::test_tc_ch_23_photo_like_image_measurement
+TC-CH-24,,"check_chart reports palette_method: 'exact' for a flat chart, 'approximate_gradient' for gradients.",As expected,PASS,1.86,tests.test_chart_fallback::test_tc_ch_24_response_reports_method
+TC-CI-00,,the reference file matches the SHA-256 recorded at download time.,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_00_sharma_file_is_unchanged
+TC-CI-01 [pair01],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair01]
+TC-CI-01 [pair02],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair02]
+TC-CI-01 [pair03],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair03]
+TC-CI-01 [pair04],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair04]
+TC-CI-01 [pair05],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair05]
+TC-CI-01 [pair06],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair06]
+TC-CI-01 [pair07],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair07]
+TC-CI-01 [pair08],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair08]
+TC-CI-01 [pair09],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair09]
+TC-CI-01 [pair10],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair10]
+TC-CI-01 [pair11],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair11]
+TC-CI-01 [pair12],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair12]
+TC-CI-01 [pair13],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair13]
+TC-CI-01 [pair14],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair14]
+TC-CI-01 [pair15],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair15]
+TC-CI-01 [pair16],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair16]
+TC-CI-01 [pair17],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair17]
+TC-CI-01 [pair18],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair18]
+TC-CI-01 [pair19],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair19]
+TC-CI-01 [pair20],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair20]
+TC-CI-01 [pair21],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair21]
+TC-CI-01 [pair22],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair22]
+TC-CI-01 [pair23],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair23]
+TC-CI-01 [pair24],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.05,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair24]
+TC-CI-01 [pair25],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair25]
+TC-CI-01 [pair26],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair26]
+TC-CI-01 [pair27],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair27]
+TC-CI-01 [pair28],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair28]
+TC-CI-01 [pair29],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair29]
+TC-CI-01 [pair30],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair30]
+TC-CI-01 [pair31],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair31]
+TC-CI-01 [pair32],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair32]
+TC-CI-01 [pair33],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair33]
+TC-CI-01 [pair34],,CIEDE2000 equals the published value for each of the 34 pairs (4 d.p.).,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_01_ciede2000_matches_sharma[pair34]
+TC-CI-02,,"dE(A, B) == dE(B, A) for all published pairs.",As expected,PASS,0.00,tests.test_color_math::test_tc_ci_02_ciede2000_is_symmetric
+TC-CI-03,,a colour compared with itself has difference 0.,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_03_identical_colours_give_zero
+TC-CI-04,,comparing one colour with many at once gives the same as a loop.,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_04_vectorised_matches_one_by_one
+TC-CI-05,sRGB white,"L=100, a=b=0; black -> L=a=b=0 (true by definition).",As expected,PASS,0.00,tests.test_color_math::test_tc_ci_05_white_and_black_lab
+TC-CI-06,,our sRGB->Lab agrees with OpenCV's independent implementation.,"As expected (Lab vs OpenCV: max |dLab| = 0.3116, max dE00 = 0.2913)",PASS,0.04,tests.test_color_math::test_tc_ci_06_lab_matches_opencv
+TC-CI-07,,every grey (R=G=B) has a = b = 0 and chroma 0.,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_07_greys_are_neutral
+TC-CI-08,sRGB,linear -> sRGB returns the original values.,As expected,PASS,0.00,tests.test_color_math::test_tc_ci_08_linear_round_trip
+TC-CI-09,,"LCh hue is always in [0, 360) and chroma is never negative.",As expected,PASS,0.00,tests.test_color_math::test_tc_ci_09_lch_hue_range
+TC-CI-10,,raw XKCD file matches its recorded SHA-256 and has 949 colours.,As expected,PASS,0.01,tests.test_color_dataset::test_tc_ci_10_raw_xkcd_unchanged
+TC-CI-11,,"43 dropped names are gone, 2 renamed names keep their HEX, 906 remain.",As expected,PASS,0.00,tests.test_color_dataset::test_tc_ci_11_decisions_applied
+TC-CI-12,,"no crude, judgemental or skin-tone keyword appears in any kept name.",As expected,PASS,0.00,tests.test_color_dataset::test_tc_ci_12_no_flagged_words_remain
+TC-CI-13,,"names are unique, HEX is valid and RGB/Lab agree with the HEX.",As expected,PASS,0.11,tests.test_color_dataset::test_tc_ci_13_entries_are_valid
+TC-CI-14,,colors.json is exactly what the build script produces now.,As expected,PASS,0.33,tests.test_color_dataset::test_tc_ci_14_dataset_is_reproducible
+TC-CI-15,,every family is one of the 11 basic terms; each basic term maps to itself.,As expected,PASS,0.00,tests.test_color_dataset::test_tc_ci_15_every_colour_has_a_basic_family
+TC-CI-16,,"every R=G=B colour (0..255) is black, white or grey.",As expected,PASS,0.08,tests.test_color_dataset::test_tc_ci_16_pure_greys_are_neutral
+TC-CI-17 [dark gold-brown],,colours the single-reference method got wrong now get a sensible family.,As expected,PASS,0.00,tests.test_color_dataset::test_tc_ci_17_known_family_errors_fixed[dark gold-brown]
+TC-CI-17 [lightblue-blue],,colours the single-reference method got wrong now get a sensible family.,As expected,PASS,0.00,tests.test_color_dataset::test_tc_ci_17_known_family_errors_fixed[lightblue-blue]
+TC-CI-17 [cloudy blue-blue],,colours the single-reference method got wrong now get a sensible family.,As expected,PASS,0.00,tests.test_color_dataset::test_tc_ci_17_known_family_errors_fixed[cloudy blue-blue]
+TC-CI-17 [pale pink-pink],,colours the single-reference method got wrong now get a sensible family.,As expected,PASS,0.00,tests.test_color_dataset::test_tc_ci_17_known_family_errors_fixed[pale pink-pink]
+TC-CI-18,3 solid colours (60/30/10%),"3 colours, dE00 < 2, percentages within 2 points.",As expected,PASS,0.08,tests.test_dominant::test_tc_ci_18_three_known_colours
+TC-CI-19,,a plain image gives exactly one colour covering 100%.,As expected,PASS,0.08,tests.test_dominant::test_tc_ci_19_single_colour
+TC-CI-20,one colour + mild noise,"K-Means path, near-identical clusters merged to 1.",As expected,PASS,2.06,tests.test_dominant::test_tc_ci_20_single_colour_with_noise_merges_to_one
+TC-CI-21,4 colours + noise (sigma 8),"4 colours, dE00 < 2, percentages within 2 points.",As expected,PASS,1.84,tests.test_dominant::test_tc_ci_21_four_colours_with_noise
+TC-CI-22,,the same image always gives the same result (fixed random_state).,As expected,PASS,4.08,tests.test_dominant::test_tc_ci_22_deterministic
+TC-CI-23,,"fully transparent pixels are not counted, whatever their RGB value.",As expected,PASS,0.05,tests.test_dominant::test_tc_ci_23_transparent_pixels_ignored
+TC-CI-24,,a 1% colour is hidden and counted in 'other'; never more than 8 colours.,As expected,PASS,2.03,tests.test_dominant::test_tc_ci_24_small_areas_hidden_and_max_eight
+TC-CI-25,,"every reference colour is named as itself, with its own family.",As expected,PASS,0.49,tests.test_dominant::test_tc_ci_25_naming_exact_reference_colours
+TC-CI-26,,"explanation states name, family and percentage in plain words.",As expected,PASS,0.09,tests.test_dominant::test_tc_ci_26_explanation_text
+TC-CI-27,every 8-bit colour on a grid survives RGB,Lab -> RGB unchanged.,As expected,PASS,0.01,tests.test_dominant::test_tc_ci_27_lab_to_srgb_round_trip
+TC-CI-28,,extraction on a noisy 12 MP image (4000x3000) under 5 s on the dev laptop.,"As expected (12 MP extraction: 1.62 s, 4 colours)",PASS,2.95,tests.test_dominant::test_tc_ci_28_speed_12_megapixels
+TC-CI-29,,"if a name contains basic colour words, its family is one of those words.",As expected,PASS,0.00,tests.test_color_dataset::test_tc_ci_29_name_and_family_never_contradict
+TC-CI-30,,none of the 256 greys (R=G=B) gets a hue family or a name with a hue word.,As expected,PASS,0.17,tests.test_color_dataset::test_tc_ci_30_pure_greys_get_neutral_names
+TC-CI-31 [JPEG-kw0],,"valid JPG, PNG and WEBP return 200 with the two colours and a Server-Timing header.",As expected,PASS,1.39,tests.test_color_id_api::test_tc_ci_31_valid_formats_accepted[JPEG-kw0]
+TC-CI-31 [PNG-kw1],,"valid JPG, PNG and WEBP return 200 with the two colours and a Server-Timing header.",As expected,PASS,0.03,tests.test_color_id_api::test_tc_ci_31_valid_formats_accepted[PNG-kw1]
+TC-CI-31 [WEBP-kw2],,"valid JPG, PNG and WEBP return 200 with the two colours and a Server-Timing header.",As expected,PASS,0.03,tests.test_color_id_api::test_tc_ci_31_valid_formats_accepted[WEBP-kw2]
+TC-CI-32,a text file sent as image/jpeg (as if renamed to .jpg),415.,As expected,PASS,0.01,tests.test_color_id_api::test_tc_ci_32_fake_image_rejected
+TC-CI-33,a real image in a format that is not allowed (GIF),415.,As expected,PASS,0.01,tests.test_color_id_api::test_tc_ci_33_gif_rejected
+TC-CI-34,a body of 10 MB + 1 byte,"413, with and without a Content-Length header.",As expected,PASS,0.04,tests.test_color_id_api::test_tc_ci_34_over_10mb_rejected
+TC-CI-35,an empty body,400.,As expected,PASS,0.01,tests.test_color_id_api::test_tc_ci_35_empty_body_rejected
+TC-CI-36,a JPEG cut in half (damaged/incomplete),400.,As expected,PASS,0.01,tests.test_color_id_api::test_tc_ci_36_damaged_image_rejected
+TC-CI-37,a small PNG claiming 48 MP (over the 40 MP limit),413.,As expected,PASS,0.09,tests.test_color_id_api::test_tc_ci_37_decompression_bomb_rejected
+TC-CI-38,,a JPEG stored sideways with EXIF orientation 6 is decoded upright.,As expected,PASS,0.00,tests.test_color_id_api::test_tc_ci_38_exif_orientation_fixed
+TC-CI-39,,an embedded sRGB profile keeps colours (within 2/255); a broken profile is ignored.,As expected,PASS,0.01,tests.test_color_id_api::test_tc_ci_39_srgb_profile_and_bad_profile
+TC-CI-40,,"in an RGBA PNG, the transparent half is ignored.",As expected,PASS,0.02,tests.test_color_id_api::test_tc_ci_40_transparency_respected
+TC-CI-41,,analysing an image opens no file for writing and creates no temp file.,As expected,PASS,0.18,tests.test_color_id_api::test_tc_ci_41_nothing_written_to_disk
+TC-CI-42,,/name returns the description for an RGB value and rejects values over 255.,As expected,PASS,0.02,tests.test_color_id_api::test_tc_ci_42_name_endpoint
+TC-CI-43,,a 12 MP (4000x3000) JPEG is analysed end-to-end in under 5 s on the dev laptop.,"As expected (12 MP JPEG (1.7 MB): end-to-end 1.99 s, server stages {'read': 1, 'decode': 162, 'extract': 1822, 'total': 1986}, 4 colours)",PASS,4.18,tests.test_color_id_api::test_tc_ci_43_end_to_end_12mp
+TC-CM-01 [3 photos],synthetic photos (two-tone background),"detected area overlaps the true garment, IoU >= 0.8.",As expected,PASS,5.23,tests.test_garment::test_tc_cm_01_garment_detected[3 photos]
+TC-CM-01 [10 photos],synthetic photos (two-tone background),"detected area overlaps the true garment, IoU >= 0.8.",As expected,PASS,17.89,tests.test_garment::test_tc_cm_01_garment_detected[10 photos]
+TC-CM-02 [3 photos],background about 60% of the photo,"garment colour within dE00 3, for both background types.",As expected,PASS,10.86,tests.test_garment::test_tc_cm_02_garment_colour_with_background_60_percent[3 photos]
+TC-CM-02 [10 photos],background about 60% of the photo,"garment colour within dE00 3, for both background types.",As expected,PASS,36.54,tests.test_garment::test_tc_cm_02_garment_colour_with_background_60_percent[10 photos]
+TC-CM-03 [3 photos],,garment colour error with vs without segmentation (replaces the on/off notebook).,"As expected (two-tone background: mean dE00 with segmentation 0.09, without 0.20; wrong (dE00 >= 3) without: 0/3 one-colour background: mean dE00 with segmentation 0.00, without 44.27; wrong (dE00 >= 3) without: 3/3)",PASS,23.36,tests.test_garment::test_tc_cm_03_segmentation_on_vs_off[3 photos]
+TC-CM-03 [10 photos],,garment colour error with vs without segmentation (replaces the on/off notebook).,"As expected (two-tone background: mean dE00 with segmentation 0.06, without 9.38; wrong (dE00 >= 3) without: 2/10 one-colour background: mean dE00 with segmentation 0.02, without 47.54; wrong (dE00 >= 3) without: 10/10)",PASS,74.91,tests.test_garment::test_tc_cm_03_segmentation_on_vs_off[10 photos]
+TC-CM-04,a plain photo with nothing to separate,'failed_used_whole_image' and its colour.,As expected,PASS,2.26,tests.test_garment::test_tc_cm_04_no_garment_falls_back_to_whole_image
+TC-CM-05,,use_whole_image=True skips detection and uses every pixel.,As expected,PASS,1.98,tests.test_garment::test_tc_cm_05_whole_image_option
+TC-CM-06,,the same photo gives the same mask and colour every time (fixed GrabCut seed).,As expected,PASS,3.48,tests.test_garment::test_tc_cm_06_deterministic
+TC-CM-07,a cut-out garment (transparent background),"garment colour, transparency respected.",As expected,PASS,1.95,tests.test_garment::test_tc_cm_07_transparent_background_ignored
+TC-CM-08,chromatic garments,"targets at exactly +180 (complementary), +/-30 (analogous), +/-120 (triadic); chroma kept unless a screen cannot show it at the new lightness.",As expected,PASS,1.24,tests.test_matching::test_tc_cm_08_hue_offsets_exact
+TC-CM-09,"black, white, greys and low-chroma garments","only neutral rules, all suggestions neutral.",As expected,PASS,0.01,tests.test_matching::test_tc_cm_09_neutrals_get_neutral_rules_only
+TC-CM-10,,the two neutral suggestions differ from the garment and from each other by >= 15 L*.,As expected,PASS,0.01,tests.test_matching::test_tc_cm_10_neutral_suggestions_differ_in_lightness
+TC-CM-11,,for 200 random garment colours every target (incl. neutral ones) is inside sRGB.,As expected,PASS,1.01,tests.test_matching::test_tc_cm_11_every_suggestion_displayable
+TC-CM-12,red/green pair,warning for deutan only; never for profile none.,As expected,PASS,0.34,tests.test_matching::test_tc_cm_12_warning_only_for_chosen_profile
+TC-CM-13,,a warning appears exactly when the simulated dE00 is below the (provisional) threshold.,As expected,PASS,0.64,tests.test_matching::test_tc_cm_13_warning_threshold
+TC-CM-14,"each suggestion has name, family, hex, rgb, rule, reason, warning; unknown profile",ValueError.,As expected,PASS,0.01,tests.test_matching::test_tc_cm_14_output_fields_and_invalid_profile
+TC-CM-15,"""grey teal"" (family grey, C* 25.8)","colour-wheel rules, not neutral rules.",As expected,PASS,0.01,tests.test_matching::test_tc_cm_15_grey_family_with_clear_hue_gets_colour_rules
+TC-CM-16,synthetic garment photo (one-colour background),"200, garment colour within dE00 3, 5 suggestions, mask PNG at the analysis size, Server-Timing header.",As expected,PASS,1.92,tests.test_clothing_api::test_tc_cm_16_valid_photo
+TC-CM-17,profile=achromat,"422 (only none, protan, deutan, tritan are allowed).",As expected,PASS,0.07,tests.test_clothing_api::test_tc_cm_17_invalid_profile_rejected
+TC-CM-18,fake image,"415, empty -> 400, damaged -> 400, over 10 MB -> 413 (shared image_io).",As expected,PASS,0.09,tests.test_clothing_api::test_tc_cm_18_upload_validation_reused
+TC-CM-19,use_whole_image=true,"segmentation 'whole_image', the background colour wins.",As expected,PASS,1.87,tests.test_clothing_api::test_tc_cm_19_whole_image_option
+TC-CM-20,same photo with profile none,no warnings; result fields are the same otherwise.,As expected,PASS,3.57,tests.test_clothing_api::test_tc_cm_20_profile_controls_warnings
+TC-CM-21,,"analysing a photo (incl. building the mask PNG) opens no file for writing, no temp files.",As expected,PASS,1.76,tests.test_clothing_api::test_tc_cm_21_nothing_written_to_disk
+TC-CM-22,,a 12 MP (4000x3000) synthetic garment JPEG is analysed end-to-end in under 5 s (dev laptop).,"As expected (12 MP garment JPEG (2.0 MB): end-to-end 1.98 s, server stages {'read': 1, 'decode': 150, 'analyse': 1817, 'total': 1969}, segmentation grabcut)",PASS,3.33,tests.test_clothing_api::test_tc_cm_22_end_to_end_12mp
+TC-CM-23,chromatic garments,"every suggestion is >= 25 L* away (lighter if the garment is dark, darker if light); after rounding to 8-bit colours the gap stays >= 24.5.",As expected,PASS,6.37,tests.test_matching::test_tc_cm_23_lightness_gap_at_least_25
+TC-CV-01,,the extracted JSON matches its recorded SHA-256 and has 3 types x 11 severities of 3x3.,As expected,PASS,0.00,tests.test_cvd_simulation::test_tc_cv_01_matrices_file_unchanged_and_complete
+TC-CV-02,,extracting Table 1 from the downloaded page again gives exactly the committed JSON.,As expected,PASS,0.01,tests.test_cvd_simulation::test_tc_cv_02_extraction_reproduces_json
+TC-CV-03,,"severity 0.0 is the identity matrix, so colours are unchanged.",As expected,PASS,0.00,tests.test_cvd_simulation::test_tc_cv_03_severity_zero_is_identity
+TC-CV-04,,every grey (R=G=B) stays the same grey at every severity (rows sum to 1).,As expected,PASS,0.00,tests.test_cvd_simulation::test_tc_cv_04_greys_and_white_unchanged
+TC-CV-05,a red/green pair of similar lightness (dE00 57.8),"nearly identical for deutan, reduced for protan, still clearly different for tritan (measured 1.3 / 17.7 / 52.5).",As expected,PASS,0.00,tests.test_cvd_simulation::test_tc_cv_05_red_green_pair_collapses_for_deutan_only
+TC-CV-06,a blue/green pair (dE00 42.6),much closer only for tritan (measured 13.0 vs 39-43).,As expected,PASS,0.00,tests.test_cvd_simulation::test_tc_cv_06_blue_green_pair_collapses_for_tritan_only
+TC-CV-07 [deutan-0.85],"a severity between published steps, outside 0-1, or an unknown type",ValueError.,As expected,PASS,0.00,tests.test_cvd_simulation::test_tc_cv_07_invalid_inputs_rejected[deutan-0.85]
+TC-CV-07 [deutan-1.1],"a severity between published steps, outside 0-1, or an unknown type",ValueError.,As expected,PASS,0.00,tests.test_cvd_simulation::test_tc_cv_07_invalid_inputs_rejected[deutan-1.1]
+TC-CV-07 [deutan--0.1],"a severity between published steps, outside 0-1, or an unknown type",ValueError.,As expected,PASS,0.00,tests.test_cvd_simulation::test_tc_cv_07_invalid_inputs_rejected[deutan--0.1]
+TC-CV-07 [achromat-1.0],"a severity between published steps, outside 0-1, or an unknown type",ValueError.,As expected,PASS,0.00,tests.test_cvd_simulation::test_tc_cv_07_invalid_inputs_rejected[achromat-1.0]
+TC-CV-08,,an image-shaped array keeps its shape and stays within 0-255 uint8.,As expected,PASS,0.00,tests.test_cvd_simulation::test_tc_cv_08_shape_and_range
+TC-DB-01,POST /api/session,"a random UUID4 and nothing else (no account, name or email).",As expected,PASS,0.12,tests.test_results_api::test_tc_db_01_session_is_anonymous_uuid
+TC-DB-02,save one real result per service,listed newest first; delete one -> 2 left; delete all -> 0.,As expected,PASS,1.72,tests.test_results_api::test_tc_db_02_save_list_and_delete_each_service
+TC-DB-03,,"session B cannot list or delete session A's results (404, same as a missing result).",As expected,PASS,4.14,tests.test_results_api::test_tc_db_03_other_session_cannot_read_or_delete
+TC-DB-04,missing header,422; unknown or malformed session ID -> 404.,As expected,PASS,0.57,tests.test_results_api::test_tc_db_04_unknown_or_missing_session
+TC-DB-05,"unknown service, extra field, bad HEX or RGB out of range",422; nothing stored.,As expected,PASS,4.43,tests.test_results_api::test_tc_db_05_invalid_data_rejected
+TC-DB-06,"the full clothing/chart responses (with mask_png / simulated_png), a data URL in a name, or a long base64 run in a warning",rejected; nothing stored.,As expected,PASS,7.98,tests.test_results_api::test_tc_db_06_images_rejected
+TC-DB-07,a body over 20 KB,413; the 201st result in one session -> 409 with a clear message.,As expected,PASS,7.74,tests.test_results_api::test_tc_db_07_size_and_count_limits
+TC-DB-09,,a browser preflight from the frontend (port 3000) for DELETE with X-Session-Id is allowed.,As expected,PASS,0.24,tests.test_results_api::test_tc_db_09_cors_allows_header_and_delete
+TC-EV-01,,running the generator again (fixed seed) gives exactly the committed patches.csv.,As expected,PASS,0.10,tests.test_labelling_kit::test_tc_ev_01_patches_reproducible
+TC-EV-02,,"60 patches, IDs P01-P60, every hue/lightness/chroma cell once, 6 neutrals.",As expected,PASS,0.00,tests.test_labelling_kit::test_tc_ev_02_patch_design
+TC-EV-03,,neutral patches have C* < 3; every chromatic patch is above the neutral limit.,As expected,PASS,0.00,tests.test_labelling_kit::test_tc_ev_03_neutral_and_chromatic_are_distinct
+TC-EV-04,,the labellers' viewer contains patch IDs but no colour names or HEX shown as text.,As expected,PASS,0.00,tests.test_labelling_kit::test_tc_ev_04_viewer_hides_names_and_codes
+TC-SC-01,same seed,same 11 plates; 2 control + 3 protan + 3 deutan + 3 tritan; digits 2-9.,As expected,PASS,0.18,tests.test_screening::test_tc_sc_01_plates_reproducible_and_composition
+TC-SC-02,,"each type pair has equal lightness (|dL*| < 1), original >= 20 and simulated (own type) < 11.",As expected,PASS,0.10,tests.test_screening::test_tc_sc_02_type_pairs_confuse_only_by_simulation
+TC-SC-03,,"control pairs stay >= 20 dE00 apart under protan, deutan and tritan simulation.",As expected,PASS,0.03,tests.test_screening::test_tc_sc_03_control_pairs_readable_for_all_types
+TC-SC-04,,"on every type plate (20 tests), the best single light/dark threshold separates digit dots from background dots with balanced accuracy <= 0.60 (0.5 = chance).",As expected (highest lightness-only balanced accuracy: 0.587),PASS,5.75,tests.test_screening::test_tc_sc_04_digit_not_readable_from_lightness_alone
+TC-SC-05 [wrong0-cant_see0-no_tendency-none],,each approved scoring rule gives its outcome and suggested profile ('can't see' = not correct).,As expected,PASS,0.00,tests.test_screening::test_tc_sc_05_scoring_rules[wrong0-cant_see0-no_tendency-none]
+TC-SC-05 [wrong1-cant_see1-inconclusive-None],,each approved scoring rule gives its outcome and suggested profile ('can't see' = not correct).,As expected,PASS,0.00,tests.test_screening::test_tc_sc_05_scoring_rules[wrong1-cant_see1-inconclusive-None]
+TC-SC-05 [wrong2-cant_see2-blue_yellow-tritan],,each approved scoring rule gives its outcome and suggested profile ('can't see' = not correct).,As expected,PASS,0.00,tests.test_screening::test_tc_sc_05_scoring_rules[wrong2-cant_see2-blue_yellow-tritan]
+TC-SC-05 [wrong3-cant_see3-red_green-None],,each approved scoring rule gives its outcome and suggested profile ('can't see' = not correct).,As expected,PASS,0.00,tests.test_screening::test_tc_sc_05_scoring_rules[wrong3-cant_see3-red_green-None]
+TC-SC-05 [wrong4-cant_see4-red_green-None],,each approved scoring rule gives its outcome and suggested profile ('can't see' = not correct).,As expected,PASS,0.00,tests.test_screening::test_tc_sc_05_scoring_rules[wrong4-cant_see4-red_green-None]
+TC-SC-05 [wrong5-cant_see5-red_green-None],,each approved scoring rule gives its outcome and suggested profile ('can't see' = not correct).,As expected,PASS,0.00,tests.test_screening::test_tc_sc_05_scoring_rules[wrong5-cant_see5-red_green-None]
+TC-SC-05 [wrong6-cant_see6-mixed-None],,each approved scoring rule gives its outcome and suggested profile ('can't see' = not correct).,As expected,PASS,0.00,tests.test_screening::test_tc_sc_05_scoring_rules[wrong6-cant_see6-mixed-None]
+TC-SC-06,,2 of 3 correct for a type is not 'low' (only 1 of 3 or fewer is).,As expected,PASS,0.00,tests.test_screening::test_tc_sc_06_one_wrong_per_type_is_not_low
+TC-SC-07,,"every outcome carries the disclaimer and eye-care advice; no text claims a condition ('you have a/an ... deficiency', 'you have protan/deutan/tritan', 'diagnosed'); 'diagnosis' appears only in 'not a medical diagnosis'.",As expected,PASS,0.01,tests.test_screening::test_tc_sc_07_wording_never_claims_a_diagnosis
+TC-SC-08,start,11 PNG data URLs and no digits in the reply; score -> outcome; wrong length -> 422.,As expected,PASS,0.78,tests.test_screening::test_tc_sc_08_endpoints
+TC-SC-09,,generating plates and scoring opens no file for writing and creates no temporary file.,As expected,PASS,0.77,tests.test_screening::test_tc_sc_09_nothing_written_to_disk
+TC-SC-10,"a screening result can be saved with outcome, text and profile only; per-type counts, plate images or extra fields",422; the stored row contains no counts.,As expected,PASS,0.14,tests.test_screening::test_tc_sc_10_dashboard_stores_only_outcome_text_profile
+TC-SC-11,,generating the 11 plates end-to-end takes under 5 s (dev laptop).,"As expected (screening start: 0.79 s, response 0.38 MB)",PASS,0.79,tests.test_screening::test_tc_sc_11_speed
+TC-SYS-01,,GET /api/health returns 200 with status ok and database ok.,As expected,PASS,0.01,tests.test_health::test_tc_sys_01_health_returns_ok
+,,"TC-DB-08 (privacy, like TC-CI-41): no binary column exists; after saving a real result for every service, no stored value contains a data URL, PNG/JPEG signature or a long base64 run.",As expected,PASS,5.07,tests.test_results_api::test_tc_db_08_no_images_in_the_database
