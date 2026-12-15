@@ -11,7 +11,7 @@ Pipeline:
 6. Sort by share; keep at most MAX_COLOURS colours of at least MIN_SHARE; the rest is "other".
 
 Settings marked FROZEN were compared in notebooks/02_k_selection.ipynb (synthetic tuning set)
-and kept unchanged by the student's decision on 2026-12-08; see docs/dev-log.md, Step 6c.
+and deliberately kept unchanged by a decision on 2026-12-08; see docs/dev-log.md, Step 6c.
 """
 
 import cv2

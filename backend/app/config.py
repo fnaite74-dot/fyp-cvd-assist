@@ -21,8 +21,8 @@ DATABASE_URL = os.getenv("DATABASE_URL", f"sqlite:///{BACKEND_DIR / 'cvd_assist.
 # Frontend origins allowed to call the API (Next.js dev server by default).
 CORS_ORIGINS = os.getenv("CORS_ORIGINS", "http://localhost:3000").split(",")
 
-# Upload rules (CLAUDE.md 6.1). The frontend mirrors these; the backend will
-# enforce them too once the first upload endpoint exists (Phase 1).
+# Upload rules: JPEG, PNG or WEBP only, at most 10 MB. Enforced by the backend in services/image_io.py;
+# the frontend mirrors them so users get an early message.
 ALLOWED_IMAGE_FORMATS = {"JPEG", "PNG", "WEBP"}  # checked on the decoded file, not the name
 MAX_UPLOAD_BYTES = 10 * 1024 * 1024  # 10 MB
 # Decompression-bomb guard: a tiny file can claim huge dimensions. 40 MP covers 12-36 MP

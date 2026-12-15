@@ -1,7 +1,9 @@
-"""Service modules (added in later phases):
+"""Service modules:
 
-- color_id       Phase 1: dominant colors + names
-- clothing       Phase 2: clothing color matching
-- accessibility  Phase 3: map/chart CVD analysis
-- screening      Phase 4: non-diagnostic screening plates
+- color_id        dominant colours + names
+- clothing        clothing colour matching
+- charts          map/chart CVD accessibility check
+- screening       non-diagnostic screening plates
+- cvd_simulation  Machado et al. (2009) CVD simulation, shared by clothing and charts
+- image_io        upload validation and decoding, shared by all image services
 """

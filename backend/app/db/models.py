@@ -1,6 +1,6 @@
 """Database tables.
 
-Privacy rule (CLAUDE.md 7): tables hold result data only, never images.
+Privacy rule: images are processed in memory and never stored, so tables hold result data only.
 Only portable column types are used so the schema also works on PostgreSQL.
 """
 
@@ -21,8 +21,8 @@ class Base(DeclarativeBase):
 class UserSession(Base):
     """An anonymous browser session. No account, name or email is stored.
 
-    Results from each service will reference this ID (added in later phases),
-    so the dashboard can list and delete them.
+    Saved results from each service reference this ID, so the dashboard can
+    list and delete them.
     """
 
     __tablename__ = "user_sessions"

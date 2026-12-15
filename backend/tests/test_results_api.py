@@ -184,8 +184,8 @@ def test_tc_db_07_size_and_count_limits(env):
 
 
 def test_tc_db_08_no_images_in_the_database(env):
-    """TC-DB-08 (privacy, like TC-CI-41): no binary column exists; after saving a real result for every
-    service, no stored value contains a data URL, PNG/JPEG signature or a long base64 run."""
+    """TC-DB-08: no binary column exists; after saving a real result for every service, no stored
+    value contains a data URL, PNG/JPEG signature or a long base64 run (privacy, like TC-CI-41)."""
     client, engine = env
     for table in Base.metadata.tables.values():
         for col in table.columns:

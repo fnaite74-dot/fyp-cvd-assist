@@ -43,7 +43,8 @@ PROFILES = ("none",) + CVD_TYPES
 LIGHTNESS_GAP = 25.0  # L* difference between a coloured garment and each suggestion (design rule)
 SEVERITY = 1.0  # approved: full severity only in Phase 2
 # PROVISIONAL: below this simulated dE00 two colours are flagged as possibly looking similar.
-# Not yet justified by data; the Phase 3 notebook must justify or replace it.
+# Not justified by data; kept at 10 by a decision on 2026-12-08 (charts use 11,
+# from notebook 03). See docs/dev-log.md (Phase 3) and docs/ir-deviations.md #5.
 WARNING_DE00 = 10.0
 
 RULES = [

@@ -8,5 +8,5 @@
 - **Format:** first line is the licence comment, then 949 lines of `name<TAB>#hex<TAB>`.
 
 Cleaning is never done by editing `raw/rgb.txt`. Every change is a row in
-`cleaning_decisions.csv` (approved by the student), applied by
+`cleaning_decisions.csv` (every row reviewed and approved), applied by
 `backend/scripts/build_color_dataset.py`.

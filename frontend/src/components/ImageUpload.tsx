@@ -4,7 +4,7 @@ import { useEffect, useId, useState } from "react";
 import { ALLOWED_EXTENSIONS, formatBytes, MAX_FILE_BYTES, validateImageFile } from "@/lib/imageValidation";
 
 type ImageUploadProps = {
-  /** Called with a valid file; the parent decides what to do with it (Phase 1+). */
+  /** Called with a valid file; the parent decides what to do with it. */
   onFileSelected?: (file: File) => void;
   label?: string;
   /** Hide the image preview when the page shows the image itself (e.g. the colour picker). */
@@ -13,7 +13,7 @@ type ImageUploadProps = {
 
 /**
  * Shared image picker used by every service.
- * - Privacy notice is shown BEFORE the user picks a file (CLAUDE.md 7).
+ * - Privacy notice is shown BEFORE the user picks a file (images are never stored).
  * - Works with mouse, touch, drag-and-drop and keyboard (native file input).
  * - Preview uses a local object URL: the image stays in the browser's memory.
  */

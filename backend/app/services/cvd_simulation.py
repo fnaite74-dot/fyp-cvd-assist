@@ -5,7 +5,7 @@ data/machado2009/machado2009_matrices.json (source and SHA-256 in SOURCE.md).
 They exist for severities 0.0, 0.1, ..., 1.0 only. By project decision there is NO
 interpolation: any other severity is rejected.
 
-Matrices are applied in LINEAR RGB (CLAUDE.md 6.3): sRGB -> linear -> matrix -> clip -> sRGB.
+Matrices are applied in LINEAR RGB, not gamma-encoded sRGB: sRGB -> linear -> matrix -> clip -> sRGB.
 The authors' page does not state linear vs gamma-encoded RGB; linear is this project's choice.
 
 This simulates how colours may look; it is an assistive aid, not a diagnosis.

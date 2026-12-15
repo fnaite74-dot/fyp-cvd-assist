@@ -1,6 +1,7 @@
 """Safe, in-memory image reading shared by all services.
 
-Privacy (CLAUDE.md 7): the upload is read as the raw request body straight into memory.
+Privacy (images are processed in memory and never stored): the upload is read as the raw request
+body straight into memory.
 Nothing is written to disk. (FastAPI's multipart UploadFile would spill files over 1 MB to a
 temporary file on disk, which is why multipart is not used.)
 """

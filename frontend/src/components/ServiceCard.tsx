@@ -4,8 +4,8 @@ type ServiceCardProps = {
   title: string;
   description: string;
   icon: string; // decorative emoji; the title carries the meaning
-  status: string; // e.g. "Coming in Phase 2"
-  href?: string; // set once the service exists
+  status: string; // short status label, e.g. "Available"
+  href?: string; // page link; without it the card is shown as text only
 };
 
 export default function ServiceCard({ title, description, icon, status, href }: ServiceCardProps) {

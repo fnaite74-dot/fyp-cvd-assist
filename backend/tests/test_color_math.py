@@ -73,7 +73,8 @@ def test_tc_ci_05_white_and_black_lab():
 def test_tc_ci_06_lab_matches_opencv():
     """TC-CI-06: our sRGB->Lab agrees with OpenCV's independent implementation.
 
-    OpenCV needs float32 in [0, 1] to return true Lab ranges (CLAUDE.md gotcha).
+    OpenCV needs float32 in [0, 1] to return true Lab ranges (with uint8 input it returns
+    L*, a* and b* rescaled to 0-255).
 
     Why the limit is 0.5 (see docs/dev-log.md, Phase 1 Step 1):
     - Correct code differs from OpenCV by up to 0.29 dE00. The difference comes from the

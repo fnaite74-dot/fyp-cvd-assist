@@ -21,6 +21,6 @@
   that the images and matrices supplied by the authors are correct.
 - The page describes simulation as one matrix multiplication of an RGB vector. **It does not say
   whether RGB is linear or gamma-encoded.** This project applies the matrices in linear RGB
-  (CLAUDE.md 6.3); that is our choice, not a statement by the authors.
+  (converted from sRGB, then back); that is our choice, not a statement by the authors.
 - Observed in the data: every row of every matrix sums to 1 (max deviation 1e-6, from rounding),
   so white and greys are unchanged by the simulation.

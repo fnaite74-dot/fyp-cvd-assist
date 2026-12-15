@@ -6,7 +6,8 @@ GET    /api/results          list results          header X-Session-Id
 DELETE /api/results/{id}     delete one result     header X-Session-Id
 DELETE /api/results          delete all results    header X-Session-Id
 
-Privacy (CLAUDE.md 7, top survey concern): the server does NOT store what the browser sends as-is.
+Privacy (images are never stored; the database holds result data only; top survey concern): the
+server does NOT store what the browser sends as-is.
 Each service has an allow-list schema (unknown fields -> 422), strings are short and patterned, and
 the raw body is rejected if it is over 20 KB or contains anything image-like. Only the validated
 fields are stored. Images, masks, simulated views and file names are never stored.
@@ -99,7 +100,7 @@ class ChartData(Strict):
 
 class ScreeningData(Strict):
     """Only the outcome, its text and the suggested profile. Per-type counts are NOT stored
-    (health-related data kept minimal, student decision 2026-12-08)."""
+    (health-related data kept minimal, decided 2026-12-08)."""
     outcome: Literal["inconclusive", "mixed", "no_tendency", "blue_yellow", "red_green"]
     text: Annotated[str, Field(min_length=1, max_length=400)]
     suggested_profile: Literal["none", "protan", "deutan", "tritan"] | None

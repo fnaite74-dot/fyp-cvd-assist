@@ -1,7 +1,7 @@
 """Gradient fallback tests (Phase 3, added 2026-12-08). Synthetic images only (NumPy).
 
-The student's file 07_gradient_bars.png is a third-party watermarked image (licence unknown), so it
-is NOT used here (CLAUDE.md: self-collected or CC0 test images only).
+The manual test file 07_gradient_bars.png is a third-party watermarked image (licence unknown), so
+it is NOT used here (project rule: only self-collected or CC0 test images).
 """
 
 import sys

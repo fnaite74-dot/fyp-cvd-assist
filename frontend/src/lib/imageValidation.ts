@@ -1,4 +1,4 @@
-// Upload rules from CLAUDE.md 6.1. Must match backend/app/config.py.
+// Upload rules: JPEG, PNG or WEBP only, at most 10 MB. Must match backend/app/config.py.
 
 export const ALLOWED_TYPES = ["image/jpeg", "image/png", "image/webp"] as const;
 export const ALLOWED_EXTENSIONS = [".jpg", ".jpeg", ".png", ".webp"] as const;
